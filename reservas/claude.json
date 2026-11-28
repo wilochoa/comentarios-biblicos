@@ -2180,5 +2180,11 @@
       "archivo": "traducciones/john-gill/MAT/21.md"
     }
   ],
-  "hechos": []
+  "hechos": [
+    "john-gill/JHN/1#v14-v22",
+    "john-gill/JHN/2#v23-v25",
+    "john-gill/JHN/3#v10-v17",
+    "john-gill/JHN/4#v14-v24",
+    "john-gill/JHN/5#v16-v25"
+  ]
 }
