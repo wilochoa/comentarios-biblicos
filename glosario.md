@@ -55,6 +55,14 @@ Se traduce **siempre** igual en todos los comentarios. Lo leen completo el tradu
 | Wonderful Counselor | Admirable Consejero |  |
 | the Word (Logos) | el Verbo | en Juan 1; «la Palabra» para la Escritura |
 | Yahweh | Yahvé |  |
+| the Word of the Lord (Memra, en los tárgumes) | el Verbo del SEÑOR |  |
+| Godman | Dios-hombre |  |
+| king Messiah | rey Mesías |  |
+| Messiah ben Joseph | el Mesías ben José |  |
+| inhabitation (of the Spirit) | inhabitación |  |
+| forbearance (of God) | paciencia (de Dios) |  |
+| Shemhamphorash | *Shemhamphorash* |  |
+| Bath Kol | *Bath Kol* | «la hija de la voz» |
 
 ## Salvación y vida cristiana
 
@@ -161,6 +169,37 @@ Se traduce **siempre** igual en todos los comentarios. Lo leen completo el tradu
 | wise / the wise | sabio / los sabios |  |
 | wise men | sabios |  |
 | works | obras |  |
+| means of grace | medios de gracia |  |
+| surety | fiador | Cristo como fiador del pacto |
+| suretyship engagements | compromisos de fiador |  |
+| acquittance and discharge | absolución y liberación |  |
+| federal head | cabeza federal | Adán o Cristo como representantes; distinto de *covenant head* |
+| covenant head | cabeza del pacto |  |
+| federally | federalmente |  |
+| imputation | imputación |  |
+| moving cause | causa motora |  |
+| meritorious cause | causa meritoria |  |
+| reprobation | reprobación |  |
+| preterition | preterición |  |
+| pure mass / corrupt mass | masa pura / masa corrompida |  |
+| carnal mindedness / spiritually minded | intención carnal / de intención espiritual |  |
+| frames (estado espiritual) | disposiciones |  |
+| things indifferent | cosas indiferentes |  |
+| convince / conviction | convencer / convicción |  |
+| reprove (Jn 16:8) | redargüir |  |
+| self-righteous persons | los que se tienen por justos |  |
+| drudgery (of sin) | penosa servidumbre (del pecado) |  |
+| water baptism | bautismo en agua |  |
+| Gospel church state | estado de la iglesia del evangelio |  |
+| professors (los que profesan la fe sin estar en Cristo) | profesantes |  |
+| nominal professors | profesantes de nombre |  |
+| under shepherd | pastor subalterno |  |
+| wolfish humility | humildad de lobo |  |
+| the light within | la luz interior |  |
+| vain repetitions | vanas repeticiones |  |
+| sensible sinner(s) | pecador(es) convencido(s) de su pecado | término de Gill; *sensible of* suelto: «consciente de» |
+| experimental knowledge | conocimiento por experiencia |  |
+| idol shepherd | pastor ídolo | en la cita de Zac 11:17, «pastor de nada» (RVA) |
 
 ## Pecado, juicio y mal
 
@@ -223,6 +262,12 @@ Se traduce **siempre** igual en todos los comentarios. Lo leen completo el tradu
 | witchcraft | hechicería |  |
 | worthless shepherd | pastor inútil |  |
 | wrath / anger | ira |  |
+| evil concupiscence (yetzer hara) | mala concupiscencia |  |
+| evil imagination / good imagination | la mala inclinación / la buena inclinación |  |
+| guilty of cutting off | reo de ser cortado |  |
+| bell, book, and candle | campana, libro y vela |  |
+| Niddui / Cherem / Shammatha | *Niddui* / *Cherem* / *Shammatha* | grados de excomunión |
+| excommunication (Niddui / Cherem / Shammatha) | excomunión (*Niddui* / *Cherem* / *Shammatha*) |  |
 
 ## Pacto, ley y pureza
 
@@ -270,6 +315,14 @@ Se traduce **siempre** igual en todos los comentarios. Lo leen completo el tradu
 | works of the law | obras de la ley |  |
 | Year of Jubilee | año del jubileo |  |
 | Year of Release | año de la remisión |  |
+| covenant of preservation | pacto de preservación |  |
+| seven precepts of the sons of Noah | siete preceptos de los hijos de Noé |  |
+| proselytes of the gate | prosélitos de la puerta |  |
+| affirmative commandment | mandamiento positivo |  |
+| Mosaical observances | observancias mosaicas |  |
+| Corban | Corbán |  |
+| Conem, Conach, Conas | *Conem*, *Conach*, *Conas* |  |
+| Canaanitish servant | siervo cananeo |  |
 
 ## Culto, sacrificios, templo y fiestas
 
@@ -368,6 +421,19 @@ Se traduce **siempre** igual en todos los comentarios. Lo leen completo el tradu
 | washbasin | pila |  |
 | worship | adoración |  |
 | Yom Kippur | Yom Kipur |  |
+| showbread | pan de la Presencia |  |
+| lulab | lulab |  |
+| teraphim | terafines |  |
+| penates | penates |  |
+| Boetylia | betilos |  |
+| will worship | culto voluntario |  |
+| chamber of secrets | cámara de los secretos |  |
+| alms | limosna |  |
+| collectors of alms | recaudadores de limosnas |  |
+| alms chest | cofre de las limosnas |  |
+| Kedeshah | *Kedeshá* |  |
+| sagan | *sagán* |  |
+| Gazith (sala del sanedrín) | Gazit |  |
 
 ## Reino, profecía y últimos tiempos
 
@@ -528,7 +594,33 @@ Se traduce **siempre** igual en todos los comentarios. Lo leen completo el tradu
 | teachers of religious law | maestros de la ley religiosa | Tyndale (NLT); «escribas» cuando el autor dice *scribes* |
 | teachers of the law | maestros de la ley |  |
 | throne | trono |  |
-| zealot / Zealots | zelote / zelotes |  |
+| zealot / Zealots | zelote / zelotes | en la cita de Lc 6:15, «Celador» (RVA) |
+| Targumists | targumistas |  |
+| Targumist | targumista |  |
+| Chaldee paraphrast | parafraste caldeo |  |
+| publican | publicano |  |
+| harbinger | heraldo |  |
+| governor / ruler of the feast | maestresala |  |
+| butler | copero |  |
+| baker | panadero |  |
+| duke | duque |  |
+| dukedoms | ducados |  |
+| minister of the synagogue | ministro de la sinagoga |  |
+| messenger of the congregation | mensajero de la congregación |  |
+| head of the captivity | jefe de la cautividad |  |
+| Magi | magos |  |
+| Karaite Jews | judíos caraítas |  |
+| Essenes | esenios |  |
+| Socinians / Socinian | socinianos / sociniano |  |
+| Quakers | cuáqueros |  |
+| Arians and Unitarians | los arrianos y los unitarios |  |
+| Cynics | cínicos |  |
+| Valesians | valesianos |  |
+| Baithuseans | baitusianos |  |
+| heir apparent | heredero legítimo |  |
+| peculiar people | pueblo especial |  |
+| fuller | lavador | como la RVA en Mr 9:3 |
+| eunuch of the sun | eunuco del sol |  |
 
 ## Historia y mundo bíblico
 
@@ -590,6 +682,36 @@ Se traduce **siempre** igual en todos los comentarios. Lo leen completo el tradu
 | western foothills | estribaciones occidentales |  |
 | wilderness of Judea | desierto de Judea |  |
 | wilderness sojourn | peregrinación por el desierto |  |
+| furlong | estadio |  |
+| fathom | braza |  |
+| logs (medida) | logs |  |
+| parsa | parsa |  |
+| German league / German mile | legua alemana / milla alemana |  |
+| A. M. (anno mundi) | año del mundo |  |
+| the Hegira | la Hégira |  |
+| pome citron | cidro |  |
+| camlet | camelote |  |
+| toll booth | caseta de peaje |  |
+| sop | bocado |  |
+| couch (a la mesa) | diván |  |
+| spouts | trombas |  |
+| pensile bridge | puente colgante |  |
+| slimepits | pozos de betún |  |
+| gibbet | patíbulo |  |
+| lease | arriendo |  |
+| livery and seisin | entrega y toma de posesión |  |
+| speckled / ringstraked / grisled / spotted / brown | pintados / listados / abigarrados / salpicados / de color oscuro |  |
+| pottage | potaje |  |
+| venison | caza |  |
+| fullers' earth | tierra de batán |  |
+| dog star | la Canícula |  |
+| the generation of the division | la generación de la división |  |
+| Heliopolitan nome | nomo heliopolitano |  |
+| mixed multitude | multitud mixta |  |
+| the children of the bride chamber | los hijos de la cámara nupcial |  |
+| band (unidad militar) | compañía | como la RVA en Hch 10:1 |
+| Onania | onanismo |  |
+| water pots | tinajas | en la cita de Jn 2:6, «tinajuelas» (RVA) |
 
 ## Escritura y géneros literarios
 
@@ -650,6 +772,25 @@ Se traduce **siempre** igual en todos los comentarios. Lo leen completo el tradu
 | wise sayings | dichos sabios |  |
 | wordplay | juego de palabras |  |
 | the Writings | los Escritos |  |
+| Chaldee paraphrases | paráfrasis caldeas |  |
+| Persic version | versión persa |  |
+| Alexandrian copy | códice Alejandrino |  |
+| London Polyglott | Políglota de Londres |  |
+| Hagiographa | los Hagiógrafos |  |
+| the Glossary (glosa talmúdica) | la Glosa |  |
+| agadah | agadá |  |
+| Gematry | gematría |  |
+| the points (hebreo) | los puntos vocálicos |  |
+| anthropopathy | antropopatía |  |
+| hysteron proteron | *hysteron proteron* |  |
+| hypallage | hipálage |  |
+| manuduction | manuducción |  |
+| oneirocritics | oneirocríticos |  |
+| Day-Age theory | teoría del «día-era» |  |
+| Scofield Reference Bible | *Biblia de referencia Scofield* |  |
+| Paradise Lost | *El paraíso perdido* |  |
+| mar habbeh | *mar habbeh* |  |
+| editor’s notes (Ed., Editor) | notas del editor | en John Gill se traducen y conservan su marca «Ed.» o «Editor.» |
 
 ## Abreviaturas y convenciones
 
@@ -665,6 +806,8 @@ Se traduce **siempre** igual en todos los comentarios. Lo leen completo el tradu
 | Saying (n.º) (en Pr 22–24) | Dicho (n.º) |  |
 | see (remisión) | ver | no «véase» |
 | Setting (sección de introducción) | Contexto |  |
+| See Gill on (remisión) | ver Gill sobre |  |
+| Mr. X | el señor X |  |
 
 ## Libros y abreviaturas
 
