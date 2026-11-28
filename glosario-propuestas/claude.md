@@ -30,3 +30,22 @@
 | vessels of honour / of dishonour | vasos de honra / vasos de deshonra | John Gill, Romanos 9 |
 | will of command / will of purpose | voluntad de mandato / voluntad de propósito | John Gill, Romanos 9 |
 | vindictive justice | justicia vindicativa | John Gill, Romanos 9 |
+| Complutensian edition | edición complutense | John Gill, Romanos 14–15, Génesis 1–2 |
+| Cecrops | Cécrope | John Gill, Romanos 14–15, Génesis 1–2 |
+| Symmachus | Símaco | John Gill, Romanos 14–15, Génesis 1–2 |
+| Illyricum | Ilírico | John Gill, Romanos 14–15, Génesis 1–2 |
+| Sclavonia/Slavonia | Esclavonia | John Gill, Romanos 14–15, Génesis 1–2 |
+| Dalmatia | Dalmacia | John Gill, Romanos 14–15, Génesis 1–2 |
+| Apollonia | Apolonia | John Gill, Romanos 14–15, Génesis 1–2 |
+| Pannonia | Panonia | John Gill, Romanos 14–15, Génesis 1–2 |
+| Mysia | Misia | John Gill, Romanos 14–15, Génesis 1–2 |
+| Sepharad | Sefarad | John Gill, Romanos 14–15, Génesis 1–2 |
+| Hesperus | Héspero | John Gill, Romanos 14–15, Génesis 1–2 |
+| Hispalis | Hispalis | John Gill, Romanos 14–15, Génesis 1–2 |
+| Gades | Gades | John Gill, Romanos 14–15, Génesis 1–2 |
+| effectual calling | llamamiento eficaz | John Gill, Romanos 14–15, Génesis 1–2 |
+| ten numerations (sefirot) | diez numeraciones | John Gill, Romanos 14–15, Génesis 1–2 |
+| Adam Kadmon | Adam Kadmón | John Gill, Romanos 14–15, Génesis 1–2 |
+| Moses Gerundensis | Moisés Gerundense | John Gill, Romanos 14–15, Génesis 1–2 |
+| Tuscans or Etrurians | toscanos o etruscos | John Gill, Romanos 14–15, Génesis 1–2 |
+| Keiomaras | Keiomaras | John Gill, Romanos 14–15, Génesis 1–2 |
