@@ -1,4 +1,4 @@
-# Publica la API estática en GitHub Pages cada 6 horas, solo si cambió algo
+# Publica la API estática en GitHub Pages cada 3 horas, solo si cambió algo
 # desde la última publicación exitosa. Ya no corre con cada push a main: así
 # las entregas parciales y los PRs de voluntarios no disparan una publicación
 # cada uno. Para publicar ya: Actions → Publicar API → Run workflow.
@@ -7,7 +7,7 @@ name: Publicar API
 
 on:
   schedule:
-    - cron: '17 */6 * * *'
+    - cron: '17 */3 * * *'
   workflow_dispatch:
 
 permissions:

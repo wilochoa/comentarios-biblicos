@@ -124,4 +124,4 @@ Archivos JSON estáticos (pensados para GitHub Pages o Cloudflare Pages). Se pub
 
 **Dirección pública:** https://comentarios.iglesy.net/v1/comentarios.json
 
-Se publica sola **cada 6 horas**, y solo si algo cambió desde la última publicación (`.github/workflows/publicar.yml`: revisar cambios → pruebas → validar → construir → GitHub Pages). Para publicar ya: Actions → *Publicar API* → *Run workflow*. Solo salen los comentarios con `"publicar": true` en `comentarios.json`: hoy, Tyndale. Matthew Henry espera la decisión de licencia.
+Se publica sola **cada 3 horas** (GitHub puede retrasar o saltarse alguna corrida programada), y solo si algo cambió desde la última publicación (`.github/workflows/publicar.yml`: revisar cambios → pruebas → validar → construir → GitHub Pages). Para publicar ya: Actions → *Publicar API* → *Run workflow*. Solo salen los comentarios con `"publicar": true` en `comentarios.json`: hoy, Tyndale. El avance (`/avance/`) incluye todos los del plan.
