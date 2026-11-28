@@ -14,3 +14,4 @@
 | Jacob's bridge | puente de Jacob | John Gill, Juan 1–6 |
 | Chainmath | Chainmath | John Gill, Juan 1–6 |
 | scape goat | macho cabrío emisario | John Gill, Juan 1–6 |
+| Samael | Samael | John Gill, Juan 14 |
