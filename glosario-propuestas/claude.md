@@ -398,3 +398,132 @@
 | chamber of secrets | cámara de los secretos | john-gill/MAT/6 |
 | vain repetitions | vanas repeticiones | john-gill/MAT/6 |
 | Shiloh (título mesiánico, Gn 49:10) | Siloh (nombres.md solo tiene Shiloh → Silo, que es la ciudad) | john-gill/GEN/intro |
+| showbread | pan de la Presencia | john-gill/JHN/6 |
+| will worship | culto voluntario | john-gill/JHN/6 |
+| mixed multitude | multitud mixta | john-gill/JHN/6 |
+| excommunication (Niddui / Cherem / Shammatha) | excomunión (*Niddui* / *Cherem* / *Shammatha*) | john-gill/JHN/9 |
+| Berytus | Berito | john-gill/JHN/9 |
+| R. Abraham Zachuth | R. Abraham Zacuto | john-gill/JHN/9 |
+| Ahithophel | Ahitofel | john-gill/JHN/9 |
+| bell, book, and candle | campana, libro y vela | john-gill/JHN/9 |
+| Gematry | gematría | john-gill/JHN/7 |
+| Ben Coziba | Ben Cosiba | john-gill/JHN/7 |
+| Jose ben Jochanan | José ben Jojanán | john-gill/JHN/7 |
+| R. Sheshana | R. Sesana | john-gill/JHN/7 |
+| Aquinas | Tomás de Aquino | john-gill/JHN/7 |
+| Chisleu / Cisleu / Casleu | Quisleu | john-gill/JHN/10 |
+| Tebeth | Tebet | john-gill/JHN/10 |
+| Shebet | Sebat | john-gill/JHN/10 |
+| Sigonius | Sigonio | john-gill/JHN/10 |
+| R. Leo Modena | R. León de Módena | john-gill/JHN/10 |
+| Judith / Holophernes | Judit / Holofernes | john-gill/JHN/10 |
+| Lydda | Lida | john-gill/JHN/10 |
+| sop | bocado | john-gill/JHN/13 |
+| couch (a la mesa) | diván | john-gill/JHN/13 |
+| Bath Kol | *Bath Kol* («la hija de la voz») | john-gill/JHN/12 |
+| Hagiographa | los Hagiógrafos | john-gill/JHN/12 |
+| Messiah ben Joseph | el Mesías ben José | john-gill/JHN/12 |
+| sagan | *sagán* | john-gill/JHN/18 |
+| Cynics | cínicos | john-gill/ROM/1 |
+| moving cause | causa motora | john-gill/ROM/3 |
+| meritorious cause | causa meritoria | john-gill/ROM/3 |
+| forbearance (of God) | paciencia (de Dios) | john-gill/ROM/3 |
+| reprobation | reprobación | john-gill/ROM/9 |
+| preterition | preterición | john-gill/ROM/9 |
+| pure mass / corrupt mass | masa pura / masa corrompida | john-gill/ROM/9 |
+| Chaldee paraphrast | parafraste caldeo | john-gill/ROM/9 |
+| evil imagination / good imagination | la mala inclinación / la buena inclinación | john-gill/ROM/7 |
+| carnal mindedness / spiritually minded | intención carnal / de intención espiritual | john-gill/ROM/8 |
+| inhabitation (of the Spirit) | inhabitación | john-gill/ROM/8 |
+| frames (estado espiritual) | disposiciones | john-gill/ROM/8 |
+| covenant head | cabeza del pacto | john-gill/ROM/5 |
+| imputation | imputación | john-gill/ROM/5 |
+| federally | federalmente | john-gill/ROM/5 |
+| drudgery (of sin) | penosa servidumbre (del pecado) | john-gill/ROM/6 |
+| the Glossary (glosa talmúdica) | la Glosa | john-gill/ROM/6 |
+| Hiddekel | Hidekel | john-gill/GEN/2 |
+| Shushan | Susán | john-gill/GEN/2 |
+| Pison | Pisón | john-gill/GEN/2 |
+| Ashur | Asur | john-gill/GEN/2 |
+| Colchis | Cólquide | john-gill/GEN/2 |
+| Scythia | Escitia | john-gill/GEN/2 |
+| manuduction | manuducción | john-gill/GEN/2 |
+| Methusael | Metusael | john-gill/GEN/4 |
+| Zillah | Zila | john-gill/GEN/4 |
+| Mehujael | Mehujael | john-gill/GEN/4 |
+| Nod | Nod | john-gill/GEN/4 |
+| livery and seisin | entrega y toma de posesión | john-gill/GEN/14 |
+| Hobah | Hoba | john-gill/GEN/14 |
+| Shaveh | Save | john-gill/GEN/14 |
+| Leshem | Lesem | john-gill/GEN/14 |
+| Scythopolis | Escitópolis | john-gill/GEN/14 |
+| Chittim | Quitim | john-gill/GEN/9 |
+| Janus | Jano | john-gill/GEN/9 |
+| Chronus | Crono | john-gill/GEN/9 |
+| Jonathan Ben Uzziel | Jonatán ben Uziel | john-gill/GEN/9 |
+| the generation of the division | la generación de la división | john-gill/GEN/10 |
+| dog star | la Canícula | john-gill/GEN/10 |
+| Arabia Petraea | Arabia Pétrea | john-gill/GEN/16 |
+| slimepits | pozos de betún | john-gill/GEN/19 |
+| Lake Asphaltites | lago Asfaltites | john-gill/GEN/19 |
+| Admah | Adma | john-gill/GEN/19 |
+| Zeboiim | Zeboim | john-gill/GEN/19 |
+| Didacus Almagrus | Diego de Almagro | john-gill/GEN/19 |
+| pottage | potaje | john-gill/GEN/25 |
+| venison | caza | john-gill/GEN/25 |
+| Pyrrhus and Rufus | Pirro y Rufo | john-gill/GEN/25 |
+| Shem the great | Sem el Grande | john-gill/GEN/25 |
+| Chesed | Chesed (la RVA dice «Chêsed»; la revisión de citas no aceptó «Quesed»: falta fijar la forma) | john-gill/GEN/22 |
+| Kemuel | Kemuel | john-gill/GEN/22 |
+| Pildash | Pildas | john-gill/GEN/22 |
+| Jidlaph | Jidlaf | john-gill/GEN/22 |
+| Reumah | Reúma | john-gill/GEN/22 |
+| Thahash | Taas | john-gill/GEN/22 |
+| Maachah | Maaca | john-gill/GEN/22 |
+| Buzites | buzitas | john-gill/GEN/22 |
+| Camelites | camelitas | john-gill/GEN/22 |
+| Cossaeans | coseos | john-gill/GEN/22 |
+| Elymais | Elimaida | john-gill/GEN/22 |
+| Hadad (Gn 36:36) | Adad | john-gill/GEN/36 |
+| Baalhanan | Baalanán | john-gill/GEN/36 |
+| Achbor | Acbor | john-gill/GEN/36 |
+| Mehetabel | Meetabel | john-gill/GEN/36 |
+| Jetheth | Jetet | john-gill/GEN/36 |
+| Iram | Hiram (forma de la RVA) | john-gill/GEN/36 |
+| Hannibal | Aníbal | john-gill/GEN/36 |
+| dukedoms | ducados | john-gill/GEN/36 |
+| Esdraelon | Esdraelón | john-gill/GEN/49 |
+| Micah (Jue 17) | Micas | john-gill/GEN/49 |
+| Ptolemais | Ptolemaida | john-gill/GEN/49 |
+| the points (hebreo) | los puntos vocálicos | john-gill/GEN/49 |
+| heir apparent | heredero legítimo | john-gill/MAT/1 |
+| peculiar people | pueblo especial | john-gill/MAT/1 |
+| Targumist | targumista | john-gill/MAT/1 |
+| Antigonus of Socho | Antígono de Soco | john-gill/MAT/3 |
+| Sadok | Sadoc | john-gill/MAT/3 |
+| Baithos/Baithus | Baitos/Baitus | john-gill/MAT/3 |
+| Baithuseans | baitusianos | john-gill/MAT/3 |
+| queen Alexandra | la reina Alejandra | john-gill/MAT/3 |
+| Canaanitish servant | siervo cananeo | john-gill/MAT/3 |
+| water baptism | bautismo en agua | john-gill/MAT/3 |
+| Lilith | Lilit | john-gill/MAT/2 |
+| Aeneas | Eneas | john-gill/MAT/2 |
+| Malthace | Maltace | john-gill/MAT/2 |
+| Antipater | Antípatro | john-gill/MAT/2 |
+| Herod Antipas | Herodes Antipas | john-gill/MAT/2 |
+| Ben Stada | Ben Stada | john-gill/MAT/2 |
+| experimental knowledge | conocimiento por experiencia | john-gill/MAT/7 |
+| Sceva | Esceva | john-gill/MAT/7 |
+| the children of the bride chamber | los hijos de la cámara nupcial | john-gill/MAT/9 |
+| minister of the synagogue | ministro de la sinagoga | john-gill/MAT/9 |
+| messenger of the congregation | mensajero de la congregación | john-gill/MAT/9 |
+| self-righteous persons | los que se tienen por justos | john-gill/MAT/9 |
+| Corban | Corbán | john-gill/MAT/15 |
+| Conem, Conach, Conas | *Conem*, *Conach*, *Conas* | john-gill/MAT/15 |
+| Shibta | Shibta | john-gill/MAT/15 |
+| head of the captivity | jefe de la cautividad | john-gill/MAT/21 |
+| fuller | lavador (como la RVA en Mr 9:3) | john-gill/MAT/17 |
+| fullers' earth | tierra de batán | john-gill/MAT/17 |
+| Valesians | valesianos | john-gill/MAT/19 |
+| eunuch of the sun | eunuco del sol | john-gill/MAT/19 |
+| Gospel church state | estado de la iglesia del evangelio | john-gill/MAT/19 |
