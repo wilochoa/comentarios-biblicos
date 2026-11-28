@@ -2078,5 +2078,11 @@
       "archivo": "traducciones/john-gill/PSA/36.md"
     }
   ],
-  "hechos": []
+  "hechos": [
+    "john-gill/JHN/1#v23-v37",
+    "john-gill/JHN/3#v18-v29",
+    "john-gill/JHN/4#v25-v38",
+    "john-gill/JHN/5#v26-v38",
+    "john-gill/JHN/6#v38-v52"
+  ]
 }
