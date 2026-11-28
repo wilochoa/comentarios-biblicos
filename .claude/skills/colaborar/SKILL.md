@@ -30,7 +30,7 @@ Di cuál es tu ID de modelo exacto (lo tienes en tu configuración, p. ej. `clau
 Repite hasta que no quede nada:
 
 1. `node scripts/siguiente.mjs --lote --limite 3`. Si la lista está vacía, el lote está completo: ve al paso 6.
-2. Lanza un subagente `traductor` por tramo, **hasta 3 en paralelo**, pasándole a cada uno el JSON completo de su tramo, tal cual, sin instrucciones extra.
+2. Lanza un subagente `traductor` por tramo, **hasta 5 en paralelo**, pasándole a cada uno el JSON completo de su tramo, tal cual, sin instrucciones extra.
 3. Cada subagente responde `OK <archivo>` o `FALLÓ <tramo>: <motivo>`, y puede traer términos nuevos.
    - Si uno falló, reinténtalo **una vez** con un subagente nuevo, pasándole el motivo. Si vuelve a fallar, borra su archivo en `trabajo/` y sigue.
    - Revisa cada archivo `OK` contra `node scripts/fuente.mjs`: citas iniciales que el original no tiene, notas reemplazadas por el versículo, calcos y frases sin sentido. Corrige y valida con `node scripts/validar.mjs <archivo>`.

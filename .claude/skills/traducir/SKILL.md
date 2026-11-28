@@ -14,7 +14,7 @@ Otros modelos pueden estar traduciendo al mismo tiempo desde otras carpetas: por
 
 ## Argumentos
 
-- `citas N` (p. ej. `/traducir citas 10`): no traduce; corrige citas del versículo de traducciones antiguas. Sigue la sección «Cuando te pidan "corrige citas N"» de `AGENTS.md` (puedes repartir un archivo por subagente `traductor`, hasta 3 en paralelo, pasándole el archivo y la lista de citas a corregir).
+- `citas N` (p. ej. `/traducir citas 10`): no traduce; corrige citas del versículo de traducciones antiguas. Sigue la sección «Cuando te pidan "corrige citas N"» de `AGENTS.md` (puedes repartir un archivo por subagente `traductor`, hasta 5 en paralelo, pasándole el archivo y la lista de citas a corregir).
 
 - Un número: cuántos tramos.
 - Un id de comentario (`tyndale`, `matthew-henry`; los de `plan.json`) → `--comentario <id>`.
@@ -31,7 +31,7 @@ Otros modelos pueden estar traduciendo al mismo tiempo desde otras carpetas: por
    - Lista vacía: informa que no queda nada pendiente para ese filtro y termina.
    - «Ya tienes una reserva vigente»: no uses `--forzar`; avisa al usuario (puede haber otra sesión en esta carpeta).
 
-4. **Traducir.** Lanza un subagente `traductor` por tramo, **hasta 3 en paralelo** (nunca más). A cada uno pásale el JSON completo de su tramo, tal cual. Espera a que terminen los del grupo antes de lanzar el siguiente.
+4. **Traducir.** Lanza un subagente `traductor` por tramo, **hasta 5 en paralelo** (nunca más). A cada uno pásale el JSON completo de su tramo, tal cual. Espera a que terminen los del grupo antes de lanzar el siguiente.
    **Al terminar cada grupo**, corre `node scripts/entregar.mjs --parcial`: sube lo hecho, conserva la reserva y deja ver el avance en https://comentarios.iglesy.net/avance/.
 
 5. **Revisar resultados.** Cada subagente responde `OK <archivo>` o `FALLÓ <tramo>: <motivo>`, y puede traer términos nuevos.
