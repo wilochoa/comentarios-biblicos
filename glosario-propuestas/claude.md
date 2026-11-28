@@ -26,3 +26,7 @@
 | Blandina | Blandina | John Gill, Juan 18–19 |
 | Bethezob | Betezob | John Gill, Juan 18–19 |
 | Aijeleth Shahar | *Ajelet Sahar* | John Gill, Juan 18–19 |
+| creatureship | condición de criatura | John Gill, Romanos 9 |
+| vessels of honour / of dishonour | vasos de honra / vasos de deshonra | John Gill, Romanos 9 |
+| will of command / will of purpose | voluntad de mandato / voluntad de propósito | John Gill, Romanos 9 |
+| vindictive justice | justicia vindicativa | John Gill, Romanos 9 |
