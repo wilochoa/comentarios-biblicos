@@ -827,3 +827,8 @@
 | Rome Papal | la Roma papal | John Gill, Isaías 49 |
 | latter day glory | la gloria de los últimos días | John Gill, Isaías 49 |
 | young converts | nuevos convertidos | John Gill, Isaías 49 |
+| Waldenses | valdenses | John Gill, Isaías 57 y 59 |
+| Bohemian brethren | hermanos bohemios | John Gill, Isaías 57 y 59 |
+| pluralities | acumulación de cargos | John Gill, Isaías 57 y 59 |
+| Ottoman Turks | turcos otomanos | John Gill, Isaías 57 y 59 |
+| Tartars | tártaros | John Gill, Isaías 57 y 59 |
