@@ -589,3 +589,5 @@
 | translation (de Enoc) | traslado | John Gill, Hebreos 11 |
 | traditionary elders | ancianos de la tradición | John Gill, Hebreos 11 |
 | ark of the testimony | arca del testimonio | John Gill, Hebreos 10 |
+| Tiphereth | Tiféret | John Gill, Hebreos 8 |
+| Dr. Pocock | el doctor Pocock | John Gill, Hebreos 8 |
