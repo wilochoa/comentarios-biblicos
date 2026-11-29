@@ -199,3 +199,14 @@
 | angari | *angari* | John Gill, Mateo 5 y 10 |
 | Gablan | Gablan | John Gill, Mateo 5 y 10 |
 | Obed Edom | Obed-edom | John Gill, Mateo 5 y 10 |
+| Syrophoenicians | sirofenicios | John Gill, Mateo 12–15 |
+| Magdala | Magdala | John Gill, Mateo 12–15 |
+| Pharaohnecho | el faraón Necao | John Gill, Mateo 12–15 |
+| Chammath | Chammath | John Gill, Mateo 12–15 |
+| seah | *seah* (pl. *seahs*) | John Gill, Mateo 12–15 |
+| kab | cab | John Gill, Mateo 12–15 |
+| John the faster | Juan el Ayunador | John Gill, Mateo 12–15 |
+| Wyclif | Wiclef | John Gill, Mateo 12–15 |
+| R. Simeon ben Chelphetha | R. Simeón ben Chelphetha | John Gill, Mateo 12–15 |
+| night days (nychthemeron) | noche-días | John Gill, Mateo 12–15 |
+| criminal conversation (adulterio) | trato criminal | John Gill, Mateo 12–15 |
