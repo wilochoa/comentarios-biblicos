@@ -593,3 +593,23 @@
 | Dr. Pocock | el doctor Pocock | John Gill, Hebreos 8 |
 | officious lie | mentira oficiosa | John Gill, Efesios 4 |
 | jocose lie | mentira jocosa | John Gill, Efesios 4 |
+| Saddochus | Sadoc | John Gill, Hechos 5 |
+| Gaulonite | gaulonita | John Gill, Hechos 5 |
+| R. Jochanan the shoemaker | R. Johanán el zapatero | John Gill, Hechos 5 |
+| Cyrenius | Cirenio | John Gill, Hechos 5 |
+| profluvious person | persona con flujo | John Gill, Hechos 8 |
+| Strato's tower | torre de Estratón | John Gill, Hechos 8 |
+| Bethzur | Bet-sur | John Gill, Hechos 8 |
+| Borchardus | Borcardo | John Gill, Hechos 8 |
+| Sicelech | Siclag | John Gill, Hechos 8 |
+| Eleutherus (río) | Eleutero | John Gill, Hechos 8 |
+| Aelia | Elia | John Gill, Hechos 8 |
+| Shelomith | Selomit | John Gill, Hechos 7 |
+| Dibri | Dibri | John Gill, Hechos 7 |
+| Zipporah | Séfora | John Gill, Hechos 7 |
+| Erythrus | Eritro | John Gill, Hechos 7 |
+| Areopolis | Areópolis | John Gill, Hechos 7 |
+| Pharan | Farán | John Gill, Hechos 7 |
+| Zagnugael | Zagnugael | John Gill, Hechos 7 |
+| Stephens's copy | uno de los ejemplares de Stephens | John Gill, Hechos 7 |
+| the Rabbans | los rabinos (título rabán) | John Gill, Hechos 7 |
