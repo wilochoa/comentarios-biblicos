@@ -1240,3 +1240,6 @@
 | whoremonger (kadesh) | fornicario | John Gill, Deuteronomio 22–25 |
 | pluck off the shoe | quitar el zapato (RVA: descalzar) | John Gill, Deuteronomio 22–25 |
 | stone (peso) | piedra | John Gill, Deuteronomio 22–25 |
+| parentalia | *parentalia* | John Gill, Deuteronomio 26–28 |
+| blasting (Dt 28:22) | tizón | John Gill, Deuteronomio 26–28 |
+| St. Anthony's fire | fuego de San Antonio | John Gill, Deuteronomio 26–28 |
