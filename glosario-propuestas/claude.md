@@ -782,3 +782,7 @@
 | thank offering | ofrenda de acción de gracias | John Gill, Proverbios 7 |
 | Thyatirian church state | estado de la iglesia de Tiatira | John Gill, Proverbios 7 |
 | Popery | papado | John Gill, Proverbios 7 |
+| intermediate sabbath | el sábado intermedio | John Gill, Hechos 13 |
+| impetratively | por impetración | John Gill, Hechos 13 |
+| applicatively | por aplicación | John Gill, Hechos 13 |
+| metropolitan (sede) | sede metropolitana | John Gill, Hechos 13 |
