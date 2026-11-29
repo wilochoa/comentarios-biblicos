@@ -1530,3 +1530,14 @@
 | Jupiter Fidius | Júpiter Fidio | John Gill, Jueces 7–8 |
 | witch of Endor | la hechicera de Endor | John Gill, 1 Samuel 15 |
 | Baebius | Bebio | John Gill, 1 Samuel 15 |
+| Ziphites | zifeos | John Gill, 1 Samuel 23–26 |
+| Hachilah | Haquila | John Gill, 1 Samuel 23–26 |
+| Abishai | Abisai | John Gill, 1 Samuel 23–26 |
+| Zeruiah | Sarvia | John Gill, 1 Samuel 23–26 |
+| Engedi | Engadi | John Gill, 1 Samuel 23–26 |
+| Fortunatus Scacchus | Fortunato Scacchi | John Gill, 1 Samuel 23–26 |
+| meiosis | meiosis | John Gill, 1 Samuel 23–26 |
+| Maon | Maón | John Gill, 1 Samuel 23–26 |
+| Selahammahlekoth | Sela-hama-lecot | John Gill, 1 Samuel 23–26 |
+| Echela | Echela | John Gill, 1 Samuel 23–26 |
+| Masada | Masada | John Gill, 1 Samuel 23–26 |
