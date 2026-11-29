@@ -274,3 +274,8 @@
 | Chazans | *chazanes* | John Gill, Mateo 24 |
 | vulture eagle (Gypaeetos) | águila buitre (*gypaetos*) | John Gill, Mateo 24 |
 | Doeg the Edomite | Doeg el idumeo | John Gill, Salmo 37 |
+| Taberah | Tabera | John Gill, Salmo 78 |
+| Dathan | Datán | John Gill, Salmo 78 |
+| Abiram | Abiram | John Gill, Salmo 78 |
+| Kusterus | Kusterus | John Gill, Salmo 78 |
+| Suidas | Suidas | John Gill, Salmo 78 |
