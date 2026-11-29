@@ -1244,3 +1244,13 @@
 | blasting (Dt 28:22) | tizón | John Gill, Deuteronomio 26–28 |
 | St. Anthony's fire | fuego de San Antonio | John Gill, Deuteronomio 26–28 |
 | Hasmonaeans | asmoneos | John Gill, Deuteronomio 33 |
+| Abelshittim | Abel-sitim | John Gill, Josué 2 |
+| Maasia | Maasías | John Gill, Josué 2 |
+| Neriah | Nerías | John Gill, Josué 2 |
+| Salmon | Salmón | John Gill, Josué 2 |
+| Adummim | Adumim | John Gill, Josué 2 |
+| Ogmius | Ogmio | John Gill, Josué 2 |
+| Quarantania | Quarantania | John Gill, Josué 2 |
+| rereward | retaguardia | John Gill, Josué 6–7 |
+| Shebarim | Sebarim | John Gill, Josué 6–7 |
+| Zarhites | zeraítas | John Gill, Josué 6–7 |
