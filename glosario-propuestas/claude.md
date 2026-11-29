@@ -1269,3 +1269,34 @@
 | secundine | secundinas | John Gill, Deuteronomio 28 |
 | afterbirth | placenta | John Gill, Deuteronomio 28 |
 | blighted and blasted | el tizón y el añublo | John Gill, Deuteronomio 28 |
+| hough | desjarretar | John Gill, Josué 11 |
+| rendezvous | punto de reunión | John Gill, Josué 11 |
+| campaign country | campiña | John Gill, Josué 11 |
+| principalities (of the Philistines) | satrapías | John Gill, Josué 11 |
+| Geshuri | Gesuri | John Gill, Josué 12–13 |
+| Maachathites | maacateos | John Gill, Josué 12–13 |
+| Mearah | Meara | John Gill, Josué 12–13 |
+| Giblites | gibleos | John Gill, Josué 12–13 |
+| Zarethshahar | Zeretsahar | John Gill, Josué 12–13 |
+| Zaphon | Safón | John Gill, Josué 12–13 |
+| Ramathmizpeh | Ramat-mizpa | John Gill, Josué 12–13 |
+| Bamothbaal | Bamot-baal | John Gill, Josué 12–13 |
+| Bethjeshimoth | Bet-jesimot | John Gill, Josué 12–13 |
+| Salcah | Salca | John Gill, Josué 12–13 |
+| Mephaath | Mefaat | John Gill, Josué 12–13 |
+| Hoham | Oham (RVA Jos 10:3) | John Gill, Josué 12–13 |
+| Piram | Fiream | John Gill, Josué 12–13 |
+| Japhia | Jafía | John Gill, Josué 12–13 |
+| Jarmuth | Jarmut | John Gill, Josué 12–13 |
+| Gittahhepher | Git-hefer | John Gill, Josué 12–13 |
+| Shimronmeron | Simrón-merón | John Gill, Josué 12–13 |
+| Achshaph | Acsaf | John Gill, Josué 12–13 |
+| Jokneam | Jocneam | John Gill, Josué 12–13 |
+| Tappuah | Tapúa | John Gill, Josué 12–13 |
+| Aphek | Afec | John Gill, Josué 12–13 |
+| Lasharon | Lasarón | John Gill, Josué 12–13 |
+| Diocaesarea | Diocesarea | John Gill, Josué 12–13 |
+| Zippore | Séforis | John Gill, Josué 12–13 |
+| Legio | Legio | John Gill, Josué 12–13 |
+| Galgala | Gálgala | John Gill, Josué 12–13 |
+| Masaloth | Masalot | John Gill, Josué 12–13 |
