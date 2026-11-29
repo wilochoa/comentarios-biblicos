@@ -75,3 +75,21 @@
 | foolish saint | santo necio | John Gill, Mateo 3 y 5 |
 | bench of three | tribunal de tres | John Gill, Mateo 3 y 5 |
 | masters of the rod and scourge | señores de la vara y del azote | John Gill, Mateo 3 y 5 |
+| Eliezer ben Azariah | Eliezer ben Azarías | John Gill, Mateo 6–10 |
+| Elisha ben Abuijah | Elisa ben Abuya | John Gill, Mateo 6–10 |
+| the Hebrew edition of Matthew by Munster | la edición hebrea de Mateo hecha por Munster | John Gill, Mateo 6–10 |
+| chazan | *chazan* (ministro de la congregación) | John Gill, Mateo 6–10 |
+| speaker / interpreter (de un doctor judío) | orador / intérprete | John Gill, Mateo 6–10 |
+| Judah bar Nachmani | Judá bar Najmani | John Gill, Mateo 6–10 |
+| R. Shilla | R. Shila | John Gill, Mateo 6–10 |
+| Beelsamin | Beelsamín | John Gill, Mateo 6–10 |
+| Ekronites | ecronitas | John Gill, Mateo 6–10 |
+| Munster's Hebrew Gospel | Evangelio hebreo de Munster | John Gill, Mateo 6–10 |
+| Gemarists | gemaristas | John Gill, Mateo 6–10 |
+| mezuzah | mezuzá | John Gill, Mateo 6–10 |
+| vetches | vezas | John Gill, Mateo 6–10 |
+| hog herd | porquero | John Gill, Mateo 6–10 |
+| profluvious woman / person | mujer con flujo / persona con flujo | John Gill, Mateo 6–10 |
+| the greater profluvious woman | la mujer de flujo mayor | John Gill, Mateo 6–10 |
+| furnace (kirah, Misná) | fogón | John Gill, Mateo 6–10 |
+| mammon (en citas rabínicas) | mammón | John Gill, Mateo 6–10 |
