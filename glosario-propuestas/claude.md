@@ -996,3 +996,12 @@
 | Thurians | turios | John Gill, Éxodo 21 |
 | Charondas | Carondas | John Gill, Éxodo 21 |
 | Favorinus | Favorino | John Gill, Éxodo 21 |
+| Pancirollus | Pancirolo | John Gill, Éxodo 30 |
+| Dionysius Periegetes | Dionisio Periegeta | John Gill, Éxodo 30 |
+| onycha | uña aromática (RVA); ónice | John Gill, Éxodo 30 |
+| stacte | estacte | John Gill, Éxodo 30 |
+| galbanum | gálbano | John Gill, Éxodo 30 |
+| habergeon | coselete | John Gill, Éxodo 28 |
+| curious girdle | cinto (del efod) | John Gill, Éxodo 28 |
+| robe of the ephod | manto del efod | John Gill, Éxodo 28 |
+| plate (of pure gold) | plancha | John Gill, Éxodo 28 |
