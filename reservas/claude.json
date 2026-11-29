@@ -3029,5 +3029,11 @@
       "archivo": "traducciones/john-gill/1KI/22.md"
     }
   ],
-  "hechos": []
+  "hechos": [
+    "john-gill/LEV/11#v41-v47",
+    "john-gill/DEU/28#v59-v68",
+    "john-gill/DEU/32#v17-v26",
+    "john-gill/DEU/33#v28-v29",
+    "john-gill/JOS/15#v27-v63"
+  ]
 }
