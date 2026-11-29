@@ -210,3 +210,6 @@
 | R. Simeon ben Chelphetha | R. Simeón ben Chelphetha | John Gill, Mateo 12–15 |
 | night days (nychthemeron) | noche-días | John Gill, Mateo 12–15 |
 | criminal conversation (adulterio) | trato criminal | John Gill, Mateo 12–15 |
+| head money | impuesto por cabeza | John Gill, Mateo 17 |
+| stater | estatero | John Gill, Mateo 17 |
+| half a crown | media corona | John Gill, Mateo 17 |
