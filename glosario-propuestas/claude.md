@@ -951,3 +951,4 @@
 | bonnet | bonete | John Gill, Éxodo 27–30 |
 | taches | corchetes o broches | John Gill, Éxodo 27–30 |
 | aroura | arura | John Gill, Éxodo 27–30 |
+| brasiers | broncistas | John Gill, Éxodo 31 |
