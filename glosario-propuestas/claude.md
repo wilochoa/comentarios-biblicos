@@ -662,3 +662,11 @@
 | Forerius | Forerius | John Gill, Isaías 5 |
 | rood | *rood* | John Gill, Isaías 5 |
 | poles or perches | pértigas o perchas | John Gill, Isaías 5 |
+| Keri | *Keri* | John Gill, Isaías 9 |
+| Cetib | *Cetib* | John Gill, Isaías 9 |
+| huzzas | vítores | John Gill, Isaías 9 |
+| Peraea | Perea | John Gill, Isaías 9 |
+| Calneh | Calne | John Gill, Isaías 10 |
+| Ctesiphon | Ctesifonte | John Gill, Isaías 10 |
+| Armillus | Armilo | John Gill, Isaías 11 |
+| nursing fathers | ayos (Is 49:23 RVA) | John Gill, Isaías 11 |
