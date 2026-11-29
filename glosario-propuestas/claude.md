@@ -270,3 +270,6 @@
 | Karaites, or Scripturarians | caraítas, o escrituarios | John Gill, Mateo 5 y 12 |
 | Hasideans | hasideos | John Gill, Mateo 5 y 12 |
 | Cabbalists | cabalistas | John Gill, Mateo 5 y 12 |
+| chamber of vessels | cámara de los utensilios | John Gill, Mateo 24 |
+| Chazans | *chazanes* | John Gill, Mateo 24 |
+| vulture eagle (Gypaeetos) | águila buitre (*gypaetos*) | John Gill, Mateo 24 |
