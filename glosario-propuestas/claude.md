@@ -1518,3 +1518,13 @@
 | Paneas | Paneas | John Gill, Josué 19 |
 | Balbec | Baalbek | John Gill, Josué 19 |
 | earnest (de la herencia) | arras | John Gill, Josué 19 |
+| Bethshittah | Bet-sita | John Gill, Jueces 7–8 |
+| Zererath | Cerera | John Gill, Jueces 7–8 |
+| Abelmeholah | Abel-mehola | John Gill, Jueces 7–8 |
+| Tabbath | Tabat | John Gill, Jueces 7–8 |
+| Corax (peña) | Córax | John Gill, Jueces 7–8 |
+| Cabiri | cabiros | John Gill, Jueces 7–8 |
+| Argonauts | argonautas | John Gill, Jueces 7–8 |
+| Jerombalus | Jerombalo | John Gill, Jueces 7–8 |
+| Cronus | Crono | John Gill, Jueces 7–8 |
+| Jupiter Fidius | Júpiter Fidio | John Gill, Jueces 7–8 |
