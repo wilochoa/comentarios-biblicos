@@ -409,3 +409,6 @@
 | nervous spirits | espíritus nerviosos | John Gill, Marcos 2 y 5 |
 | scorbutic palsy | parálisis escorbútica | John Gill, Marcos 2 y 5 |
 | the way of the roofs / the door of the roofs | el camino de los techos / la puerta de los techos | John Gill, Marcos 2 y 5 |
+| laver (mikveh) | pila | John Gill, Marcos 7 y 10 |
+| brazen vessels | vasos de bronce | John Gill, Marcos 7 y 10 |
+| bill of refusal | carta de rechazo | John Gill, Marcos 7 y 10 |
