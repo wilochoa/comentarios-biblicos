@@ -754,3 +754,15 @@
 | Telassar | Telasar | John Gill, Isaías 36–37 |
 | Hena | Hena | John Gill, Isaías 36–37 |
 | Ivah | Iva | John Gill, Isaías 36–37 |
+| Croesus | Creso | John Gill, Isaías 45 |
+| Evilmerodach | Evil-merodac | John Gill, Isaías 45 |
+| Semiramis | Semíramis | John Gill, Isaías 45 |
+| Zoroastres | Zoroastro | John Gill, Isaías 45 |
+| Oromazes | Oromazes | John Gill, Isaías 45 |
+| Arimanius | Arimanio | John Gill, Isaías 45 |
+| Astyages | Astiages | John Gill, Isaías 45 |
+| Gobryas | Gobrias | John Gill, Isaías 45 |
+| Jupiter | Júpiter | John Gill, Isaías 45 |
+| Jesuits | jesuitas | John Gill, Isaías 47 |
+| almanac makers | fabricantes de almanaques | John Gill, Isaías 47 |
+| Dr. Prideaux | el doctor Prideaux | John Gill, Isaías 47 |
