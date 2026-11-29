@@ -879,3 +879,11 @@
 | auricular confession | confesión auricular | John Gill, Santiago 5 |
 | backsliding professor | profesante descarriado | John Gill, Santiago 5 |
 | enditer (of prayer) | el que dicta (la oración) | John Gill, Santiago 5 |
+| Nymphas | Nimfas | John Gill, Colosenses 2–4 |
+| Archippus | Arquipo | John Gill, Colosenses 2–4 |
+| Lycus | Lico | John Gill, Colosenses 2–4 |
+| Maeander | Meandro | John Gill, Colosenses 2–4 |
+| Galen | Galeno | John Gill, Colosenses 2–4 |
+| schoolmen | escolásticos | John Gill, Colosenses 2–4 |
+| antitypical tabernacle | tabernáculo antitípico | John Gill, Colosenses 2–4 |
+| Maschil | *Maschil* | John Gill, Colosenses 2–4 |
