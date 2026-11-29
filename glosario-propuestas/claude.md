@@ -253,3 +253,5 @@
 | nose of wax | nariz de cera | John Gill, Salmo 74 |
 | works of supererogation | obras de supererogación | John Gill, Salmo 74 |
 | Ichthyophagy | ictiófagos | John Gill, Salmo 74 |
+| Assideans | asideos | John Gill, Salmo 79 |
+| Pompey | Pompeyo | John Gill, Salmo 79 |
