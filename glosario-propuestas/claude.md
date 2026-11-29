@@ -1161,3 +1161,10 @@
 | lapwing | avefría | John Gill, Levítico 11 |
 | redshank | archibebe | John Gill, Levítico 11 |
 | flitter mouse | ratón volador | John Gill, Levítico 11 |
+| Corcyraeans | corcirenses | John Gill, Levítico 27 |
+| Syphnians | sifnios | John Gill, Levítico 27 |
+| Pelasgi | pelasgos | John Gill, Levítico 27 |
+| Chaskuni | Chaskuni | John Gill, Levítico 27 |
+| tenants at will | arrendatarios a voluntad del dueño | John Gill, Levítico 25 |
+| inmate | inquilino | John Gill, Levítico 25 |
+| suburbs (de las ciudades levíticas) | ejidos | John Gill, Levítico 25 |
