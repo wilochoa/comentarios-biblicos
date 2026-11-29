@@ -243,3 +243,8 @@
 | lachrymatories / tear bottles | lacrimatorios / frascos de lágrimas | John Gill, Salmos 55–56 |
 | Rome Pagan | la Roma pagana | John Gill, Salmos 55–56 |
 | deliquium | *deliquium* (desfallecimiento) | John Gill, Salmo 61 |
+| expectation (Sal 62:5) | expectación | John Gill, Salmo 62 |
+| Ben Napthali | Ben Neftalí | John Gill, Salmo 62 |
+| Ben Asher | Ben Aser | John Gill, Salmo 62 |
+| R. Jonah | R. Jonás | John Gill, Salmo 62 |
+| Sephirot | *sefirot* | John Gill, Salmo 62 |
