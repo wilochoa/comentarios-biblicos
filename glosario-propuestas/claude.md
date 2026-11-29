@@ -355,3 +355,6 @@
 | concision | cortamiento | John Gill, Hechos intro, Filipenses 3–4 |
 | pious fraud | fraude piadoso | John Gill, Hechos 1 |
 | Rabbenu Hakadosh | Rabenu Hakadosh | John Gill, Hechos 1 |
+| Tamchui | *Tamchui* («el plato de las limosnas») | John Gill, Hechos 6 |
+| efficacious grace | gracia eficaz | John Gill, Hechos 6 |
+| Roman martyrology | martirologio romano | John Gill, Hechos 6 |
