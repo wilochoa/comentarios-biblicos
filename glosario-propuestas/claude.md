@@ -916,3 +916,13 @@
 | Putiel | Futiel | John Gill, Éxodo 6–9 |
 | Korhites | coritas | John Gill, Éxodo 6–9 |
 | Hebronites | hebronitas | John Gill, Éxodo 6–9 |
+| French crowns | escudos franceses | John Gill, Éxodo 12–14 |
+| Latopolis | Latópolis | John Gill, Éxodo 12–14 |
+| Pihahiroth | Pi-hahirot | John Gill, Éxodo 12–14 |
+| Baalzephon | Baalzefón (RVA) | John Gill, Éxodo 12–14 |
+| Etham | Etam | John Gill, Éxodo 12–14 |
+| Ezekiel the tragedian | Ezequiel el trágico | John Gill, Éxodo 12–14 |
+| horehound | marrubio | John Gill, Éxodo 12–14 |
+| endive | endibia | John Gill, Éxodo 12–14 |
+| tansie | tanaceto | John Gill, Éxodo 12–14 |
+| Misnic commentators | comentaristas de la Misná | John Gill, Éxodo 12–14 |
