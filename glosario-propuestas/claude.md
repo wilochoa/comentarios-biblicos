@@ -704,3 +704,7 @@
 | paper reeds | cañas de papel | John Gill, Isaías 19–20 |
 | Sethon | Setón | John Gill, Isaías 19–20 |
 | lake of Moeris | lago Meris | John Gill, Isaías 19–20 |
+| crowning city | la coronada (RVA) | John Gill, Isaías 22–23 |
+| merchant city | ciudad mercante | John Gill, Isaías 22–23 |
+| Sochenite | sochenita | John Gill, Isaías 22–23 |
+| amarcal | *amarcal* | John Gill, Isaías 22–23 |
