@@ -647,3 +647,13 @@
 | Tavium | Tavio | John Gill, Gálatas 1 |
 | Pessinus | Pesinunte | John Gill, Gálatas 1 |
 | Gallo Graecia | Galogrecia | John Gill, Gálatas 1 |
+| Ben Syra | Ben Sira | John Gill, Isaías intro |
+| Tully | Tulio | John Gill, Isaías intro |
+| Demosthenes | Demóstenes | John Gill, Isaías intro |
+| Siloam | Siloé | John Gill, Isaías intro |
+| Lives of the Prophets | *Vidas de los profetas* | John Gill, Isaías intro |
+| Ascension of Isaiah | *Ascensión de Isaías* | John Gill, Isaías intro |
+| scheme of grace | plan de la gracia | John Gill, Gálatas 5 |
+| Christ's freemen | los libertos de Cristo | John Gill, Gálatas 5 |
+| handwriting of ordinances | cédula de los ritos (Col 2:14 RVA) | John Gill, Gálatas 5 |
+| Gospel dispensation | dispensación del evangelio | John Gill, Isaías 1 |
