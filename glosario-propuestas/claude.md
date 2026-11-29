@@ -326,3 +326,12 @@
 | sabbath day's journey | camino de un sábado | John Gill, Mateo 13 y 23 |
 | fuller's club | mazo de lavador | John Gill, Mateo 13 y 23 |
 | everlasting burnings | llamas eternas | John Gill, Mateo 13 y 23 |
+| dogflies | moscas de perro | John Gill, Salmos 104–106 |
+| murrain | peste del ganado | John Gill, Salmos 104–106 |
+| privy counsellors | consejeros privados | John Gill, Salmos 104–106 |
+| jackal | chacal | John Gill, Salmos 104–106 |
+| Malabarians | malabares | John Gill, Salmos 104–106 |
+| Thessalians | tesalios | John Gill, Salmos 104–106 |
+| Olympiodorus | Olimpiodoro | John Gill, Salmos 104–106 |
+| perfectionists | perfeccionistas | John Gill, Salmos 104–106 |
+| lustration | lustración | John Gill, Salmos 104–106 |
