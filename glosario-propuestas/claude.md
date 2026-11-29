@@ -279,3 +279,7 @@
 | Abiram | Abiram | John Gill, Salmo 78 |
 | Kusterus | Kusterus | John Gill, Salmo 78 |
 | Suidas | Suidas | John Gill, Salmo 78 |
+| Trajan | Trajano | John Gill, Salmo 95 |
+| Polybius | Polibio | John Gill, Salmo 95 |
+| Cyrnon (isla) | Cirno | John Gill, Salmo 95 |
+| penetrals | penetrales | John Gill, Salmo 95 |
