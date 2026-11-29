@@ -631,3 +631,9 @@
 | enthusiast | iluminado | John Gill, Lucas 4 |
 | morbific matter | materia morbífica | John Gill, Lucas 4 |
 | non-naturals | cosas no naturales | John Gill, Lucas 4 |
+| byssus | biso | John Gill, Lucas 16 |
+| bombycines | bombicinos | John Gill, Lucas 16 |
+| Bither | Betar | John Gill, Lucas 17 |
+| Rabban Simeon ben Gamaliel | Rabán Simeón ben Gamaliel | John Gill, Lucas 17 |
+| smiles of heaven | sonrisas del cielo | John Gill, Lucas 18 |
+| pardoning grace and mercy | la gracia y la misericordia que perdonan | John Gill, Lucas 18 |
