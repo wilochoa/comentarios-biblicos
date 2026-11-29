@@ -338,3 +338,18 @@
 | social worshippers | compañeros en la adoración | John Gill, Efesios 1 |
 | actual or ordinative power / absolute power | poder actual u ordenado / poder absoluto | John Gill, Efesios 3 |
 | fiducial and appropriating (knowledge) | de confianza y de apropiación | John Gill, Efesios 3 |
+| Severiani | severianos | John Gill, Hechos intro, Filipenses 3–4 |
+| Tatian | Taciano | John Gill, Hechos intro, Filipenses 3–4 |
+| Tiberias | Tiberíades | John Gill, Hechos intro, Filipenses 3–4 |
+| moderation (Fil 4:5) | moderación | John Gill, Hechos intro, Filipenses 3–4 |
+| true yoke fellow / Syzygus | verdadero compañero de yugo / «Syzygus» | John Gill, Hechos intro, Filipenses 3–4 |
+| judgment of charity | juicio de caridad | John Gill, Hechos intro, Filipenses 3–4 |
+| throne of grace | trono de la gracia | John Gill, Hechos intro, Filipenses 3–4 |
+| the eternal Three | los tres eternos | John Gill, Hechos intro, Filipenses 3–4 |
+| council of peace | consejo de paz | John Gill, Hechos intro, Filipenses 3–4 |
+| Euodias | Euodias | John Gill, Hechos intro, Filipenses 3–4 |
+| Syntyche | Síntique | John Gill, Hechos intro, Filipenses 3–4 |
+| Clemens Romanus | Clemente Romano | John Gill, Hechos intro, Filipenses 3–4 |
+| Epaphroditus | Epafrodito | John Gill, Hechos intro, Filipenses 3–4 |
+| impetration | impetración | John Gill, Hechos intro, Filipenses 3–4 |
+| concision | cortamiento | John Gill, Hechos intro, Filipenses 3–4 |
