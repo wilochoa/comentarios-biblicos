@@ -1030,3 +1030,18 @@
 | wave offering | ofrenda mecida (RVA) | John Gill, Levítico 7 |
 | heave offering | ofrenda elevada | John Gill, Levítico 7 |
 | pancakes | tortas de sartén | John Gill, Levítico 7 |
+| new mother | parturienta | John Gill, Levítico 12 |
+| purifying (Lv 12) | purgación (RVA) | John Gill, Levítico 12 |
+| Mechoser Cippurim | *Mechoser Cippurim* | John Gill, Levítico 14 |
+| chamber of the lepers | cámara de los leprosos | John Gill, Levítico 14 |
+| gate of Nicanor | puerta de Nicanor | John Gill, Levítico 14 |
+| Rosh Beth Ab | *Rosh Beth Ab* | John Gill, Levítico 16 |
+| Calphi | *Calphi* | John Gill, Levítico 16 |
+| running of the reins | flujo de los riñones | John Gill, Levítico 15 |
+| nocturnal pollution | polución nocturna | John Gill, Levítico 15 |
+| profluvious | que padece flujo | John Gill, Levítico 15 |
+| proud flesh | carne fungosa | John Gill, Levítico 13 |
+| rising (lepra) | hinchazón (tumor en la RVA) | John Gill, Levítico 13 |
+| bright spot | mancha blanca | John Gill, Levítico 13 |
+| scab | postilla | John Gill, Levítico 13 |
+| boil | apostema | John Gill, Levítico 13 |
