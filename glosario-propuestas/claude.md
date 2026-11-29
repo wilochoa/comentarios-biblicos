@@ -257,3 +257,16 @@
 | Pompey | Pompeyo | John Gill, Salmo 79 |
 | common person (Cristo como representante) | persona pública | John Gill, Romanos 8 |
 | foreknowledge / prescience | presciencia / conocimiento anticipado | John Gill, Romanos 8 |
+| Joanna | Juana | John Gill, Mateo 5 y 12 |
+| Chuza | Chuza | John Gill, Mateo 5 y 12 |
+| Susanna | Susana | John Gill, Mateo 5 y 12 |
+| Mary Magdalene | María Magdalena | John Gill, Mateo 5 y 12 |
+| Joses | José | John Gill, Mateo 5 y 12 |
+| Zemargad | Zemargad | John Gill, Mateo 5 y 12 |
+| Maqueda | Maqueda | John Gill, Mateo 5 y 12 |
+| Balkis | Balkis | John Gill, Mateo 5 y 12 |
+| Nicaulis | Nicaulis | John Gill, Mateo 5 y 12 |
+| besom | escoba | John Gill, Mateo 5 y 12 |
+| Karaites, or Scripturarians | caraítas, o escrituarios | John Gill, Mateo 5 y 12 |
+| Hasideans | hasideos | John Gill, Mateo 5 y 12 |
+| Cabbalists | cabalistas | John Gill, Mateo 5 y 12 |
