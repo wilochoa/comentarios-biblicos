@@ -976,3 +976,7 @@
 | Gentilism | gentilidad | John Gill, 1 Pedro 1–2 |
 | Sephira | sefirá | John Gill, 1 Pedro 1–2 |
 | Cabalistic tree | árbol cabalístico | John Gill, 1 Pedro 1–2 |
+| Eliezer | Eliezer | John Gill, Éxodo 4 |
+| Balaam | Balaam | John Gill, Éxodo 4 |
+| Horeb | Horeb | John Gill, Éxodo 4 |
+| Grand Cairo | el Gran Cairo | John Gill, Éxodo 4 |
