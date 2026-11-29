@@ -1376,3 +1376,7 @@
 | Thallus | Talo | John Gill, Jueces 2 |
 | Mahlon | Mahlón | John Gill, Jueces 2 |
 | Chilion | Quelión | John Gill, Jueces 2 |
+| rapparees | bandoleros | John Gill, Jueces 5–8 |
+| Belg. (versión) | versión belga | John Gill, Jueces 5–8 |
+| Carcuria | Carcuria | John Gill, Jueces 5–8 |
+| Karkor | Carcor | John Gill, Jueces 5–8 |
