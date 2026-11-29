@@ -102,3 +102,8 @@
 | Asmodeus | Asmodeo | John Gill, Mateo 12–15 |
 | Ben Talmion | Ben Talmión | John Gill, Mateo 12–15 |
 | Idumeans, Tyrians, Sidonians | idumeos, tirios, sidonios | John Gill, Mateo 12–15 |
+| under builders | constructores subalternos | John Gill, Mateo 16–20 |
+| chief master builder | principal arquitecto | John Gill, Mateo 16–20 |
+| maneh | mina | John Gill, Mateo 16–20 |
+| ob. (obolus, en sumas de dinero) | y medio (penique) | John Gill, Mateo 16–20 |
+| three pence / four pence (Maimónides) | tres denarios / cuatro denarios | John Gill, Mateo 16–20 |
