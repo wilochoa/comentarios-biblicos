@@ -236,3 +236,4 @@
 | the Delphian rock | la roca délfica | John Gill, Salmos 18 y 22 |
 | Ben Chayim | Ben Chayim | John Gill, Salmos 18 y 22 |
 | monoceros | monoceronte | John Gill, Salmos 18 y 22 |
+| afflictive providences | providencias aflictivas | John Gill, Salmo 39 |
