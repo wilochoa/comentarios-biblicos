@@ -1107,3 +1107,40 @@
 | Ahiman | Aimán | John Gill, Números 13 |
 | Sheshai | Sesai | John Gill, Números 13 |
 | perquisites (del sacerdocio) | emolumentos | John Gill, Números 18 |
+| Zalmonah | Salmona | John Gill, Números 21 |
+| Punon | Punón | John Gill, Números 21 |
+| Oboth | Obot | John Gill, Números 21 |
+| Ijeabarim | Ije-abarim | John Gill, Números 21 |
+| Mattanah | Matana | John Gill, Números 21 |
+| Jeshimon | Jesimón | John Gill, Números 21 |
+| Zephath | Sefat | John Gill, Números 21 |
+| Dibongad | Dibón-gad | John Gill, Números 21 |
+| Almondiblathaim | Almón-diblataim | John Gill, Números 21 |
+| Bunting | Bunting | John Gill, Números 21 |
+| Hydrus | hidro | John Gill, Números 21 |
+| Dipsas | dipsas | John Gill, Números 21 |
+| medina (moneda egipcia) | medina | John Gill, Números 20 |
+| Samaritan Chronicle | Crónica samaritana | John Gill, Números 25 |
+| brothel house | casa de prostitución | John Gill, Números 25 |
+| Nemuel | Nemuel | John Gill, Números 26–27 |
+| Ohad | Ohad | John Gill, Números 26–27 |
+| Zephon | Zefón | John Gill, Números 26–27 |
+| Ozni | Ozni | John Gill, Números 26–27 |
+| Machir | Maquir | John Gill, Números 26–27 |
+| Hepher | Hefer | John Gill, Números 26–27 |
+| Ahiram | Aquiram | John Gill, Números 26–27 |
+| Shupham | Sufam | John Gill, Números 26–27 |
+| Hupham | Hufam | John Gill, Números 26–27 |
+| Shuham | Súham | John Gill, Números 26–27 |
+| Serah | Sera | John Gill, Números 26–27 |
+| Libni | Libni | John Gill, Números 26–27 |
+| Shimei | Simei | John Gill, Números 26–27 |
+| Mahlah | Maala | John Gill, Números 26–27 |
+| Noah (hija de Zelofehad) | Noa | John Gill, Números 26–27 |
+| Hoglah | Hogla | John Gill, Números 26–27 |
+| Milcah | Milca | John Gill, Números 26–27 |
+| Hepherites | hefritas | John Gill, Números 26–27 |
+| Abarim | Abarim | John Gill, Números 26–27 |
+| ophiomancy | ofiomancia | John Gill, Números 24 |
+| Sethites | setitas | John Gill, Números 24 |
+| Cainites | cainitas | John Gill, Números 24 |
