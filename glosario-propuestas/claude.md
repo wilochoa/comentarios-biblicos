@@ -1427,3 +1427,7 @@
 | Toah | Toa | John Gill, Rut 2–3, 1 Samuel |
 | Xantippe | Jantipa | John Gill, Rut 2–3, 1 Samuel |
 | Jupiter Sabazius | Júpiter Sabazio | John Gill, Rut 2–3, 1 Samuel |
+| Marnas | Marnas | John Gill, 1 Samuel 6 |
+| Derceto | Derceto | John Gill, 1 Samuel 6 |
+| Apollo Pornopion | Apolo Pornopión | John Gill, 1 Samuel 6 |
+| Boeotians | beocios | John Gill, 1 Samuel 6 |
