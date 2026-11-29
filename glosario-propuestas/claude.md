@@ -335,3 +335,4 @@
 | Olympiodorus | Olimpiodoro | John Gill, Salmos 104–106 |
 | perfectionists | perfeccionistas | John Gill, Salmos 104–106 |
 | lustration | lustración | John Gill, Salmos 104–106 |
+| social worshippers | compañeros en la adoración | John Gill, Efesios 1 |
