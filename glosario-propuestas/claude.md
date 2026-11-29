@@ -1230,3 +1230,7 @@
 | chamois | gamuza | John Gill, Deuteronomio 14 |
 | poor's tithe | diezmo de los pobres | John Gill, Deuteronomio 14 |
 | second tithe | segundo diezmo | John Gill, Deuteronomio 14 |
+| avenger of blood | vengador de la sangre | John Gill, Deuteronomio 19 |
+| terumah | terumá | John Gill, Deuteronomio 18 |
+| cunning man | curandero | John Gill, Deuteronomio 18 |
+| the anointed of war | el ungido para la guerra | John Gill, Deuteronomio 20 |
