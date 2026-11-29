@@ -1528,3 +1528,5 @@
 | Jerombalus | Jerombalo | John Gill, Jueces 7–8 |
 | Cronus | Crono | John Gill, Jueces 7–8 |
 | Jupiter Fidius | Júpiter Fidio | John Gill, Jueces 7–8 |
+| witch of Endor | la hechicera de Endor | John Gill, 1 Samuel 15 |
+| Baebius | Bebio | John Gill, 1 Samuel 15 |
