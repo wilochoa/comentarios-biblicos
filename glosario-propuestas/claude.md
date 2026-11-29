@@ -557,3 +557,12 @@
 | quart | cuarto | John Gill, Lucas 16 |
 | gallon | galón | John Gill, Lucas 16 |
 | electing grace | gracia electiva | John Gill, Lucas 15 |
+| greater publican | publicano mayor | John Gill, Lucas 19 |
+| lesser publican | publicano menor | John Gill, Lucas 19 |
+| receiver general | recaudador general | John Gill, Lucas 19 |
+| Euergetes | Evérgetes | John Gill, Lucas 22 |
+| Syelus | Syelus | John Gill, Lucas 22 |
+| Phylacus | Fílaco | John Gill, Lucas 22 |
+| Cato Uticensis | Catón de Útica | John Gill, Lucas 22 |
+| Titus Aelius Hadrianus | Tito Elio Adriano | John Gill, Lucas 22 |
+| Gothic version | versión gótica | John Gill, Lucas 20 |
