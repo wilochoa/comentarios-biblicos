@@ -1262,3 +1262,7 @@
 | incense cup | taza del incienso | John Gill, Levítico 16 |
 | Massilians | masilienses | John Gill, Levítico 16 |
 | Beth Chadure | Bet-hadure | John Gill, Levítico 16 |
+| Kenath | Kenat | John Gill, Números 32 |
+| Cannatha | Canata | John Gill, Números 32 |
+| Naba | Naba | John Gill, Números 32 |
+| Segub | Segub | John Gill, Números 32 |
