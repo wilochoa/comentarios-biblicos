@@ -838,3 +838,4 @@
 | witty inventions | invenciones ingeniosas | John Gill, Proverbios 8 |
 | sound wisdom | sana sabiduría | John Gill, Proverbios 8 |
 | Lateran procession | procesión de Letrán | John Gill, Proverbios 13 |
+| Masoretes | masoretas | John Gill, Proverbios 19 |
