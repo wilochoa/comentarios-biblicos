@@ -1391,3 +1391,17 @@
 | Danaus | Dánao | John Gill, Jueces 9–13 |
 | Zorah | Sora | John Gill, Jueces 9–13 |
 | Zalalponith | Zalalponith | John Gill, Jueces 9–13 |
+| Lehi | Lehi | John Gill, Jueces 15–16 |
+| Ramathlehi | Ramat-lehi | John Gill, Jueces 15–16 |
+| Sahaph | Sahaf | John Gill, Jueces 15–16 |
+| Scanderbeg | Skanderbeg | John Gill, Jueces 15–16 |
+| Heliogabalus | Heliogábalo | John Gill, Jueces 15–16 |
+| Probus | Probo | John Gill, Jueces 15–16 |
+| Sylla | Sila | John Gill, Jueces 15–16 |
+| Vulpinaria | *Vulpinaria* | John Gill, Jueces 15–16 |
+| beam (del telar) | enjullo | John Gill, Jueces 15–16 |
+| warp | urdimbre | John Gill, Jueces 15–16 |
+| rix dollars | rixdólares | John Gill, Jueces 15–16 |
+| Milo | Milón | John Gill, Jueces 15–16 |
+| Capharsorech | Cafarsorec | John Gill, Jueces 15–16 |
+| Lyra | Lira | John Gill, Jueces 15–16 |
