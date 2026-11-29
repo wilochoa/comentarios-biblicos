@@ -539,3 +539,7 @@
 | pruta | *prutá* | John Gill, Marcos 12–13 |
 | Italian farthing | cuarto italiano | John Gill, Marcos 12–13 |
 | quadrant | cuadrante | John Gill, Marcos 12–13 |
+| daysman | árbitro (RVA, Job 9:33) | John Gill, Lucas 1–2 |
+| twelve shillings and six pence | doce chelines y seis peniques | John Gill, Lucas 1–2 |
+| strong drink | sidra (RVA) | John Gill, Lucas 1–2 |
+| house of the fathers | casa paterna | John Gill, Lucas 1–2 |
