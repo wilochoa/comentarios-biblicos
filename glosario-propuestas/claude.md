@@ -642,3 +642,8 @@
 | Limbus Patrum | *Limbus Patrum* [limbo de los padres] | John Gill, Lucas 23 |
 | self-justiciaries | los que se tienen por justos | John Gill, Hebreos 12 |
 | Beza's Claromontane copy | códice Claromontano de Beza | John Gill, Hebreos 12 |
+| Gordium | Gordio | John Gill, Gálatas 1 |
+| Ancyra | Ancira | John Gill, Gálatas 1 |
+| Tavium | Tavio | John Gill, Gálatas 1 |
+| Pessinus | Pesinunte | John Gill, Gálatas 1 |
+| Gallo Graecia | Galogrecia | John Gill, Gálatas 1 |
