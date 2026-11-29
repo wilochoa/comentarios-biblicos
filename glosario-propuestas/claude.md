@@ -502,3 +502,17 @@
 | people of the earth | el pueblo de la tierra | John Gill, Hechos 11, 13 y 15 |
 | Bar Naphli | *Bar Naphli* | John Gill, Hechos 11, 13 y 15 |
 | Derashim | *Derashim* | John Gill, Hechos 11, 13 y 15 |
+| Peripatetics | peripatéticos | John Gill, Hechos 16–20 |
+| divinity school | escuela de teología | John Gill, Hechos 16–20 |
+| Chalson | *Chalson* | John Gill, Hechos 16–20 |
+| ventriloquist | ventrílocuo | John Gill, Hechos 16–20 |
+| Pythonists / Eurycleans | pitonistas / euricleos | John Gill, Hechos 16–20 |
+| infant baptism | bautismo de infantes | John Gill, Hechos 16–20 |
+| Decuriones | decuriones | John Gill, Hechos 16–20 |
+| mastic | almáciga | John Gill, Hechos 16–20 |
+| malmsey wine | malvasía | John Gill, Hechos 16–20 |
+| the seven sleepers | los siete durmientes | John Gill, Hechos 16–20 |
+| churchwarden | mayordomo de la parroquia | John Gill, Hechos 16–20 |
+| sexton | sacristán | John Gill, Hechos 16–20 |
+| Neocorus | *Neocorus* (custodio sagrado) | John Gill, Hechos 16–20 |
+| town clerk | escribano de la ciudad | John Gill, Hechos 16–20 |
