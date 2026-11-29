@@ -389,3 +389,13 @@
 | castle of Antonia | fortaleza Antonia | John Gill, Hechos 21–25 |
 | chief priests | principales sacerdotes (comentario) / príncipes de los sacerdotes (citas RVA) | John Gill, Hechos 21–25 |
 | Gospel church | iglesia del evangelio | John Gill, Hechos 21–25 |
+| Venice treacle | triaca de Venecia | John Gill, Hechos 27–28 |
+| knights of Rhodes / of Malta | caballeros de Rodas / de Malta | John Gill, Hechos 27–28 |
+| Tripolis of Barbary | Trípoli de Berbería | John Gill, Hechos 27–28 |
+| Dioscuri | Dioscuros | John Gill, Hechos 27–28 |
+| Pialis Bassa | Piali Bajá | John Gill, Hechos 27–28 |
+| Optatus Milevitanus | Optato Milevitano | John Gill, Hechos 27–28 |
+| Milevis | Milevi | John Gill, Hechos 27–28 |
+| top sail | gavia | John Gill, Hechos 27–28 |
+| Michaelmas | tiempo de San Miguel | John Gill, Hechos 27–28 |
+| antiphrasis | antífrasis | John Gill, Hechos 27–28 |
