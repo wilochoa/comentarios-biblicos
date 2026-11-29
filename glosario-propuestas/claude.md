@@ -93,3 +93,12 @@
 | the greater profluvious woman | la mujer de flujo mayor | John Gill, Mateo 6–10 |
 | furnace (kirah, Misná) | fogón | John Gill, Mateo 6–10 |
 | mammon (en citas rabínicas) | mammón | John Gill, Mateo 6–10 |
+| Syrophenician | sirofenicio/sirofenicia | John Gill, Mateo 12–15 |
+| Cadmus | Cadmo | John Gill, Mateo 12–15 |
+| Gospel dispensation / Levitical dispensation | dispensación del evangelio / dispensación levítica | John Gill, Mateo 12–15 |
+| malice prepense | malicia premeditada | John Gill, Mateo 12–15 |
+| Zunin | *zunin* | John Gill, Mateo 12–15 |
+| blasted wheat | trigo atizonado | John Gill, Mateo 12–15 |
+| Asmodeus | Asmodeo | John Gill, Mateo 12–15 |
+| Ben Talmion | Ben Talmión | John Gill, Mateo 12–15 |
+| Idumeans, Tyrians, Sidonians | idumeos, tirios, sidonios | John Gill, Mateo 12–15 |
