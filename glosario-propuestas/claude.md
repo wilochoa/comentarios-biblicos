@@ -1499,3 +1499,22 @@
 | Bethanoth | Bet-anot | John Gill, Josué 15 |
 | Eltekon | Eltecón | John Gill, Josué 15 |
 | Hazazontamar | Hazezón-tamar | John Gill, Josué 15 |
+| Aznoth-tabor | Aznot-tabor | John Gill, Josué 19 |
+| Hukkok | Hucuca | John Gill, Josué 19 |
+| Ziddim | Sidim | John Gill, Josué 19 |
+| Rakkath | Racat | John Gill, Josué 19 |
+| Enhazor | En-hasor | John Gill, Josué 19 |
+| Bethanath | Bet-anat | John Gill, Josué 19 |
+| Irshemesh | Ir-semes | John Gill, Josué 19 |
+| Shaalabbin | Saalabín | John Gill, Josué 19 |
+| Jethlah | Jet-la | John Gill, Josué 19 |
+| Thimnathah | Timnata | John Gill, Josué 19 |
+| Baalath | Baalat | John Gill, Josué 19 |
+| Beneberak | Bene-berac | John Gill, Josué 19 |
+| Mejarkon | Mejarcón | John Gill, Josué 19 |
+| Rakkon | Racón | John Gill, Josué 19 |
+| Timnathserah | Timnat-sera | John Gill, Josué 19 |
+| Caesarea Philippi | Cesarea de Filipo | John Gill, Josué 19 |
+| Paneas | Paneas | John Gill, Josué 19 |
+| Balbec | Baalbek | John Gill, Josué 19 |
+| earnest (de la herencia) | arras | John Gill, Josué 19 |
