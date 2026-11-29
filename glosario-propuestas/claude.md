@@ -1196,3 +1196,5 @@
 | Baalmeon | Baal-meón | John Gill, Números 32 |
 | Betharam | Bet-aram | John Gill, Números 32 |
 | Machirites | maquiritas | John Gill, Números 32 |
+| glebe land | tierras de beneficio | John Gill, Números 35 |
+| perch (medida) | pértica | John Gill, Números 35 |
