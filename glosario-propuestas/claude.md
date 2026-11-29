@@ -952,3 +952,14 @@
 | taches | corchetes o broches | John Gill, Éxodo 27–30 |
 | aroura | arura | John Gill, Éxodo 27–30 |
 | brasiers | broncistas | John Gill, Éxodo 31 |
+| dollars (moneda) | táleros | John Gill, Éxodo 38 |
+| creutzers | kreuzers | John Gill, Éxodo 38 |
+| lighter holy things | cosas santas menores | John Gill, Levítico 1–3 |
+| sprinklings | rociamientos | John Gill, Levítico 1–3 |
+| caul | redaño | John Gill, Levítico 1–3 |
+| ministering vessel | vaso del ministerio | John Gill, Levítico 1–3 |
+| wave loaves | panes mecidos | John Gill, Levítico 1–3 |
+| negative precept | precepto negativo | John Gill, Levítico 1–3 |
+| salt room | cámara de la sal | John Gill, Levítico 1–3 |
+| room of the washers | cámara de los lavadores | John Gill, Levítico 1–3 |
+| wood chamber | cámara de la leña | John Gill, Levítico 1–3 |
