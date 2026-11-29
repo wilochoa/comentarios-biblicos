@@ -897,3 +897,22 @@
 | Gersom | Gersón | John Gill, Éxodo 2 y 5 |
 | taskmasters | cuadrilleros (RVA) | John Gill, Éxodo 2 y 5 |
 | tale of bricks | tarea de ladrillos | John Gill, Éxodo 2 y 5 |
+| judicial hardness | endurecimiento judicial | John Gill, Éxodo 6–9 |
+| second causes | causas segundas | John Gill, Éxodo 6–9 |
+| dog fly | mosca de perro | John Gill, Éxodo 6–9 |
+| Heraclides Lembus | Heráclides Lembo | John Gill, Éxodo 6–9 |
+| Abderites | abderitas | John Gill, Éxodo 6–9 |
+| Phaselis | Faselis | John Gill, Éxodo 6–9 |
+| Pallu | Falú | John Gill, Éxodo 6–9 |
+| Shimi | Simi | John Gill, Éxodo 6–9 |
+| Mahali | Mahali | John Gill, Éxodo 6–9 |
+| Mushi | Musi | John Gill, Éxodo 6–9 |
+| Nepheg | Nefeg | John Gill, Éxodo 6–9 |
+| Zichri (RVA Zithri) | Zitri | John Gill, Éxodo 6–9 |
+| Elzaphan | Elzafán | John Gill, Éxodo 6–9 |
+| Elisheba | Elisabet (RVA) | John Gill, Éxodo 6–9 |
+| Assir | Asir | John Gill, Éxodo 6–9 |
+| Abiasaph | Abiasaf | John Gill, Éxodo 6–9 |
+| Putiel | Futiel | John Gill, Éxodo 6–9 |
+| Korhites | coritas | John Gill, Éxodo 6–9 |
+| Hebronites | hebronitas | John Gill, Éxodo 6–9 |
