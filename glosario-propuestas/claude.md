@@ -456,3 +456,4 @@
 | Stephens's copies | los ejemplares de Stephens | John Gill, Filipenses 1 y 4 |
 | all-sufficiency | todosuficiencia | John Gill, Filipenses 1 y 4 |
 | subscription (de una epístola) | suscripción | John Gill, Filipenses 1 y 4 |
+| Tyrian pounds | libras tirias | John Gill, Hechos 5 |
