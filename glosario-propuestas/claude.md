@@ -1266,3 +1266,6 @@
 | Cannatha | Canata | John Gill, Números 32 |
 | Naba | Naba | John Gill, Números 32 |
 | Segub | Segub | John Gill, Números 32 |
+| secundine | secundinas | John Gill, Deuteronomio 28 |
+| afterbirth | placenta | John Gill, Deuteronomio 28 |
+| blighted and blasted | el tizón y el añublo | John Gill, Deuteronomio 28 |
