@@ -1234,3 +1234,9 @@
 | terumah | terumá | John Gill, Deuteronomio 18 |
 | cunning man | curandero | John Gill, Deuteronomio 18 |
 | the anointed of war | el ungido para la guerra | John Gill, Deuteronomio 20 |
+| battlement | pretil | John Gill, Deuteronomio 22–25 |
+| Eben Toim | *Eben Toim* («la piedra de los extravíos») | John Gill, Deuteronomio 22–25 |
+| sheatnez | *sheatnez* | John Gill, Deuteronomio 22–25 |
+| whoremonger (kadesh) | fornicario | John Gill, Deuteronomio 22–25 |
+| pluck off the shoe | quitar el zapato (RVA: descalzar) | John Gill, Deuteronomio 22–25 |
+| stone (peso) | piedra | John Gill, Deuteronomio 22–25 |
