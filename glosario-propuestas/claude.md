@@ -68,3 +68,10 @@
 | Epiphania | Epifanía | John Gill, Génesis 10 |
 | Dr. Shaw | el doctor Shaw | John Gill, Génesis 10 |
 | Dr. Hyde | el doctor Hyde | John Gill, Génesis 10 |
+| Samuel the little | Samuel el Pequeño | John Gill, Mateo 3 y 5 |
+| Jabneh | Jabne | John Gill, Mateo 3 y 5 |
+| Guria | Guria | John Gill, Mateo 3 y 5 |
+| all sufficient God | Dios todosuficiente | John Gill, Mateo 3 y 5 |
+| foolish saint | santo necio | John Gill, Mateo 3 y 5 |
+| bench of three | tribunal de tres | John Gill, Mateo 3 y 5 |
+| masters of the rod and scourge | señores de la vara y del azote | John Gill, Mateo 3 y 5 |
