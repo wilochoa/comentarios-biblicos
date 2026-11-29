@@ -373,3 +373,8 @@
 | Sergius Paulus | Sergio Paulo | John Gill, Hechos 11–13 |
 | Shemaia and Abtalion | Semaías y Abtalión | John Gill, Hechos 11–13 |
 | Magdeburgensian Centuriators | centuriadores de Magdeburgo | John Gill, Hechos 11–13 |
+| believers' baptism | bautismo de creyentes | John Gill, Hechos 16 y 18 |
+| Corinthian brass | bronce de Corinto | John Gill, Hechos 16 y 18 |
+| state of unregeneracy | estado de no regeneración | John Gill, Hechos 16 y 18 |
+| proseucha | *proseucha* | John Gill, Hechos 16 y 18 |
+| Beza's most ancient copy | el ejemplar más antiguo de Beza | John Gill, Hechos 16 y 18 |
