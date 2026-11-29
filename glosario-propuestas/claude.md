@@ -615,3 +615,5 @@
 | the Rabbans | los rabinos (título rabán) | John Gill, Hechos 7 |
 | Saronites | saronitas | John Gill, Hechos 9 |
 | tanner | curtidor | John Gill, Hechos 9 |
+| distinguishing grace | gracia que distingue | John Gill, Hechos 18 |
+| effectual calling grace | gracia del llamamiento eficaz | John Gill, Hechos 18 |
