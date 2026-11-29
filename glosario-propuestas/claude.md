@@ -786,3 +786,22 @@
 | impetratively | por impetración | John Gill, Hechos 13 |
 | applicatively | por aplicación | John Gill, Hechos 13 |
 | metropolitan (sede) | sede metropolitana | John Gill, Hechos 13 |
+| Samson | Sansón (en la cita RVA, «Samsón») | John Gill, Hebreos 11 |
+| Jephthah | Jefté | John Gill, Hebreos 11 |
+| Tobiah | Tobías | John Gill, Hebreos 11 |
+| Micaiah | Micaías | John Gill, Hebreos 11 |
+| Zarephath | Sarepta | John Gill, Hebreos 11 |
+| Shunammite | sunamita | John Gill, Hebreos 11 |
+| Alcimus | Alcimo | John Gill, Hebreos 11 |
+| Simeon ben Azzai | Simeón ben Azai | John Gill, Hebreos 11 |
+| Justin Martyr | Justino Mártir | John Gill, Hebreos 11 |
+| Tertullian | Tertuliano | John Gill, Hebreos 11 |
+| Lactantius | Lactancio | John Gill, Hebreos 11 |
+| Cyril of Jerusalem | Cirilo de Jerusalén | John Gill, Hebreos 11 |
+| Gregory Nyssene | Gregorio Niseno | John Gill, Hebreos 11 |
+| Isidorus Pelusiota | Isidoro Pelusiota | John Gill, Hebreos 11 |
+| Gregentius | Gregencio | John Gill, Hebreos 11 |
+| Procopius Gazaeus | Procopio de Gaza | John Gill, Hebreos 11 |
+| Julian the emperor | el emperador Juliano | John Gill, Hebreos 11 |
+| tympanized | atormentado en el tímpano | John Gill, Hebreos 11 |
+| the Apocrypha | los Apócrifos | John Gill, Hebreos 11 |
