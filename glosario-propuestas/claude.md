@@ -876,3 +876,6 @@
 | virtual cause | causa virtual | John Gill, Colosenses 4, 1 Pedro 1 |
 | Manichees | maniqueos | John Gill, Proverbios 16 |
 | life honey | miel de vida | John Gill, Proverbios 16 |
+| auricular confession | confesión auricular | John Gill, Santiago 5 |
+| backsliding professor | profesante descarriado | John Gill, Santiago 5 |
+| enditer (of prayer) | el que dicta (la oración) | John Gill, Santiago 5 |
