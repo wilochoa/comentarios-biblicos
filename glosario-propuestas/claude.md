@@ -1067,3 +1067,7 @@
 | Stilico | Estilicón | John Gill, Levítico 18 |
 | Honorius | Honorio | John Gill, Levítico 18 |
 | Lacedaemonians | lacedemonios | John Gill, Levítico 18 |
+| dunghill deities | dioses de estiércol | John Gill, Levítico 24 |
+| train oil | aceite de ballena | John Gill, Levítico 24 |
+| sabbatism | sabatismo | John Gill, Levítico 25 |
+| shemittas | *shemittas* | John Gill, Levítico 25 |
