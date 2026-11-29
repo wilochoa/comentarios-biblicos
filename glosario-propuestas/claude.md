@@ -1346,3 +1346,27 @@
 | Hazorhadattah | Hasor-hadata | John Gill, Josué 15–18 |
 | Keriothhezron | Queriot-hezrón | John Gill, Josué 15–18 |
 | Moladah | Molada | John Gill, Josué 15–18 |
+| Leontopolitan nome | nomo leontopolitano | John Gill, Josué 19–22 |
+| Derash | *Derash* | John Gill, Josué 19–22 |
+| Beeshterah | Beestera (RVA Bosra) | John Gill, Josué 19–22 |
+| Kibzaim | Kibsaim | John Gill, Josué 19–22 |
+| Eltekeh | Elteco | John Gill, Josué 19–22 |
+| Gibbethon | Gibetón | John Gill, Josué 19–22 |
+| Gathrimmon | Gat-rimón | John Gill, Josué 19–22 |
+| Golan | Gaulón (RVA) | John Gill, Josué 19–22 |
+| Kishion | Quisión | John Gill, Josué 19–22 |
+| Daberath | Dabrat | John Gill, Josué 19–22 |
+| Remeth | Remet | John Gill, Josué 19–22 |
+| Engannim | En-ganim | John Gill, Josué 19–22 |
+| Mishal | Miseal | John Gill, Josué 19–22 |
+| Helkath | Helcat | John Gill, Josué 19–22 |
+| Hukok | Ucoc | John Gill, Josué 19–22 |
+| Hammothdor | Hamot-dor | John Gill, Josué 19–22 |
+| Kartan | Cartán | John Gill, Josué 19–22 |
+| Kartah | Carta | John Gill, Josué 19–22 |
+| Dimnah | Dimna | John Gill, Josué 19–22 |
+| Nahalal | Naalal | John Gill, Josué 19–22 |
+| Chislothtabor | Quislot-tabor | John Gill, Josué 19–22 |
+| Bezer | Beser | John Gill, Josué 19–22 |
+| Alemeth | Alemet | John Gill, Josué 19–22 |
+| Masorites | masoretas | John Gill, Josué 19–22 |
