@@ -524,3 +524,10 @@
 | Emesenes | emesenos | John Gill, Hechos 24 y 26 |
 | backslidings | recaídas | John Gill, Hechos 24 y 26 |
 | the strong man armed | el fuerte armado | John Gill, Hechos 24 y 26 |
+| earnest and pledge (del Espíritu) | arras y prenda | John Gill, Hechos 27–28, Marcos 1 |
+| Israelite indeed | verdadero israelita | John Gill, Hechos 27–28, Marcos 1 |
+| village cities | ciudades aldeas | John Gill, Hechos 27–28, Marcos 1 |
+| leisure men | hombres ociosos | John Gill, Hechos 27–28, Marcos 1 |
+| frapping | trincar (el casco) | John Gill, Hechos 27–28, Marcos 1 |
+| under her bare poles | a palo seco | John Gill, Hechos 27–28, Marcos 1 |
+| tackling (of the ship) | aparejos | John Gill, Hechos 27–28, Marcos 1 |
