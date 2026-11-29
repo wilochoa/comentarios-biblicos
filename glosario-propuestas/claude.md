@@ -1092,3 +1092,8 @@
 | Enan | Enán | John Gill, Números 1–2 |
 | Nethaneel | Natanael | John Gill, Números 1–2 |
 | Abendana | Abendana | John Gill, Números 1–2 |
+| Samsonian Nazarite | nazareo al modo de Sansón | John Gill, Números 6 |
+| tiff | aguapié | John Gill, Números 6 |
+| perry | perada | John Gill, Números 6 |
+| jealousy offering | ofrenda de celos | John Gill, Números 5 |
+| Egyptian basket | canasta egipcia | John Gill, Números 5 |
