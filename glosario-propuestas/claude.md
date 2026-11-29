@@ -1147,3 +1147,17 @@
 | confirming grace | gracia confirmadora | John Gill, Colosenses 1 |
 | reconciling grace | gracia reconciliadora | John Gill, Colosenses 1 |
 | rose laurel | laurel rosa | John Gill, Éxodo 15 |
+| Bethchadudo | Bet-hadudo | John Gill, Levítico 16 |
+| Bethhoron | Bet-horón | John Gill, Levítico 16 |
+| scall | tiña | John Gill, Levítico 13–14 |
+| morphew | morfea | John Gill, Levítico 13–14 |
+| hollow strakes | cavernillas | John Gill, Levítico 13–14 |
+| fretting leprosy | lepra roedora | John Gill, Levítico 13–14 |
+| tenth deal | décima | John Gill, Levítico 13–14 |
+| Struthophagi | estrutófagos | John Gill, Levítico 11 |
+| Acridophagi | acridófagos | John Gill, Levítico 11 |
+| gier eagle | águila buitrera | John Gill, Levítico 11 |
+| night hawk | halcón nocturno | John Gill, Levítico 11 |
+| lapwing | avefría | John Gill, Levítico 11 |
+| redshank | archibebe | John Gill, Levítico 11 |
+| flitter mouse | ratón volador | John Gill, Levítico 11 |
