@@ -1071,3 +1071,24 @@
 | train oil | aceite de ballena | John Gill, Levítico 24 |
 | sabbatism | sabatismo | John Gill, Levítico 25 |
 | shemittas | *shemittas* | John Gill, Levítico 25 |
+| chiliarchs | quiliarcas | John Gill, Números 1–2 |
+| Elizur | Elisur | John Gill, Números 1–2 |
+| Shedeur | Sedeur | John Gill, Números 1–2 |
+| Shelumiel | Selumiel | John Gill, Números 1–2 |
+| Zurishaddai | Zurisadai | John Gill, Números 1–2 |
+| Nahshon | Naasón | John Gill, Números 1–2 |
+| Zuar | Suar | John Gill, Números 1–2 |
+| Helon | Helón | John Gill, Números 1–2 |
+| Elishama | Elisama | John Gill, Números 1–2 |
+| Ammihud | Amiud | John Gill, Números 1–2 |
+| Pedahzur | Pedasur | John Gill, Números 1–2 |
+| Abidan | Abidán | John Gill, Números 1–2 |
+| Gideoni | Gedeón (RVA Nm 1:11) | John Gill, Números 1–2 |
+| Ammishaddai | Amisadai | John Gill, Números 1–2 |
+| Pagiel | Fegiel | John Gill, Números 1–2 |
+| Ocran | Ocrán | John Gill, Números 1–2 |
+| Eliasaph | Eliasaf | John Gill, Números 1–2 |
+| Deuel | Dehuel | John Gill, Números 1–2 |
+| Enan | Enán | John Gill, Números 1–2 |
+| Nethaneel | Natanael | John Gill, Números 1–2 |
+| Abendana | Abendana | John Gill, Números 1–2 |
