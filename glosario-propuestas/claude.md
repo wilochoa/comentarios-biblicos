@@ -399,3 +399,13 @@
 | top sail | gavia | John Gill, Hechos 27–28 |
 | Michaelmas | tiempo de San Miguel | John Gill, Hechos 27–28 |
 | antiphrasis | antífrasis | John Gill, Hechos 27–28 |
+| Coelo Syria | Celesiria | John Gill, Marcos 2 y 5 |
+| Meleager | Meleagro | John Gill, Marcos 2 y 5 |
+| Plautus | Plauto | John Gill, Marcos 2 y 5 |
+| Romulus | Rómulo | John Gill, Marcos 2 y 5 |
+| Elion | Elión | John Gill, Marcos 2 y 5 |
+| Kordiacus | *Kordiacus* | John Gill, Marcos 2 y 5 |
+| palsy (sentido médico) | parálisis | John Gill, Marcos 2 y 5 |
+| nervous spirits | espíritus nerviosos | John Gill, Marcos 2 y 5 |
+| scorbutic palsy | parálisis escorbútica | John Gill, Marcos 2 y 5 |
+| the way of the roofs / the door of the roofs | el camino de los techos / la puerta de los techos | John Gill, Marcos 2 y 5 |
