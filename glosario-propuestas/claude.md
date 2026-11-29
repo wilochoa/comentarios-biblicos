@@ -273,3 +273,4 @@
 | chamber of vessels | cámara de los utensilios | John Gill, Mateo 24 |
 | Chazans | *chazanes* | John Gill, Mateo 24 |
 | vulture eagle (Gypaeetos) | águila buitre (*gypaetos*) | John Gill, Mateo 24 |
+| Doeg the Edomite | Doeg el idumeo | John Gill, Salmo 37 |
