@@ -107,3 +107,40 @@
 | maneh | mina | John Gill, Mateo 16–20 |
 | ob. (obolus, en sumas de dinero) | y medio (penique) | John Gill, Mateo 16–20 |
 | three pence / four pence (Maimónides) | tres denarios / cuatro denarios | John Gill, Mateo 16–20 |
+| Kolbon | *kolbon* | John Gill, Mateo 21–25 |
+| meah | *meah* | John Gill, Mateo 21–25 |
+| Collybistae | *collybistae* | John Gill, Mateo 21–25 |
+| tickets (Misná Shekalim) | fichas | John Gill, Mateo 21–25 |
+| golden penny / silver penny | denario de oro / denario de plata | John Gill, Mateo 21–25 |
+| sorrows of the Messiah | los dolores del Mesías | John Gill, Mateo 21–25 |
+| red heifer | vaca bermeja | John Gill, Mateo 21–25 |
+| cut-throats (sicarii) | sicarios | John Gill, Mateo 21–25 |
+| Turnus Rufus | Turno Rufo | John Gill, Mateo 21–25 |
+| Cuspius Fadus | Cuspio Fado | John Gill, Mateo 21–25 |
+| Cureanus/Cumanus | Cumano | John Gill, Mateo 21–25 |
+| Dositheus | Dositeo | John Gill, Mateo 21–25 |
+| Menander | Menandro | John Gill, Mateo 21–25 |
+| Otho | Otón | John Gill, Mateo 21–25 |
+| Vitellius | Vitelio | John Gill, Mateo 21–25 |
+| Vespasian | Vespasiano | John Gill, Mateo 21–25 |
+| Hymeneus | Himeneo | John Gill, Mateo 21–25 |
+| Philetus | Fileto | John Gill, Mateo 21–25 |
+| Carpocrates | Carpócrates | John Gill, Mateo 21–25 |
+| Pella | Pella | John Gill, Mateo 21–25 |
+| Cephar Aco / Cephar Amiko | Cefar Aco / Cefar Amiko | John Gill, Mateo 21–25 |
+| Rabbans (rabinitas) | rabanitas | John Gill, Mateo 21–25 |
+| the five couple | las cinco parejas | John Gill, Mateo 21–25 |
+| men of the great synagogue | los varones de la gran sinagoga | John Gill, Mateo 21–25 |
+| Simeon ben Shetach | Simeón ben Shetaj | John Gill, Mateo 21–25 |
+| king Jannai | el rey Janai | John Gill, Mateo 21–25 |
+| Nittai the Arbelite | Nitai el arbelita | John Gill, Mateo 21–25 |
+| Judah ben Tabai | Judá ben Tabai | John Gill, Mateo 21–25 |
+| Joseph ben Joezer | José ben Joezer | John Gill, Mateo 21–25 |
+| Abba Saul | Abba Saúl | John Gill, Mateo 21–25 |
+| Abba Gorion | Abba Gorión | John Gill, Mateo 21–25 |
+| Titus Vespasian | Tito Vespasiano | John Gill, Mateo 21–25 |
+| Stephen | Esteban | John Gill, Mateo 21–25 |
+| Barnabas | Bernabé | John Gill, Mateo 21–25 |
+| bridemaids | damas de honor | John Gill, Mateo 21–25 |
+| massals | *massals* (antorchas indias) | John Gill, Mateo 21–25 |
+| Laodicean church state | estado de la iglesia de Laodicea | John Gill, Mateo 21–25 |
