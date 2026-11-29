@@ -1254,3 +1254,7 @@
 | rereward | retaguardia | John Gill, Josué 6–7 |
 | Shebarim | Sebarim | John Gill, Josué 6–7 |
 | Zarhites | zeraítas | John Gill, Josué 6–7 |
+| Philip Aquinas | Felipe Aquino | John Gill, Levítico 11 |
+| Benzon | Benzoni | John Gill, Levítico 11 |
+| Siphre | Siphre | John Gill, Levítico 11 |
+| Chelonophagi | quelonófagos | John Gill, Levítico 11 |
