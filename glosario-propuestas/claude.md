@@ -821,3 +821,6 @@
 | Nisroch | Nisroc | John Gill, Isaías 37 |
 | Sargon | Sargón | John Gill, Isaías 37 |
 | Sardanapalus | Sardanápalo | John Gill, Isaías 37 |
+| shittah tree | árbol de sita | John Gill, Isaías 41 y 43 |
+| oil tree | árbol de aceite | John Gill, Isaías 41 y 43 |
+| saganin | *saganin* | John Gill, Isaías 41 y 43 |
