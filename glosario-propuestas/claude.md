@@ -888,3 +888,12 @@
 | antitypical tabernacle | tabernáculo antitípico | John Gill, Colosenses 2–4 |
 | Maschil | *Maschil* | John Gill, Colosenses 2–4 |
 | little shepherds | pastores pequeños | John Gill, 1 Pedro 5 |
+| Chenephres | Quenefres | John Gill, Éxodo 2 y 5 |
+| Musaeus | Museo | John Gill, Éxodo 2 y 5 |
+| Orpheus | Orfeo | John Gill, Éxodo 2 y 5 |
+| Apion | Apión | John Gill, Éxodo 2 y 5 |
+| Trogus | Trogo | John Gill, Éxodo 2 y 5 |
+| Tanis | Tanis | John Gill, Éxodo 2 y 5 |
+| Gersom | Gersón | John Gill, Éxodo 2 y 5 |
+| taskmasters | cuadrilleros (RVA) | John Gill, Éxodo 2 y 5 |
+| tale of bricks | tarea de ladrillos | John Gill, Éxodo 2 y 5 |
