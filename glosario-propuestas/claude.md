@@ -816,3 +816,8 @@
 | Emmaus | Emaús | John Gill, Gálatas 1 |
 | Caramania | Caramania | John Gill, Gálatas 1 |
 | the king's mountain | el monte del rey | John Gill, Gálatas 1 |
+| Adrammelech | Adramelec | John Gill, Isaías 37 |
+| Sharezer | Sarezer | John Gill, Isaías 37 |
+| Nisroch | Nisroc | John Gill, Isaías 37 |
+| Sargon | Sargón | John Gill, Isaías 37 |
+| Sardanapalus | Sardanápalo | John Gill, Isaías 37 |
