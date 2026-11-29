@@ -167,3 +167,14 @@
 | Jupiter Tonans | Júpiter Tonante | John Gill, Salmo 29 |
 | the King's Bible (Targum) | la Biblia Regia | John Gill, Salmo 29 |
 | Achish | Aquis | John Gill, Salmo 34 |
+| Barchocab | Barcocab | John Gill, Juan 1–6 |
+| R. Jeremiah bar Aba | R. Jeremías bar Abá | John Gill, Juan 1–6 |
+| petty king (regulus) | régulo | John Gill, Juan 1–6 |
+| Abdolmelic | Abdolmelic | John Gill, Juan 1–6 |
+| Kotne / Catneh | Kotne / Catneh | John Gill, Juan 1–6 |
+| desertion (espiritual) | desamparo | John Gill, Juan 1–6 |
+| Adrichomius | Adricomio | John Gill, Juan 1–6 |
+| Gathhepher | Gat-hefer | John Gill, Juan 1–6 |
+| Theodore / Adeodatus | Teodoro / Adeodato | John Gill, Juan 1–6 |
+| typical (bread/meat) | en figura | John Gill, Juan 1–6 |
+| enthusiasm (charge of) | fanatismo | John Gill, Juan 1–6 |
