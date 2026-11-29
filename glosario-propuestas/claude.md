@@ -213,3 +213,20 @@
 | head money | impuesto por cabeza | John Gill, Mateo 17 |
 | stater | estatero | John Gill, Mateo 17 |
 | half a crown | media corona | John Gill, Mateo 17 |
+| Charoseth | *charoseth* | John Gill, Mateo 22–26 |
+| Minchah | *minchah* | John Gill, Mateo 22–26 |
+| R. Joshua ben Levi | R. Josué ben Leví | John Gill, Mateo 22–26 |
+| Gedaliah ben Jechaiah | Gedalías ben Jechaiah | John Gill, Mateo 22–26 |
+| farthing | cuarto de penique | John Gill, Mateo 22–26 |
+| abomination of desolation | abominación del asolamiento | John Gill, Mateo 22–26 |
+| Barcochab | Barcocab | John Gill, Mateo 22–26 |
+| Barcoziba | Barcoziba | John Gill, Mateo 22–26 |
+| Tzippore | Séforis | John Gill, Mateo 22–26 |
+| proselyte of righteousness | prosélito de justicia | John Gill, Mateo 22–26 |
+| dipping (de prosélitos) | inmersión / sumergir | John Gill, Mateo 22–26 |
+| hedge for the law | vallado para la ley | John Gill, Mateo 22–26 |
+| Rabbenu Tam | Rabenu Tam | John Gill, Mateo 22–26 |
+| R. Zechariah ben Hakatzab | R. Zacarías ben Hakatzab | John Gill, Mateo 22–26 |
+| R. Jose bar Chanina | R. José bar Chanina | John Gill, Mateo 22–26 |
+| Herodian doves | palomas herodianas | John Gill, Mateo 22–26 |
+| Caesarean penny | denario cesáreo | John Gill, Mateo 22–26 |
