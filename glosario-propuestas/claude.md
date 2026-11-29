@@ -1405,3 +1405,9 @@
 | Milo | Milón | John Gill, Jueces 15–16 |
 | Capharsorech | Cafarsorec | John Gill, Jueces 15–16 |
 | Lyra | Lira | John Gill, Jueces 15–16 |
+| Orpah | Orfa | John Gill, Rut 1 |
+| Ephrathites | efrateos | John Gill, Rut 1 |
+| Bethlehemjudah | Belén de Judá | John Gill, Rut 1 |
+| Saraph | Saraf | John Gill, Rut 1 |
+| Priapus | Príapo | John Gill, Rut 1 |
+| Oenome | Enone | John Gill, Rut 1 |
