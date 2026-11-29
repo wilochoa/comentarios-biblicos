@@ -1431,3 +1431,5 @@
 | Derceto | Derceto | John Gill, 1 Samuel 6 |
 | Apollo Pornopion | Apolo Pornopión | John Gill, 1 Samuel 6 |
 | Boeotians | beocios | John Gill, 1 Samuel 6 |
+| Elohimbethel | Elohim-betel | John Gill, 1 Samuel 10 |
+| Zelzah | Selsa | John Gill, 1 Samuel 10 |
