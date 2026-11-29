@@ -159,3 +159,8 @@
 | Rock of ages | la Roca de los siglos | John Gill, Salmo 2 |
 | currus falcati | *currus falcati* (carros falcados) | John Gill, Salmo 20 |
 | athnach | *athnach* | John Gill, Salmo 20 |
+| punishment of loss / punishment of sense | pena de daño / pena de sentido | John Gill, Salmo 22 |
+| hypostatical union | unión hipostática | John Gill, Salmo 22 |
+| grace of union | gracia de la unión | John Gill, Salmo 22 |
+| covenant subsistence | subsistencia en el pacto | John Gill, Salmo 22 |
+| scarlet worm | gusano de grana | John Gill, Salmo 22 |
