@@ -336,3 +336,5 @@
 | perfectionists | perfeccionistas | John Gill, Salmos 104–106 |
 | lustration | lustración | John Gill, Salmos 104–106 |
 | social worshippers | compañeros en la adoración | John Gill, Efesios 1 |
+| actual or ordinative power / absolute power | poder actual u ordenado / poder absoluto | John Gill, Efesios 3 |
+| fiducial and appropriating (knowledge) | de confianza y de apropiación | John Gill, Efesios 3 |
