@@ -985,3 +985,10 @@
 | Munychia | Muniquia | John Gill, Éxodo 13 |
 | plaids | mantas escocesas | John Gill, Éxodo 12 |
 | hykes | *hykes* | John Gill, Éxodo 12 |
+| Mechilta | Mechilta | John Gill, Éxodo 19 |
+| legal dispensation | dispensación legal | John Gill, Éxodo 19 |
+| kettledrums | timbales | John Gill, Éxodo 15 |
+| sistrums | sistros | John Gill, Éxodo 15 |
+| pecks | celemines | John Gill, Éxodo 16 |
+| choenix | *choenix* | John Gill, Éxodo 16 |
+| solid inches | pulgadas cúbicas | John Gill, Éxodo 16 |
