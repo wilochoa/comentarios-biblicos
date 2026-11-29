@@ -1433,3 +1433,33 @@
 | Boeotians | beocios | John Gill, 1 Samuel 6 |
 | Elohimbethel | Elohim-betel | John Gill, 1 Samuel 10 |
 | Zelzah | Selsa | John Gill, 1 Samuel 10 |
+| Ahiah | Ahías | John Gill, 1 Samuel 14–16 |
+| Ahitub | Ahitob | John Gill, 1 Samuel 14–16 |
+| Ichabod | Icabod | John Gill, 1 Samuel 14–16 |
+| Michmash | Micmas | John Gill, 1 Samuel 14–16 |
+| Migron | Migrón | John Gill, 1 Samuel 14–16 |
+| Bozez | Boses | John Gill, 1 Samuel 14–16 |
+| Seneh | Sene | John Gill, 1 Samuel 14–16 |
+| Automedon | Automedonte | John Gill, 1 Samuel 14–16 |
+| Achates | Acates | John Gill, 1 Samuel 14–16 |
+| Horatius Cocles | Horacio Cocles | John Gill, 1 Samuel 14–16 |
+| Paeonians | peonios | John Gill, 1 Samuel 14–16 |
+| Perinthians | perintios | John Gill, 1 Samuel 14–16 |
+| muster master | encargado de pasar revista | John Gill, 1 Samuel 14–16 |
+| Shammah | Samma | John Gill, 1 Samuel 14–16 |
+| Shimeah | Simea | John Gill, 1 Samuel 14–16 |
+| Ozem | Ozem | John Gill, 1 Samuel 14–16 |
+| Priamus | Príamo | John Gill, 1 Samuel 14–16 |
+| yeomen of the guards | alabarderos de la guardia | John Gill, 1 Samuel 14–16 |
+| Merab | Merab | John Gill, 1 Samuel 18–19 |
+| Meholathite | meholatita | John Gill, 1 Samuel 18–19 |
+| Theseus | Teseo | John Gill, 1 Samuel 18–19 |
+| Pirithous | Pirítoo | John Gill, 1 Samuel 18–19 |
+| Pythias | Pitias | John Gill, 1 Samuel 18–19 |
+| Pelopidas | Pelópidas | John Gill, 1 Samuel 18–19 |
+| Carmania | Carmania | John Gill, 1 Samuel 18–19 |
+| Vatican copy | códice Vaticano | John Gill, 1 Samuel 18–19 |
+| Naioth | Naiot | John Gill, 1 Samuel 18–19 |
+| Sechu | Secú | John Gill, 1 Samuel 18–19 |
+| Quinctius Cincinnatus | Quincio Cincinato | John Gill, 1 Samuel 18–19 |
+| Gelon | Gelón | John Gill, 1 Samuel 18–19 |
