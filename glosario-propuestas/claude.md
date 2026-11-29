@@ -566,3 +566,12 @@
 | Cato Uticensis | Catón de Útica | John Gill, Lucas 22 |
 | Titus Aelius Hadrianus | Tito Elio Adriano | John Gill, Lucas 22 |
 | Gothic version | versión gótica | John Gill, Lucas 20 |
+| Clement of Rome | Clemente de Roma | John Gill, Hebreos intro |
+| Clement of Alexandria | Clemente de Alejandría | John Gill, Hebreos intro |
+| Marcionites | marcionitas | John Gill, Hebreos intro |
+| R. Nehemiah | R. Nehemías | John Gill, Hebreos intro |
+| toparchy | toparquía | John Gill, Lucas 24 |
+| shambles (mercado de carne) | carnicerías | John Gill, Lucas 24 |
+| Captain of salvation | Capitán de la salvación | John Gill, Hebreos 2 |
+| the universal scheme | el sistema universal | John Gill, Hebreos 2 |
+| analogy of faith | analogía de la fe | John Gill, Hebreos 2 |
