@@ -457,3 +457,23 @@
 | all-sufficiency | todosuficiencia | John Gill, Filipenses 1 y 4 |
 | subscription (de una epístola) | suscripción | John Gill, Filipenses 1 y 4 |
 | Tyrian pounds | libras tirias | John Gill, Hechos 5 |
+| lord treasurer | tesorero mayor | John Gill, Hechos 7–8 |
+| Prester John | el Preste Juan | John Gill, Hechos 7–8 |
+| Azzah | Aza | John Gill, Hechos 7–8 |
+| Bethzur / Bethhoron | Betsur / Bet-horón | John Gill, Hechos 7–8 |
+| Alexander Janneeus | Alejandro Janeo | John Gill, Hechos 7–8 |
+| Gabinius | Gabinio | John Gill, Hechos 7–8 |
+| Azotus | Azoto | John Gill, Hechos 7–8 |
+| Ludolphus | Ludolfo | John Gill, Hechos 7–8 |
+| Taprobane | Taprobana | John Gill, Hechos 7–8 |
+| Ramesses Miamun | Ramsés Miamún | John Gill, Hechos 7–8 |
+| Thermuthis | Termutis | John Gill, Hechos 7–8 |
+| Bithiah | Bitia | John Gill, Hechos 7–8 |
+| Merrhis | Merris | John Gill, Hechos 7–8 |
+| Theophilus of Antioch | Teófilo de Antioquía | John Gill, Hechos 7–8 |
+| Tethmosis | Tetmosis | John Gill, Hechos 7–8 |
+| Jekuthiel | Jecutiel | John Gill, Hechos 7–8 |
+| Abizanoah | Abizanoa | John Gill, Hechos 7–8 |
+| Abi Socos | Abi Socó | John Gill, Hechos 7–8 |
+| Emmor | Hemor | John Gill, Hechos 7–8 |
+| Raamses | Raamsés | John Gill, Hechos 7–8 |
