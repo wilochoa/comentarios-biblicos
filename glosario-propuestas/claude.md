@@ -477,3 +477,28 @@
 | Abi Socos | Abi Socó | John Gill, Hechos 7–8 |
 | Emmor | Hemor | John Gill, Hechos 7–8 |
 | Raamses | Raamsés | John Gill, Hechos 7–8 |
+| Jessaeans | jeseos | John Gill, Hechos 11, 13 y 15 |
+| Essaeans | eseos | John Gill, Hechos 11, 13 y 15 |
+| Misnic doctors | doctores de la Misná | John Gill, Hechos 11, 13 y 15 |
+| Adiabeni | adiabenos | John Gill, Hechos 11, 13 y 15 |
+| Agabus | Agabo | John Gill, Hechos 11, 13 y 15 |
+| Dion Cassius | Dión Casio | John Gill, Hechos 11, 13 y 15 |
+| Perga | Perge | John Gill, Hechos 11, 13 y 15 |
+| Polycarp | Policarpo | John Gill, Hechos 11, 13 y 15 |
+| Marcion | Marción | John Gill, Hechos 11, 13 y 15 |
+| Hilarion | Hilarión | John Gill, Hechos 11, 13 y 15 |
+| Hesychius | Hesiquio | John Gill, Hechos 11, 13 y 15 |
+| Jovinian | Joviniano | John Gill, Hechos 11, 13 y 15 |
+| Sisinnius | Sisinio | John Gill, Hechos 11, 13 y 15 |
+| Decius | Decio | John Gill, Hechos 11, 13 y 15 |
+| Mygdonia | Migdonia | John Gill, Hechos 11, 13 y 15 |
+| Phrygia Pacatiana | Frigia Pacaciana | John Gill, Hechos 11, 13 y 15 |
+| Solymi | solimos | John Gill, Hechos 11, 13 y 15 |
+| Apollonius Tyaneus | Apolonio de Tiana | John Gill, Hechos 11, 13 y 15 |
+| Apollonius Pergaeus | Apolonio de Perge | John Gill, Hechos 11, 13 y 15 |
+| Narbonne | Narbona | John Gill, Hechos 11, 13 y 15 |
+| Sapphira | Safira | John Gill, Hechos 11, 13 y 15 |
+| the dismission (sección de los profetas) | la despedida | John Gill, Hechos 11, 13 y 15 |
+| people of the earth | el pueblo de la tierra | John Gill, Hechos 11, 13 y 15 |
+| Bar Naphli | *Bar Naphli* | John Gill, Hechos 11, 13 y 15 |
+| Derashim | *Derashim* | John Gill, Hechos 11, 13 y 15 |
