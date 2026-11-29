@@ -250,3 +250,6 @@
 | Sephirot | *sefirot* | John Gill, Salmo 62 |
 | love of complacency | amor de complacencia | John Gill, Salmo 69 |
 | posse of devils | turba de demonios | John Gill, Salmo 69 |
+| nose of wax | nariz de cera | John Gill, Salmo 74 |
+| works of supererogation | obras de supererogación | John Gill, Salmo 74 |
+| Ichthyophagy | ictiófagos | John Gill, Salmo 74 |
