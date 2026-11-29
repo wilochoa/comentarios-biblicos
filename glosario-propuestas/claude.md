@@ -835,3 +835,5 @@
 | God all sufficient | Dios todosuficiente | John Gill, Isaías 66 |
 | nursing mothers | amas de leche | John Gill, Isaías 66 |
 | the bone luz | el hueso *luz* | John Gill, Isaías 66 |
+| witty inventions | invenciones ingeniosas | John Gill, Proverbios 8 |
+| sound wisdom | sana sabiduría | John Gill, Proverbios 8 |
