@@ -2764,5 +2764,10 @@
       "archivo": "traducciones/john-gill/JOS/10.md"
     }
   ],
-  "hechos": []
+  "hechos": [
+    "john-gill/1JN/2#v26-v29",
+    "john-gill/COL/1#v20-v23",
+    "john-gill/COL/2#v18-v23",
+    "john-gill/1PE/1#v22-v25"
+  ]
 }
