@@ -1097,3 +1097,12 @@
 | perry | perada | John Gill, Números 6 |
 | jealousy offering | ofrenda de celos | John Gill, Números 5 |
 | Egyptian basket | canasta egipcia | John Gill, Números 5 |
+| firkin | barril | John Gill, Números 13 |
+| Rithmah | Ritma | John Gill, Números 13 |
+| Kadeshbarnea | Cades-barnea | John Gill, Números 13 |
+| Kirjatharba | Quiriat-arba | John Gill, Números 13 |
+| Rekem | Requem | John Gill, Números 13 |
+| Tanais | Tanis | John Gill, Números 13 |
+| Betzur | Bet-sur | John Gill, Números 13 |
+| Ahiman | Aimán | John Gill, Números 13 |
+| Sheshai | Sesai | John Gill, Números 13 |
