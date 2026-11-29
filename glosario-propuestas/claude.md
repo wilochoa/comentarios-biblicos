@@ -980,3 +980,8 @@
 | Balaam | Balaam | John Gill, Éxodo 4 |
 | Horeb | Horeb | John Gill, Éxodo 4 |
 | Grand Cairo | el Gran Cairo | John Gill, Éxodo 4 |
+| Thrasybulus | Trasíbulo | John Gill, Éxodo 13 |
+| Phyle | File | John Gill, Éxodo 13 |
+| Munychia | Muniquia | John Gill, Éxodo 13 |
+| plaids | mantas escocesas | John Gill, Éxodo 12 |
+| hykes | *hykes* | John Gill, Éxodo 12 |
