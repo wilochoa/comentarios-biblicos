@@ -617,3 +617,14 @@
 | tanner | curtidor | John Gill, Hechos 9 |
 | distinguishing grace | gracia que distingue | John Gill, Hechos 18 |
 | effectual calling grace | gracia del llamamiento eficaz | John Gill, Hechos 18 |
+| R. Eliezer ben Azariah | R. Eliezer ben Azarías | John Gill, Marcos 6 |
+| sounding line | sondaleza | John Gill, Hechos 27 |
+| deep sea line | sondaleza de altura | John Gill, Hechos 27 |
+| sheet anchor | ancla de la esperanza | John Gill, Hechos 27 |
+| stream anchor | ancla de espía | John Gill, Hechos 27 |
+| kedger | anclote | John Gill, Hechos 27 |
+| grapnel | rezón | John Gill, Hechos 27 |
+| rudder | timón (gobernalles en la cita RVA) | John Gill, Hechos 27 |
+| tiller | caña o barra | John Gill, Hechos 27 |
+| pintles | machos | John Gill, Hechos 27 |
+| a midship | a la vía | John Gill, Hechos 27 |
