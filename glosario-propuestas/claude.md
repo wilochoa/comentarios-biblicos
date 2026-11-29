@@ -192,3 +192,10 @@
 | Martial | Marcial | John Gill, Juan 8–19 |
 | Nahum, the man Gamzu | Nahúm, el hombre Gamzú | John Gill, Romanos 8 |
 | groanings which cannot be uttered | gemidos indecibles | John Gill, Romanos 8 |
+| epocha of contracts | era de los contratos | John Gill, Mateo 5 y 10 |
+| Sandish Hagson (Saadia Gaon) | R. Saadías Gaón | John Gill, Mateo 5 y 10 |
+| Ben Zeta | Ben Zeta | John Gill, Mateo 5 y 10 |
+| Calonymus | Calonymus | John Gill, Mateo 5 y 10 |
+| angari | *angari* | John Gill, Mateo 5 y 10 |
+| Gablan | Gablan | John Gill, Mateo 5 y 10 |
+| Obed Edom | Obed-edom | John Gill, Mateo 5 y 10 |
