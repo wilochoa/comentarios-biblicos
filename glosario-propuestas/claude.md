@@ -412,3 +412,5 @@
 | laver (mikveh) | pila | John Gill, Marcos 7 y 10 |
 | brazen vessels | vasos de bronce | John Gill, Marcos 7 y 10 |
 | bill of refusal | carta de rechazo | John Gill, Marcos 7 y 10 |
+| impure sign | señal impura | John Gill, Marcos 13 |
+| Modiim | Modiín | John Gill, Marcos 13 |
