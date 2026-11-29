@@ -240,3 +240,5 @@
 | deprecate | pedir que no suceda | John Gill, Salmos 50–51 |
 | princely spirit | espíritu de príncipe | John Gill, Salmos 50–51 |
 | professing people | pueblo profesante | John Gill, Salmos 50–51 |
+| lachrymatories / tear bottles | lacrimatorios / frascos de lágrimas | John Gill, Salmos 55–56 |
+| Rome Pagan | la Roma pagana | John Gill, Salmos 55–56 |
