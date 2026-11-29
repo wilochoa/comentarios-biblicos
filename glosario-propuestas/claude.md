@@ -992,3 +992,7 @@
 | pecks | celemines | John Gill, Éxodo 16 |
 | choenix | *choenix* | John Gill, Éxodo 16 |
 | solid inches | pulgadas cúbicas | John Gill, Éxodo 16 |
+| Salic laws | leyes sálicas | John Gill, Éxodo 21 |
+| Thurians | turios | John Gill, Éxodo 21 |
+| Charondas | Carondas | John Gill, Éxodo 21 |
+| Favorinus | Favorino | John Gill, Éxodo 21 |
