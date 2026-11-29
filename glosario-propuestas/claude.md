@@ -1017,3 +1017,16 @@
 | Munster | Munster | John Gill, Levítico 6 |
 | L'Empereur | L'Empereur | John Gill, Levítico 6 |
 | Bartenora | Bartenora | John Gill, Levítico 6 |
+| common fire | fuego común | John Gill, Levítico 9 |
+| omentum | omento | John Gill, Levítico 9 |
+| paunch | panza | John Gill, Levítico 11 |
+| honeycomb (estómago) | redecilla | John Gill, Levítico 11 |
+| tripe (estómago) | libro | John Gill, Levítico 11 |
+| honey tripe | cuajar | John Gill, Levítico 11 |
+| Chaeremon | Queremón | John Gill, Levítico 11 |
+| Gallo-Grecians | galogriegos | John Gill, Levítico 11 |
+| Pamphagi | pánfagos | John Gill, Levítico 11 |
+| Agriophagi | agriófagos | John Gill, Levítico 11 |
+| wave offering | ofrenda mecida (RVA) | John Gill, Levítico 7 |
+| heave offering | ofrenda elevada | John Gill, Levítico 7 |
+| pancakes | tortas de sartén | John Gill, Levítico 7 |
