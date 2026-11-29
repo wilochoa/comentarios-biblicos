@@ -551,3 +551,9 @@
 | R. Ishmael ben Elishah | R. Ismael ben Elisa | John Gill, Lucas 7 |
 | courses (sacerdotales) | turnos | John Gill, Lucas 10 |
 | church state | estado de iglesia | John Gill, Lucas 10 |
+| sycamine tree | sicamino | John Gill, Lucas 17 |
+| bushel | fanega | John Gill, Lucas 16 |
+| pottle | *pottle* | John Gill, Lucas 16 |
+| quart | cuarto | John Gill, Lucas 16 |
+| gallon | galón | John Gill, Lucas 16 |
+| electing grace | gracia electiva | John Gill, Lucas 15 |
