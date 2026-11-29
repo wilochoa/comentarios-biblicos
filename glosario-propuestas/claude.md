@@ -431,3 +431,22 @@
 | Quirinius | Quirinio | John Gill, Lucas 1 y 3 |
 | father of the sanhedrim | padre del sanedrín | John Gill, Lucas 1 y 3 |
 | the judgment of a kingdom is judgment | la ley del reino es ley | John Gill, Lucas 1 y 3 |
+| sanious liquor | humor sanioso | John Gill, Lucas 5 y 7 |
+| privy members | partes pudendas | John Gill, Lucas 5 y 7 |
+| bier | féretro | John Gill, Lucas 5 y 7 |
+| bearers (of the bier) | portadores (del féretro) | John Gill, Lucas 5 y 7 |
+| deputies (of the bearers) | suplentes | John Gill, Lucas 5 y 7 |
+| Olympius | Olimpio | John Gill, Lucas 10 |
+| Patrobulus | Patróbulo | John Gill, Lucas 10 |
+| Hermogenus | Hermógenes | John Gill, Lucas 10 |
+| Phygellus | Figelo | John Gill, Lucas 10 |
+| Evodus | Evodio | John Gill, Lucas 10 |
+| Crescens | Crescente | John Gill, Lucas 10 |
+| Asyncritus | Asíncrito | John Gill, Lucas 10 |
+| Phlegon | Flegonte | John Gill, Lucas 10 |
+| Amphias / Amphiatus | Amplias / Ampliato | John Gill, Lucas 10 |
+| Prochorus | Prócoro | John Gill, Lucas 10 |
+| Diospolis | Dióspolis | John Gill, Lucas 10 |
+| Dyrrachium | Dirraquio | John Gill, Lucas 10 |
+| Abgarus | Abgaro | John Gill, Lucas 10 |
+| Rhodion | Rodión | John Gill, Lucas 10 |
