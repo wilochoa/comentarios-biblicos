@@ -854,3 +854,6 @@
 | Aeolus | Eolo | John Gill, Proverbios 26 y 30 |
 | Horace | Horacio | John Gill, Proverbios 26 y 30 |
 | demensum | *demensum* | John Gill, Proverbios 26 y 30 |
+| temporary believers | creyentes temporales | John Gill, Santiago 1–2, Proverbios 31 |
+| historical faith | fe histórica | John Gill, Santiago 1–2, Proverbios 31 |
+| nepenthe | nepente | John Gill, Santiago 1–2, Proverbios 31 |
