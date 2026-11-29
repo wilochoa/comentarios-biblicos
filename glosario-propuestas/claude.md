@@ -450,3 +450,6 @@
 | Dyrrachium | Dirraquio | John Gill, Lucas 10 |
 | Abgarus | Abgaro | John Gill, Lucas 10 |
 | Rhodion | Rodión | John Gill, Lucas 10 |
+| headship (of Christ) | condición de cabeza | John Gill, Efesios 1 |
+| dispensatory fulness | plenitud dispensatoria | John Gill, Efesios 1 |
+| relative fulness | plenitud relativa | John Gill, Efesios 1 |
