@@ -378,3 +378,14 @@
 | state of unregeneracy | estado de no regeneración | John Gill, Hechos 16 y 18 |
 | proseucha | *proseucha* | John Gill, Hechos 16 y 18 |
 | Beza's most ancient copy | el ejemplar más antiguo de Beza | John Gill, Hechos 16 y 18 |
+| ringleader (of the sect) | príncipe (RVA) | John Gill, Hechos 21–25 |
+| Bernice | Bernice (RVA) | John Gill, Hechos 21–25 |
+| Pheronice | Ferenice | John Gill, Hechos 21–25 |
+| Tarichea | Tariquea | John Gill, Hechos 21–25 |
+| Polemon | Polemón | John Gill, Hechos 21–25 |
+| Munatius Plancus | Munacio Planco | John Gill, Hechos 21–25 |
+| Ennius | Enio | John Gill, Hechos 21–25 |
+| the prisoner at the bar | el preso ante el tribunal | John Gill, Hechos 21–25 |
+| castle of Antonia | fortaleza Antonia | John Gill, Hechos 21–25 |
+| chief priests | principales sacerdotes (comentario) / príncipes de los sacerdotes (citas RVA) | John Gill, Hechos 21–25 |
+| Gospel church | iglesia del evangelio | John Gill, Hechos 21–25 |
