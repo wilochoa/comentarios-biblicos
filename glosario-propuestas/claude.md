@@ -516,3 +516,11 @@
 | sexton | sacristán | John Gill, Hechos 16–20 |
 | Neocorus | *Neocorus* (custodio sagrado) | John Gill, Hechos 16–20 |
 | town clerk | escribano de la ciudad | John Gill, Hechos 16–20 |
+| Drusilla | Drusila | John Gill, Hechos 24 y 26 |
+| Porcius Festus | Porcio Festo | John Gill, Hechos 24 y 26 |
+| Pallas | Palas | John Gill, Hechos 24 y 26 |
+| Azizus | Azizo | John Gill, Hechos 24 y 26 |
+| Comagene | Comagene | John Gill, Hechos 24 y 26 |
+| Emesenes | emesenos | John Gill, Hechos 24 y 26 |
+| backslidings | recaídas | John Gill, Hechos 24 y 26 |
+| the strong man armed | el fuerte armado | John Gill, Hechos 24 y 26 |
