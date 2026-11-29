@@ -1463,3 +1463,39 @@
 | Sechu | Secú | John Gill, 1 Samuel 18–19 |
 | Quinctius Cincinnatus | Quincio Cincinato | John Gill, 1 Samuel 18–19 |
 | Gelon | Gelón | John Gill, 1 Samuel 18–19 |
+| Maresha | Maresa | John Gill, Deuteronomio 28 |
+| Shunem | Sunem | John Gill, Deuteronomio 28 |
+| Ptolemy Philadelphus | Ptolomeo Filadelfo | John Gill, Deuteronomio 28 |
+| Hecataeus | Hecateo | John Gill, Deuteronomio 28 |
+| Adrian (emperador) | Adriano | John Gill, Deuteronomio 28 |
+| Daroma | Daroma | John Gill, Josué 15 |
+| turpentine tree | terebinto | John Gill, Josué 15 |
+| opobalsam | opobálsamo | John Gill, Josué 15 |
+| Hazargaddah | Asar-gada | John Gill, Josué 15 |
+| Bizjothjah | Bizotia | John Gill, Josué 15 |
+| Madmannah | Madmana | John Gill, Josué 15 |
+| Sansannah | Sansana | John Gill, Josué 15 |
+| Shilhim | Silim | John Gill, Josué 15 |
+| Enrimmon | En-rimón | John Gill, Josué 15 |
+| Zoreah | Sorea | John Gill, Josué 15 |
+| Ashnah | Asena / Asna (RVA) | John Gill, Josué 15 |
+| Socoh | Soco | John Gill, Josué 15 |
+| Gederothaim | Gederotaim | John Gill, Josué 15 |
+| Migdalgad | Migdal-gad | John Gill, Josué 15 |
+| Dilean | Dilán | John Gill, Josué 15 |
+| Bozkath | Boscat | John Gill, Josué 15 |
+| Kithlish | Quitlis | John Gill, Josué 15 |
+| Jiphtah | Jifta | John Gill, Josué 15 |
+| Nezib | Nesib | John Gill, Josué 15 |
+| Keilah | Ceila (RVA) | John Gill, Josué 15 |
+| Kirjathsannah | Quiriat-sana | John Gill, Josué 15 |
+| Eshtemoh | Estemo | John Gill, Josué 15 |
+| Holon | Olón | John Gill, Josué 15 |
+| Humtah | Humta | John Gill, Josué 15 |
+| Zior | Sior | John Gill, Josué 15 |
+| Juttah | Juta | John Gill, Josué 15 |
+| Jokdeam | Jocdeam | John Gill, Josué 15 |
+| Maarath | Maarat | John Gill, Josué 15 |
+| Bethanoth | Bet-anot | John Gill, Josué 15 |
+| Eltekon | Eltecón | John Gill, Josué 15 |
+| Hazazontamar | Hazezón-tamar | John Gill, Josué 15 |
