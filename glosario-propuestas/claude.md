@@ -1380,3 +1380,14 @@
 | Belg. (versión) | versión belga | John Gill, Jueces 5–8 |
 | Carcuria | Carcuria | John Gill, Jueces 5–8 |
 | Karkor | Carcor | John Gill, Jueces 5–8 |
+| apologue | apólogo | John Gill, Jueces 9–13 |
+| town hall (Millo) | casa del concejo | John Gill, Jueces 9–13 |
+| Ibzan | Ibzán | John Gill, Jueces 9–13 |
+| Elon | Elón | John Gill, Jueces 9–13 |
+| Abdon | Abdón | John Gill, Jueces 9–13 |
+| Pirathon | Piratón | John Gill, Jueces 9–13 |
+| Ephrathite | efrateo | John Gill, Jueces 9–13 |
+| Manassites | manasitas | John Gill, Jueces 9–13 |
+| Danaus | Dánao | John Gill, Jueces 9–13 |
+| Zorah | Sora | John Gill, Jueces 9–13 |
+| Zalalponith | Zalalponith | John Gill, Jueces 9–13 |
