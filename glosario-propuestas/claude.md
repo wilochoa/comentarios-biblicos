@@ -737,3 +737,4 @@
 | Actuarius | Actuario | John Gill, Lucas 22 |
 | Hilary | Hilario | John Gill, Lucas 22 |
 | Malchus | Malco | John Gill, Lucas 22 |
+| chamber of Abtines | cámara de Abtines | John Gill, Hebreos 7 |
