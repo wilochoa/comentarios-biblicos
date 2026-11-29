@@ -144,3 +144,14 @@
 | bridemaids | damas de honor | John Gill, Mateo 21–25 |
 | massals | *massals* (antorchas indias) | John Gill, Mateo 21–25 |
 | Laodicean church state | estado de la iglesia de Laodicea | John Gill, Mateo 21–25 |
+| squinancy, quinsy | esquinencia, angina | John Gill, Mateo 26–28, Salmo 1 |
+| the paved chamber (sala del sanedrín) | sala enlosada | John Gill, Mateo 26–28, Salmo 1 |
+| Iscara (enfermedad) | «Iscara» | John Gill, Mateo 26–28, Salmo 1 |
+| Chanoth | Chanot | John Gill, Mateo 26–28, Salmo 1 |
+| Boderianus | Boderiano | John Gill, Mateo 26–28, Salmo 1 |
+| penny of the sanctuary | denario del santuario | John Gill, Mateo 26–28, Salmo 1 |
+| stationary men | hombres de la estación | John Gill, Mateo 26–28, Salmo 1 |
+| Alshech | Alshech | John Gill, Mateo 26–28, Salmo 1 |
+| Arama | Arama | John Gill, Mateo 26–28, Salmo 1 |
+| Gejerus | Gejerus | John Gill, Mateo 26–28, Salmo 1 |
+| Deists | deístas | John Gill, Mateo 26–28, Salmo 1 |
