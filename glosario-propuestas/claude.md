@@ -1181,3 +1181,12 @@
 | Talith | *Talith* | John Gill, Números 15 |
 | Arbah Canfot | *Arbah Canfot* | John Gill, Números 15 |
 | fringes (Nm 15) | franjas | John Gill, Números 15 |
+| Dibon | Dibón | John Gill, Números 21 |
+| Nophah | Nofa | John Gill, Números 21 |
+| Jaazer | Jazer | John Gill, Números 21 |
+| Edrei | Edrei | John Gill, Números 21 |
+| Ashtaroth Karnaim | Astarot-carnaim | John Gill, Números 21 |
+| Beth Baal Meon | Bet-baal-meón | John Gill, Números 21 |
+| Batanea | Batanea | John Gill, Números 21 |
+| Adara | Adara | John Gill, Números 21 |
+| proverbialists | proverbistas | John Gill, Números 21 |
