@@ -857,3 +857,8 @@
 | temporary believers | creyentes temporales | John Gill, Santiago 1–2, Proverbios 31 |
 | historical faith | fe histórica | John Gill, Santiago 1–2, Proverbios 31 |
 | nepenthe | nepente | John Gill, Santiago 1–2, Proverbios 31 |
+| Carpocratians | carpocracianos | John Gill, 1 Juan intro y 1 |
+| Saturninus | Saturnino | John Gill, 1 Juan intro y 1 |
+| Basilides | Basílides | John Gill, 1 Juan intro y 1 |
+| Parthia | Partia | John Gill, 1 Juan intro y 1 |
+| R. Sangart | R. Sangart | John Gill, 1 Juan intro y 1 |
