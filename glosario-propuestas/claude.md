@@ -353,3 +353,5 @@
 | Epaphroditus | Epafrodito | John Gill, Hechos intro, Filipenses 3–4 |
 | impetration | impetración | John Gill, Hechos intro, Filipenses 3–4 |
 | concision | cortamiento | John Gill, Hechos intro, Filipenses 3–4 |
+| pious fraud | fraude piadoso | John Gill, Hechos 1 |
+| Rabbenu Hakadosh | Rabenu Hakadosh | John Gill, Hechos 1 |
