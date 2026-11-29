@@ -805,3 +805,14 @@
 | Julian the emperor | el emperador Juliano | John Gill, Hebreos 11 |
 | tympanized | atormentado en el tímpano | John Gill, Hebreos 11 |
 | the Apocrypha | los Apócrifos | John Gill, Hebreos 11 |
+| Cephas | Cefas | John Gill, Gálatas 1 |
+| Oblias | Oblias | John Gill, Gálatas 1 |
+| Cilix | Cílix | John Gill, Gálatas 1 |
+| Agenor | Agenor | John Gill, Gálatas 1 |
+| Pamphilia | Panfilia | John Gill, Gálatas 1 |
+| Mount Taurus | monte Tauro | John Gill, Gálatas 1 |
+| Mount Amanus | monte Amano | John Gill, Gálatas 1 |
+| Cydnus | Cidno | John Gill, Gálatas 1 |
+| Emmaus | Emaús | John Gill, Gálatas 1 |
+| Caramania | Caramania | John Gill, Gálatas 1 |
+| the king's mountain | el monte del rey | John Gill, Gálatas 1 |
