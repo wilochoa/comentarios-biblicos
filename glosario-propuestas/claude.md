@@ -963,3 +963,10 @@
 | salt room | cámara de la sal | John Gill, Levítico 1–3 |
 | room of the washers | cámara de los lavadores | John Gill, Levítico 1–3 |
 | wood chamber | cámara de la leña | John Gill, Levítico 1–3 |
+| Menandrians | menandrianos | John Gill, 1 Juan 2, Proverbios 30 |
+| Saturnilians | saturnilianos | John Gill, 1 Juan 2, Proverbios 30 |
+| Basilidians | basilidianos | John Gill, 1 Juan 2, Proverbios 30 |
+| Cerinthians | cerintianos | John Gill, 1 Juan 2, Proverbios 30 |
+| Ebionites | ebionitas | John Gill, 1 Juan 2, Proverbios 30 |
+| domiporta | *domiporta* [la que lleva su casa] | John Gill, 1 Juan 2, Proverbios 30 |
+| stellio | *stellio* (lagartija) | John Gill, 1 Juan 2, Proverbios 30 |
