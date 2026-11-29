@@ -926,3 +926,9 @@
 | endive | endibia | John Gill, Éxodo 12–14 |
 | tansie | tanaceto | John Gill, Éxodo 12–14 |
 | Misnic commentators | comentaristas de la Misná | John Gill, Éxodo 12–14 |
+| omer | gomer (RVA) | John Gill, Éxodo 16–20 |
+| crimen laesae majestatis | *crimen laesae majestatis* [crimen de lesa majestad] | John Gill, Éxodo 16–20 |
+| ministering angels | ángeles ministradores | John Gill, Éxodo 16–20 |
+| stipulation and restipulation | estipulación y contraestipulación | John Gill, Éxodo 16–20 |
+| Dophkah | Dofca | John Gill, Éxodo 16–20 |
+| Alush | Alús | John Gill, Éxodo 16–20 |
