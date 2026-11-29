@@ -358,3 +358,18 @@
 | Tamchui | *Tamchui* («el plato de las limosnas») | John Gill, Hechos 6 |
 | efficacious grace | gracia eficaz | John Gill, Hechos 6 |
 | Roman martyrology | martirologio romano | John Gill, Hechos 6 |
+| Rhoda | Rode | John Gill, Hechos 11–13 |
+| Blastus | Blasto | John Gill, Hechos 11–13 |
+| Herod Agrippa | Herodes Agripa | John Gill, Hechos 11–13 |
+| Commodus | Cómodo | John Gill, Hechos 11–13 |
+| John Mark | Juan Marcos | John Gill, Hechos 11–13 |
+| Grecians (Hch 11:20) | *grecianos* | John Gill, Hechos 11–13 |
+| foster brother | hermano de leche | John Gill, Hechos 11–13 |
+| deputy (proconsul) | procónsul o delegado | John Gill, Hechos 11–13 |
+| Manaen | Manahén | John Gill, Hechos 11–13 |
+| Paphos | Pafos | John Gill, Hechos 11–13 |
+| Salamis | Salamina | John Gill, Hechos 11–13 |
+| Elymas | Elimas | John Gill, Hechos 11–13 |
+| Sergius Paulus | Sergio Paulo | John Gill, Hechos 11–13 |
+| Shemaia and Abtalion | Semaías y Abtalión | John Gill, Hechos 11–13 |
+| Magdeburgensian Centuriators | centuriadores de Magdeburgo | John Gill, Hechos 11–13 |
