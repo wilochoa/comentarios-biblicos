@@ -549,3 +549,5 @@
 | Bar Chama | Bar Jama | John Gill, Lucas 7 |
 | R. Jannai | R. Janai | John Gill, Lucas 7 |
 | R. Ishmael ben Elishah | R. Ismael ben Elisa | John Gill, Lucas 7 |
+| courses (sacerdotales) | turnos | John Gill, Lucas 10 |
+| church state | estado de iglesia | John Gill, Lucas 10 |
