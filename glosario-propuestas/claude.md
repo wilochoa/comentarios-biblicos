@@ -709,3 +709,14 @@
 | Sochenite | sochenita | John Gill, Isaías 22–23 |
 | amarcal | *amarcal* | John Gill, Isaías 22–23 |
 | Christ mystical | Cristo místico | John Gill, Filipenses 1 |
+| Milcom | Milcom | John Gill, Hechos 7 |
+| Chiun | Quiún | John Gill, Hechos 7 |
+| Remphan | Remphan | John Gill, Hechos 7 |
+| Bezaleel | Bezaleel | John Gill, Hechos 7 |
+| Gibeah | Gabaa | John Gill, Hechos 7 |
+| Halah | Hala | John Gill, Hechos 7 |
+| Habor | Habor | John Gill, Hechos 7 |
+| Gozan | Gozán | John Gill, Hechos 7 |
+| Nave (forma griega de Nun) | Nave | John Gill, Hechos 7 |
+| Tingitane pillars | columnas «tingitanas» | John Gill, Hechos 7 |
+| lively oracles | oráculos vivos | John Gill, Hechos 7 |
