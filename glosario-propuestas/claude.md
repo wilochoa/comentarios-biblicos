@@ -242,3 +242,4 @@
 | professing people | pueblo profesante | John Gill, Salmos 50–51 |
 | lachrymatories / tear bottles | lacrimatorios / frascos de lágrimas | John Gill, Salmos 55–56 |
 | Rome Pagan | la Roma pagana | John Gill, Salmos 55–56 |
+| deliquium | *deliquium* (desfallecimiento) | John Gill, Salmo 61 |
