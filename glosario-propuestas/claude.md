@@ -1224,3 +1224,9 @@
 | Heracleotic nome | nomo heracleótico | John Gill, Deuteronomio 6 |
 | Tephilim | *tefilín* | John Gill, Deuteronomio 6 |
 | Kiriathshema | *Keriat Shemá* | John Gill, Deuteronomio 6 |
+| second firstlings | segundos primerizos | John Gill, Deuteronomio 15 |
+| eucharistic feast | banquete eucarístico | John Gill, Deuteronomio 15 |
+| pygarg | pigargo | John Gill, Deuteronomio 14 |
+| chamois | gamuza | John Gill, Deuteronomio 14 |
+| poor's tithe | diezmo de los pobres | John Gill, Deuteronomio 14 |
+| second tithe | segundo diezmo | John Gill, Deuteronomio 14 |
