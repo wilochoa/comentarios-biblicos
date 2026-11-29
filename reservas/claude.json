@@ -2159,5 +2159,11 @@
       "archivo": "traducciones/john-gill/EPH/3.md"
     }
   ],
-  "hechos": []
+  "hechos": [
+    "john-gill/JHN/1#v50-v51",
+    "john-gill/JHN/6#v68-v71",
+    "john-gill/JHN/8#v58-v59",
+    "john-gill/JHN/19#v40-v42",
+    "john-gill/ROM/8#v29-v35"
+  ]
 }
