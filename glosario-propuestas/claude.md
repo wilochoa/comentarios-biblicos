@@ -1198,3 +1198,22 @@
 | Machirites | maquiritas | John Gill, Números 32 |
 | glebe land | tierras de beneficio | John Gill, Números 35 |
 | perch (medida) | pértica | John Gill, Números 35 |
+| Tophel | Tofel | John Gill, Deuteronomio 1 |
+| Dizahab | Dizahab | John Gill, Deuteronomio 1 |
+| Suph | Suf | John Gill, Deuteronomio 1 |
+| Abila | Abila | John Gill, Deuteronomio 1 |
+| Carnea | Carnea | John Gill, Deuteronomio 1 |
+| Dysmemoab | Dysmemoab | John Gill, Deuteronomio 1 |
+| Argob | Argob | John Gill, Deuteronomio 3 |
+| Shenir | Senir | John Gill, Deuteronomio 3 |
+| Chinnereth | Cineret | John Gill, Deuteronomio 3 |
+| Ashdothpisgah | Asdot-pisga | John Gill, Deuteronomio 3 |
+| Bashanhavothjair | Basán-havot-jair | John Gill, Deuteronomio 3 |
+| Eziongeber | Ezión-geber | John Gill, Deuteronomio 2 |
+| Ijim | Ijim | John Gill, Deuteronomio 2 |
+| Hazerim | Haserin | John Gill, Deuteronomio 2 |
+| Avim | heveos (RVA Dt 2:23) | John Gill, Deuteronomio 2 |
+| Saph | Saf | John Gill, Deuteronomio 2 |
+| Yemim | *yemim* | John Gill, Deuteronomio 2 |
+| Troglodytae | trogloditas | John Gill, Deuteronomio 2 |
+| Elanitic bay | golfo Elanítico | John Gill, Deuteronomio 2 |
