@@ -766,3 +766,4 @@
 | Jesuits | jesuitas | John Gill, Isaías 47 |
 | almanac makers | fabricantes de almanaques | John Gill, Isaías 47 |
 | Dr. Prideaux | el doctor Prideaux | John Gill, Isaías 47 |
+| pardoning mercy | misericordia perdonadora | John Gill, Isaías 55 |
