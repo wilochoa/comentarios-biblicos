@@ -640,3 +640,5 @@
 | Disma | Dimas | John Gill, Lucas 23 |
 | soul-sleep | sueño del alma | John Gill, Lucas 23 |
 | Limbus Patrum | *Limbus Patrum* [limbo de los padres] | John Gill, Lucas 23 |
+| self-justiciaries | los que se tienen por justos | John Gill, Hebreos 12 |
+| Beza's Claromontane copy | códice Claromontano de Beza | John Gill, Hebreos 12 |
