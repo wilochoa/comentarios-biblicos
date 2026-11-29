@@ -767,3 +767,6 @@
 | almanac makers | fabricantes de almanaques | John Gill, Isaías 47 |
 | Dr. Prideaux | el doctor Prideaux | John Gill, Isaías 47 |
 | pardoning mercy | misericordia perdonadora | John Gill, Isaías 55 |
+| bavins | fajinas | John Gill, Isaías 64 |
+| conversation garments | vestiduras de la conducta | John Gill, Isaías 64 |
+| carnal professors | profesantes carnales | John Gill, Isaías 64 |
