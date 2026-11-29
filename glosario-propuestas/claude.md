@@ -940,3 +940,14 @@
 | Ramban | Ramban | John Gill, Éxodo 21–25 |
 | the name explained | el nombre explícito | John Gill, Éxodo 21–25 |
 | men stealers | secuestradores de hombres | John Gill, Éxodo 21–25 |
+| laver | fuente | John Gill, Éxodo 27–30 |
+| laver of regeneration | lavacro de la regeneración | John Gill, Éxodo 27–30 |
+| house of Abtines | casa de Abtines | John Gill, Éxodo 27–30 |
+| Ben Katin | Ben Katín | John Gill, Éxodo 27–30 |
+| ouches | engastes | John Gill, Éxodo 27–30 |
+| sardonyx | sardónice | John Gill, Éxodo 27–30 |
+| ligure | ligurio | John Gill, Éxodo 27–30 |
+| breeches | calzoncillos | John Gill, Éxodo 27–30 |
+| bonnet | bonete | John Gill, Éxodo 27–30 |
+| taches | corchetes o broches | John Gill, Éxodo 27–30 |
+| aroura | arura | John Gill, Éxodo 27–30 |
