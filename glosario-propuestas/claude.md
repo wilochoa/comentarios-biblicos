@@ -1258,3 +1258,7 @@
 | Benzon | Benzoni | John Gill, Levítico 11 |
 | Siphre | Siphre | John Gill, Levítico 11 |
 | Chelonophagi | quelonófagos | John Gill, Levítico 11 |
+| additions (Día de la Expiación) | ofrendas adicionales | John Gill, Levítico 16 |
+| incense cup | taza del incienso | John Gill, Levítico 16 |
+| Massilians | masilienses | John Gill, Levítico 16 |
+| Beth Chadure | Bet-hadure | John Gill, Levítico 16 |
