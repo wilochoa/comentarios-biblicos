@@ -248,3 +248,5 @@
 | Ben Asher | Ben Aser | John Gill, Salmo 62 |
 | R. Jonah | R. Jonás | John Gill, Salmo 62 |
 | Sephirot | *sefirot* | John Gill, Salmo 62 |
+| love of complacency | amor de complacencia | John Gill, Salmo 69 |
+| posse of devils | turba de demonios | John Gill, Salmo 69 |
