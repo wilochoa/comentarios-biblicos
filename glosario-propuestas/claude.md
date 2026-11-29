@@ -1217,3 +1217,10 @@
 | Yemim | *yemim* | John Gill, Deuteronomio 2 |
 | Troglodytae | trogloditas | John Gill, Deuteronomio 2 |
 | Elanitic bay | golfo Elanítico | John Gill, Deuteronomio 2 |
+| Beeroth of the children of Jaakan | Beerot-bene-jacaam | John Gill, Deuteronomio 10 |
+| Mosera | Moserá | John Gill, Deuteronomio 10 |
+| Gudgodah | Gudgod | John Gill, Deuteronomio 10 |
+| Horhagidgad | Hor-hagidgad | John Gill, Deuteronomio 10 |
+| Heracleotic nome | nomo heracleótico | John Gill, Deuteronomio 6 |
+| Tephilim | *tefilín* | John Gill, Deuteronomio 6 |
+| Kiriathshema | *Keriat Shemá* | John Gill, Deuteronomio 6 |
