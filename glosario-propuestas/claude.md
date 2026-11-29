@@ -543,3 +543,9 @@
 | twelve shillings and six pence | doce chelines y seis peniques | John Gill, Lucas 1–2 |
 | strong drink | sidra (RVA) | John Gill, Lucas 1–2 |
 | house of the fathers | casa paterna | John Gill, Lucas 1–2 |
+| head of the university | jefe de la academia (rabínica) | John Gill, Lucas 4 |
+| Phaon | Faón | John Gill, Lucas 7 |
+| Mitylene | Mitilene | John Gill, Lucas 7 |
+| Bar Chama | Bar Jama | John Gill, Lucas 7 |
+| R. Jannai | R. Janai | John Gill, Lucas 7 |
+| R. Ishmael ben Elishah | R. Ismael ben Elisa | John Gill, Lucas 7 |
