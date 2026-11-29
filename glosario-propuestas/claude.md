@@ -1243,3 +1243,4 @@
 | parentalia | *parentalia* | John Gill, Deuteronomio 26–28 |
 | blasting (Dt 28:22) | tizón | John Gill, Deuteronomio 26–28 |
 | St. Anthony's fire | fuego de San Antonio | John Gill, Deuteronomio 26–28 |
+| Hasmonaeans | asmoneos | John Gill, Deuteronomio 33 |
