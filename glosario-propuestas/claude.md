@@ -887,3 +887,4 @@
 | schoolmen | escolásticos | John Gill, Colosenses 2–4 |
 | antitypical tabernacle | tabernáculo antitípico | John Gill, Colosenses 2–4 |
 | Maschil | *Maschil* | John Gill, Colosenses 2–4 |
+| little shepherds | pastores pequeños | John Gill, 1 Pedro 5 |
