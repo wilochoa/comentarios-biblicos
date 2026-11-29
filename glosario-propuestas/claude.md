@@ -657,3 +657,8 @@
 | Christ's freemen | los libertos de Cristo | John Gill, Gálatas 5 |
 | handwriting of ordinances | cédula de los ritos (Col 2:14 RVA) | John Gill, Gálatas 5 |
 | Gospel dispensation | dispensación del evangelio | John Gill, Isaías 1 |
+| Amoz | Amoz | John Gill, Isaías 5 |
+| Bacchus | Baco | John Gill, Isaías 5 |
+| Forerius | Forerius | John Gill, Isaías 5 |
+| rood | *rood* | John Gill, Isaías 5 |
+| poles or perches | pértigas o perchas | John Gill, Isaías 5 |
