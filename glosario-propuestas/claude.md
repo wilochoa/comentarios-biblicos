@@ -285,3 +285,9 @@
 | penetrals | penetrales | John Gill, Salmo 95 |
 | shovelard | espátula | John Gill, Salmo 102 |
 | condemned hole | calabozo de los condenados | John Gill, Salmo 102 |
+| Namphanians | namfanianos | John Gill, Salmo 121 |
+| Phrygians | frigios | John Gill, Salmo 121 |
+| Macrobius | Macrobio | John Gill, Salmo 121 |
+| Plutarch | Plutarco | John Gill, Salmo 121 |
+| Theodoret | Teodoreto | John Gill, Salmo 121 |
+| Isaac Vossius | Isaac Vossius | John Gill, Salmo 121 |
