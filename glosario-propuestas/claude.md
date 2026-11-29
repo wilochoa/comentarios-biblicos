@@ -531,3 +531,6 @@
 | frapping | trincar (el casco) | John Gill, Hechos 27–28, Marcos 1 |
 | under her bare poles | a palo seco | John Gill, Hechos 27–28, Marcos 1 |
 | tackling (of the ship) | aparejos | John Gill, Hechos 27–28, Marcos 1 |
+| extreme unction | extremaunción | John Gill, Marcos 6–7 |
+| the private house (letrina) | la casa privada | John Gill, Marcos 6–7 |
+| make a man common | hacer común al hombre | John Gill, Marcos 6–7 |
