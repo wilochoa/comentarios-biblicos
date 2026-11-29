@@ -2685,5 +2685,11 @@
       "archivo": "traducciones/john-gill/LUK/14.md"
     }
   ],
-  "hechos": []
+  "hechos": [
+    "john-gill/ROM/8#v36-v39",
+    "john-gill/MAT/13#v52-v58",
+    "john-gill/MAT/21#v41-v46",
+    "john-gill/MAT/22#v38-v46",
+    "john-gill/MAT/23#v29-v36"
+  ]
 }
