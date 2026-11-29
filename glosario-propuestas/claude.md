@@ -613,3 +613,5 @@
 | Zagnugael | Zagnugael | John Gill, Hechos 7 |
 | Stephens's copy | uno de los ejemplares de Stephens | John Gill, Hechos 7 |
 | the Rabbans | los rabinos (título rabán) | John Gill, Hechos 7 |
+| Saronites | saronitas | John Gill, Hechos 9 |
+| tanner | curtidor | John Gill, Hechos 9 |
