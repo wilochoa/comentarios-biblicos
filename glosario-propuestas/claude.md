@@ -164,3 +164,6 @@
 | grace of union | gracia de la unión | John Gill, Salmo 22 |
 | covenant subsistence | subsistencia en el pacto | John Gill, Salmo 22 |
 | scarlet worm | gusano de grana | John Gill, Salmo 22 |
+| Jupiter Tonans | Júpiter Tonante | John Gill, Salmo 29 |
+| the King's Bible (Targum) | la Biblia Regia | John Gill, Salmo 29 |
+| Achish | Aquis | John Gill, Salmo 34 |
