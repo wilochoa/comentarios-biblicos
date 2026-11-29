@@ -637,3 +637,6 @@
 | Rabban Simeon ben Gamaliel | Rabán Simeón ben Gamaliel | John Gill, Lucas 17 |
 | smiles of heaven | sonrisas del cielo | John Gill, Lucas 18 |
 | pardoning grace and mercy | la gracia y la misericordia que perdonan | John Gill, Lucas 18 |
+| Disma | Dimas | John Gill, Lucas 23 |
+| soul-sleep | sueño del alma | John Gill, Lucas 23 |
+| Limbus Patrum | *Limbus Patrum* [limbo de los padres] | John Gill, Lucas 23 |
