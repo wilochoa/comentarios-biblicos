@@ -2420,5 +2420,11 @@
       "archivo": "traducciones/john-gill/LEV/4.md"
     }
   ],
-  "hechos": []
+  "hechos": [
+    "john-gill/PSA/119#v139-v164",
+    "john-gill/LUK/1#v71-v80",
+    "john-gill/LUK/15#v26-v32",
+    "john-gill/HEB/9#v23-v28",
+    "john-gill/GAL/3#v24-v29"
+  ]
 }
