@@ -720,3 +720,8 @@
 | Nave (forma griega de Nun) | Nave | John Gill, Hechos 7 |
 | Tingitane pillars | columnas «tingitanas» | John Gill, Hechos 7 |
 | lively oracles | oráculos vivos | John Gill, Hechos 7 |
+| son of the commandment | hijo del mandamiento | John Gill, Lucas 2 |
+| son of the congregation of Israel | hijo de la congregación de Israel | John Gill, Lucas 2 |
+| legal preacher | predicador legalista | John Gill, Lucas 15 |
+| self-justitiary | el que se justifica a sí mismo | John Gill, Lucas 15 |
+| preventing grace | gracia preveniente | John Gill, Lucas 15 |
