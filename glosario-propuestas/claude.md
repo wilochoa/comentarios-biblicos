@@ -738,3 +738,8 @@
 | Hilary | Hilario | John Gill, Lucas 22 |
 | Malchus | Malco | John Gill, Lucas 22 |
 | chamber of Abtines | cámara de Abtines | John Gill, Hebreos 7 |
+| Kedarenes | cedarenos | John Gill, Isaías 21 |
+| Dedanites | dedanitas | John Gill, Isaías 21 |
+| bittern | avetoro | John Gill, Isaías 14 |
+| cockatrice | basilisco (RVA) | John Gill, Isaías 14 |
+| fiery flying serpent | serpiente ardiente voladora | John Gill, Isaías 14 |
