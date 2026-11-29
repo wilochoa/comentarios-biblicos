@@ -303,3 +303,26 @@
 | Plato | Platón | John Gill, Efesios 1–2 |
 | manifestative glory | gloria manifestativa | John Gill, Efesios 1–2 |
 | meetness (for heaven) | idoneidad | John Gill, Efesios 1–2 |
+| Libanius the sophister | Libanio el sofista | John Gill, Mateo 13 y 23 |
+| R. Shesheth | R. Shéshet | John Gill, Mateo 13 y 23 |
+| R. Juda ben Bethira | R. Judá ben Betira | John Gill, Mateo 13 y 23 |
+| R. Jochanan | R. Jojanán | John Gill, Mateo 13 y 23 |
+| Abba Joseph | Abba José | John Gill, Mateo 13 y 23 |
+| Kirjath Arba | Quiriat-arba | John Gill, Mateo 13 y 23 |
+| Rebekah | Rebeca | John Gill, Mateo 13 y 23 |
+| Huldah | Hulda | John Gill, Mateo 13 y 23 |
+| Elkanah | Elcana | John Gill, Mateo 13 y 23 |
+| Timnath Cheres | Timnat-heres | John Gill, Mateo 13 y 23 |
+| Shebuel | Sebuel | John Gill, Mateo 13 y 23 |
+| Zebulun | Zabulón | John Gill, Mateo 13 y 23 |
+| Zidon | Sidón | John Gill, Mateo 13 y 23 |
+| Kadesh Nephtalim | Cedes de Neftalí | John Gill, Mateo 13 y 23 |
+| Amittai | Amitai | John Gill, Mateo 13 y 23 |
+| Shaphat | Safat | John Gill, Mateo 13 y 23 |
+| Barachias | Baraquías | John Gill, Mateo 13 y 23 |
+| Berechiah | Berequías | John Gill, Mateo 13 y 23 |
+| Jeberechiah | Jeberequías | John Gill, Mateo 13 y 23 |
+| Cephar Noah / Cephar Cana | Cefar Noah / Cefar Caná | John Gill, Mateo 13 y 23 |
+| sabbath day's journey | camino de un sábado | John Gill, Mateo 13 y 23 |
+| fuller's club | mazo de lavador | John Gill, Mateo 13 y 23 |
+| everlasting burnings | llamas eternas | John Gill, Mateo 13 y 23 |
