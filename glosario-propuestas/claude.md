@@ -49,3 +49,22 @@
 | Moses Gerundensis | Moisés Gerundense | John Gill, Romanos 14–15, Génesis 1–2 |
 | Tuscans or Etrurians | toscanos o etruscos | John Gill, Romanos 14–15, Génesis 1–2 |
 | Keiomaras | Keiomaras | John Gill, Romanos 14–15, Génesis 1–2 |
+| Pathrusim | Patrusim | John Gill, Génesis 10 |
+| Casluhim | Casluim | John Gill, Génesis 10 |
+| Caphtorim / Caphtor | Caftorim / Caftor | John Gill, Génesis 10 |
+| Arvadite | aradio | John Gill, Génesis 10 |
+| Zemarite | samareo | John Gill, Génesis 10 |
+| Hamathite | amateo | John Gill, Génesis 10 |
+| Sinite | sineo | John Gill, Génesis 10 |
+| Kadmonites | cedmoneos | John Gill, Génesis 10 |
+| Zemaraim | Samaraim | John Gill, Génesis 10 |
+| Gether | Geter | John Gill, Génesis 10 |
+| Mash | Mas | John Gill, Génesis 10 |
+| Salah | Sala | John Gill, Génesis 10 |
+| Lashah | Lasa | John Gill, Génesis 10 |
+| Ebusus / Ibissa | Ebuso / Ibiza | John Gill, Génesis 10 |
+| Palmyrene | Palmirena | John Gill, Génesis 10 |
+| Callirrhoe | Calirroe | John Gill, Génesis 10 |
+| Epiphania | Epifanía | John Gill, Génesis 10 |
+| Dr. Shaw | el doctor Shaw | John Gill, Génesis 10 |
+| Dr. Hyde | el doctor Hyde | John Gill, Génesis 10 |
