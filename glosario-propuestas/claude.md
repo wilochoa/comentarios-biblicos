@@ -1045,3 +1045,25 @@
 | bright spot | mancha blanca | John Gill, Levítico 13 |
 | scab | postilla | John Gill, Levítico 13 |
 | boil | apostema | John Gill, Levítico 13 |
+| Mendesians | mendesios | John Gill, Levítico 17 |
+| Zemes | zemes | John Gill, Levítico 17 |
+| Nethinim | netineos | John Gill, Levítico 21 |
+| Flamen Dialis | *Flamen Dialis* | John Gill, Levítico 21 |
+| R. Alphes | R. Alfes | John Gill, Levítico 21 |
+| one that has loosed the shoe | la que ha descalzado el zapato | John Gill, Levítico 21 |
+| gleaning (Misná) | rebusco | John Gill, Levítico 19 |
+| Peah (tratado) | Peah | John Gill, Levítico 19 |
+| Oedipus | Edipo | John Gill, Levítico 18 |
+| Jocasta | Yocasta | John Gill, Levítico 18 |
+| Agrippina | Agripina | John Gill, Levítico 18 |
+| Stratonice | Estratonice | John Gill, Levítico 18 |
+| Antiochus Soter | Antíoco Sóter | John Gill, Levítico 18 |
+| Cambyses | Cambises | John Gill, Levítico 18 |
+| Dionysius Halicarnassensis | Dionisio de Halicarnaso | John Gill, Levítico 18 |
+| Lucius Tarquinius Superbus | Lucio Tarquinio el Soberbio | John Gill, Levítico 18 |
+| Tullia | Tulia | John Gill, Levítico 18 |
+| Aruntus | Arrunte | John Gill, Levítico 18 |
+| Marcus Crassus | Marco Craso | John Gill, Levítico 18 |
+| Stilico | Estilicón | John Gill, Levítico 18 |
+| Honorius | Honorio | John Gill, Levítico 18 |
+| Lacedaemonians | lacedemonios | John Gill, Levítico 18 |
