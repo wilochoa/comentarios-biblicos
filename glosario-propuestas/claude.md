@@ -970,3 +970,5 @@
 | Ebionites | ebionitas | John Gill, 1 Juan 2, Proverbios 30 |
 | domiporta | *domiporta* [la que lleva su casa] | John Gill, 1 Juan 2, Proverbios 30 |
 | stellio | *stellio* (lagartija) | John Gill, 1 Juan 2, Proverbios 30 |
+| first Parent | primer Progenitor | John Gill, Colosenses 1 |
+| numbers (sefirot) | numeraciones | John Gill, Colosenses 1 |
