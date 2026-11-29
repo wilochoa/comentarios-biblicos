@@ -824,3 +824,6 @@
 | shittah tree | árbol de sita | John Gill, Isaías 41 y 43 |
 | oil tree | árbol de aceite | John Gill, Isaías 41 y 43 |
 | saganin | *saganin* | John Gill, Isaías 41 y 43 |
+| Rome Papal | la Roma papal | John Gill, Isaías 49 |
+| latter day glory | la gloria de los últimos días | John Gill, Isaías 49 |
+| young converts | nuevos convertidos | John Gill, Isaías 49 |
