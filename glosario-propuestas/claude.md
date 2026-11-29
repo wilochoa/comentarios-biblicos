@@ -743,3 +743,14 @@
 | bittern | avetoro | John Gill, Isaías 14 |
 | cockatrice | basilisco (RVA) | John Gill, Isaías 14 |
 | fiery flying serpent | serpiente ardiente voladora | John Gill, Isaías 14 |
+| Rabsaris | Rabsaris | John Gill, Isaías 36–37 |
+| Hilkiah | Hilcías | John Gill, Isaías 36–37 |
+| Joah | Joa | John Gill, Isaías 36–37 |
+| Asaph | Asaf | John Gill, Isaías 36–37 |
+| Grand Signior | el Gran Señor | John Gill, Isaías 36–37 |
+| remembrancer | memorialista | John Gill, Isaías 36–37 |
+| dunghill gods | dioses de estiércol | John Gill, Isaías 36–37 |
+| Rezeph | Resef | John Gill, Isaías 36–37 |
+| Telassar | Telasar | John Gill, Isaías 36–37 |
+| Hena | Hena | John Gill, Isaías 36–37 |
+| Ivah | Iva | John Gill, Isaías 36–37 |
