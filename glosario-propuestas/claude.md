@@ -591,3 +591,5 @@
 | ark of the testimony | arca del testimonio | John Gill, Hebreos 10 |
 | Tiphereth | Tiféret | John Gill, Hebreos 8 |
 | Dr. Pocock | el doctor Pocock | John Gill, Hebreos 8 |
+| officious lie | mentira oficiosa | John Gill, Efesios 4 |
+| jocose lie | mentira jocosa | John Gill, Efesios 4 |
