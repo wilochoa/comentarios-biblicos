@@ -1168,3 +1168,13 @@
 | tenants at will | arrendatarios a voluntad del dueño | John Gill, Levítico 25 |
 | inmate | inquilino | John Gill, Levítico 25 |
 | suburbs (de las ciudades levíticas) | ejidos | John Gill, Levítico 25 |
+| Eldad | Eldad | John Gill, Números 11 |
+| Medad | Medad | John Gill, Números 11 |
+| Elizaphan | Elizafán | John Gill, Números 11 |
+| Parnac | Parnac | John Gill, Números 11 |
+| Kibrothhattaavah | Kibrot-hataava | John Gill, Números 11 |
+| Hazeroth | Haserot | John Gill, Números 11 |
+| Rhinocolura | Rinocolura | John Gill, Números 11 |
+| Job Ludolphus | Job Ludolfo | John Gill, Números 11 |
+| Nasamones | nasamones | John Gill, Números 11 |
+| Sulpitius | Sulpicio | John Gill, Números 11 |
