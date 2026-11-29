@@ -972,3 +972,7 @@
 | stellio | *stellio* (lagartija) | John Gill, 1 Juan 2, Proverbios 30 |
 | first Parent | primer Progenitor | John Gill, Colosenses 1 |
 | numbers (sefirot) | numeraciones | John Gill, Colosenses 1 |
+| plerophory | plena certidumbre | John Gill, 1 Pedro 1–2 |
+| Gentilism | gentilidad | John Gill, 1 Pedro 1–2 |
+| Sephira | sefirá | John Gill, 1 Pedro 1–2 |
+| Cabalistic tree | árbol cabalístico | John Gill, 1 Pedro 1–2 |
