@@ -2176,5 +2176,11 @@
       "archivo": "traducciones/john-gill/ISA/31.md"
     }
   ],
-  "hechos": []
+  "hechos": [
+    "john-gill/MAT/26#v48-v58",
+    "john-gill/MAT/27#v58-v66",
+    "john-gill/PSA/89#v51-v52",
+    "john-gill/PSA/119#v73-v95",
+    "john-gill/EPH/4#v21-v32"
+  ]
 }
