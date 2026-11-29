@@ -770,3 +770,15 @@
 | bavins | fajinas | John Gill, Isaías 64 |
 | conversation garments | vestiduras de la conducta | John Gill, Isaías 64 |
 | carnal professors | profesantes carnales | John Gill, Isaías 64 |
+| Zabians | zabeos | John Gill, Isaías 65–66 |
+| Dositheans | dositeos | John Gill, Isaías 65–66 |
+| Minni | Mini | John Gill, Isaías 65–66 |
+| Meni | Meni | John Gill, Isaías 65–66 |
+| R. Moses the priest | R. Moisés el sacerdote | John Gill, Isaías 65–66 |
+| Jesus the son of Ananus | Jesús, hijo de Anano | John Gill, Isaías 65–66 |
+| stony ground hearers | oyentes que son como pedregales | John Gill, Proverbios 2 |
+| formal professors | profesantes formales | John Gill, Proverbios 2 |
+| the whore of Rome | la ramera de Roma | John Gill, Proverbios 2 |
+| thank offering | ofrenda de acción de gracias | John Gill, Proverbios 7 |
+| Thyatirian church state | estado de la iglesia de Tiatira | John Gill, Proverbios 7 |
+| Popery | papado | John Gill, Proverbios 7 |
