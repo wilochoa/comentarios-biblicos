@@ -932,3 +932,11 @@
 | stipulation and restipulation | estipulación y contraestipulación | John Gill, Éxodo 16–20 |
 | Dophkah | Dofca | John Gill, Éxodo 16–20 |
 | Alush | Alús | John Gill, Éxodo 16–20 |
+| the twelve tables | la ley de las Doce Tablas | John Gill, Éxodo 21–25 |
+| four fathers of damages | los cuatro padres, o fuentes, de los daños | John Gill, Éxodo 21–25 |
+| Draco | Dracón | John Gill, Éxodo 21–25 |
+| Solon | Solón | John Gill, Éxodo 21–25 |
+| Tabnith | *Tabnith* | John Gill, Éxodo 21–25 |
+| Ramban | Ramban | John Gill, Éxodo 21–25 |
+| the name explained | el nombre explícito | John Gill, Éxodo 21–25 |
+| men stealers | secuestradores de hombres | John Gill, Éxodo 21–25 |
