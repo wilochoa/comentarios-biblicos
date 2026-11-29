@@ -862,3 +862,15 @@
 | Basilides | Basílides | John Gill, 1 Juan intro y 1 |
 | Parthia | Partia | John Gill, 1 Juan intro y 1 |
 | R. Sangart | R. Sangart | John Gill, 1 Juan intro y 1 |
+| Chonae | Conas | John Gill, Colosenses intro |
+| Rhodians | rodios | John Gill, Colosenses intro |
+| Epaphras | Epafras | John Gill, Colosenses intro |
+| the greater Phrygia | la Frigia Mayor | John Gill, Colosenses intro |
+| Apostolic Constitutions | *Constituciones Apostólicas* | John Gill, Colosenses 4, 1 Pedro 1 |
+| feoffee | fideicomisario | John Gill, Colosenses 4, 1 Pedro 1 |
+| Gregory Thaumaturgus | Gregorio Taumaturgo | John Gill, Colosenses 4, 1 Pedro 1 |
+| Gregory Nazianzen | Gregorio Nacianceno | John Gill, Colosenses 4, 1 Pedro 1 |
+| Ptolemy Lagus | Ptolomeo Lago | John Gill, Colosenses 4, 1 Pedro 1 |
+| Euxine Pontus | Ponto Euxino | John Gill, Colosenses 4, 1 Pedro 1 |
+| impulsive cause | causa impulsiva | John Gill, Colosenses 4, 1 Pedro 1 |
+| virtual cause | causa virtual | John Gill, Colosenses 4, 1 Pedro 1 |
