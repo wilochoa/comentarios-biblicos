@@ -874,3 +874,5 @@
 | Euxine Pontus | Ponto Euxino | John Gill, Colosenses 4, 1 Pedro 1 |
 | impulsive cause | causa impulsiva | John Gill, Colosenses 4, 1 Pedro 1 |
 | virtual cause | causa virtual | John Gill, Colosenses 4, 1 Pedro 1 |
+| Manichees | maniqueos | John Gill, Proverbios 16 |
+| life honey | miel de vida | John Gill, Proverbios 16 |
