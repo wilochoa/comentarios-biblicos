@@ -725,3 +725,15 @@
 | legal preacher | predicador legalista | John Gill, Lucas 15 |
 | self-justitiary | el que se justifica a sí mismo | John Gill, Lucas 15 |
 | preventing grace | gracia preveniente | John Gill, Lucas 15 |
+| Mahomet | Mahoma | John Gill, Lucas 16 |
+| R. Benaah | R. Benaá | John Gill, Lucas 16 |
+| unfrustrable grace | gracia infrustrable | John Gill, Lucas 19 |
+| Aphthartodocetae | aftartodocetas | John Gill, Lucas 22 |
+| Haemorrhois (serpiente) | hemorroo | John Gill, Lucas 22 |
+| Maldonate | Maldonado | John Gill, Lucas 22 |
+| Thuanus | Thuanus | John Gill, Lucas 22 |
+| Clotzius | Clotzius | John Gill, Lucas 22 |
+| Bartholinus | Bartholinus | John Gill, Lucas 22 |
+| Actuarius | Actuario | John Gill, Lucas 22 |
+| Hilary | Hilario | John Gill, Lucas 22 |
+| Malchus | Malco | John Gill, Lucas 22 |
