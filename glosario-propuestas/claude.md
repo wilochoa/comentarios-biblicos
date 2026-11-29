@@ -628,3 +628,6 @@
 | tiller | caña o barra | John Gill, Hechos 27 |
 | pintles | machos | John Gill, Hechos 27 |
 | a midship | a la vía | John Gill, Hechos 27 |
+| enthusiast | iluminado | John Gill, Lucas 4 |
+| morbific matter | materia morbífica | John Gill, Lucas 4 |
+| non-naturals | cosas no naturales | John Gill, Lucas 4 |
