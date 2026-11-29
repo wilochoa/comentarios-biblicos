@@ -1178,3 +1178,6 @@
 | Job Ludolphus | Job Ludolfo | John Gill, Números 11 |
 | Nasamones | nasamones | John Gill, Números 11 |
 | Sulpitius | Sulpicio | John Gill, Números 11 |
+| Talith | *Talith* | John Gill, Números 15 |
+| Arbah Canfot | *Arbah Canfot* | John Gill, Números 15 |
+| fringes (Nm 15) | franjas | John Gill, Números 15 |
