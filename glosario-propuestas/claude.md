@@ -534,3 +534,8 @@
 | extreme unction | extremaunción | John Gill, Marcos 6–7 |
 | the private house (letrina) | la casa privada | John Gill, Marcos 6–7 |
 | make a man common | hacer común al hombre | John Gill, Marcos 6–7 |
+| president (of the temple) | prefecto (del templo) | John Gill, Marcos 12–13 |
+| thirteen chests (del templo) | trece cofres | John Gill, Marcos 12–13 |
+| pruta | *prutá* | John Gill, Marcos 12–13 |
+| Italian farthing | cuarto italiano | John Gill, Marcos 12–13 |
+| quadrant | cuadrante | John Gill, Marcos 12–13 |
