@@ -2135,5 +2135,11 @@
       "archivo": "traducciones/john-gill/1PE/1.md"
     }
   ],
-  "hechos": []
+  "hechos": [
+    "john-gill/MAT/26#v68-v75",
+    "john-gill/PSA/119#v116-v138",
+    "john-gill/ACT/7#v53-v60",
+    "john-gill/ACT/13#v41-v52",
+    "john-gill/LUK/1#v52-v70"
+  ]
 }
