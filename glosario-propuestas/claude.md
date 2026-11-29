@@ -839,3 +839,8 @@
 | sound wisdom | sana sabiduría | John Gill, Proverbios 8 |
 | Lateran procession | procesión de Letrán | John Gill, Proverbios 13 |
 | Masoretes | masoretas | John Gill, Proverbios 19 |
+| Nitriotic Nome | nomo nitriótico | John Gill, Proverbios 25 |
+| natron | natrón | John Gill, Proverbios 25 |
+| saltpetre | salitre | John Gill, Proverbios 25 |
+| golden pippins | camuesas doradas | John Gill, Proverbios 25 |
+| golden rennets | reinetas doradas | John Gill, Proverbios 25 |
