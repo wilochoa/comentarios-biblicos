@@ -414,3 +414,20 @@
 | bill of refusal | carta de rechazo | John Gill, Marcos 7 y 10 |
 | impure sign | señal impura | John Gill, Marcos 13 |
 | Modiim | Modiín | John Gill, Marcos 13 |
+| courses (turnos sacerdotales) | turnos | John Gill, Lucas 1 y 3 |
+| stations (ma'amadot) | estaciones | John Gill, Lucas 1 y 3 |
+| stationary cities | ciudades de estación | John Gill, Lucas 1 y 3 |
+| Jedaiah | Jedaía | John Gill, Lucas 1 y 3 |
+| Pashur | Pasur | John Gill, Lucas 1 y 3 |
+| Immer | Imer | John Gill, Lucas 1 y 3 |
+| Jehoiarib | Joiarib | John Gill, Lucas 1 y 3 |
+| Salvian | Salviano | John Gill, Lucas 1 y 3 |
+| Theophylact | Teofilacto | John Gill, Lucas 1 y 3 |
+| Abilene | Abilinia | John Gill, Lucas 1 y 3 |
+| Trachonitis | Traconite | John Gill, Lucas 1 y 3 |
+| Auranitis | Auranítide | John Gill, Lucas 1 y 3 |
+| Ptolemy Minnaeus | Ptolomeo Meneo | John Gill, Lucas 1 y 3 |
+| Coponius / Marcus Ambivius / Annius Rufus / Valerius Gratus | Coponio / Marco Ambivio / Annio Rufo / Valerio Grato | John Gill, Lucas 1 y 3 |
+| Quirinius | Quirinio | John Gill, Lucas 1 y 3 |
+| father of the sanhedrim | padre del sanedrín | John Gill, Lucas 1 y 3 |
+| the judgment of a kingdom is judgment | la ley del reino es ley | John Gill, Lucas 1 y 3 |
