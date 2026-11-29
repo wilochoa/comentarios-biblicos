@@ -178,3 +178,15 @@
 | Theodore / Adeodatus | Teodoro / Adeodato | John Gill, Juan 1–6 |
 | typical (bread/meat) | en figura | John Gill, Juan 1–6 |
 | enthusiasm (charge of) | fanatismo | John Gill, Juan 1–6 |
+| profluvious persons | los que padecen flujo | John Gill, Juan 8–19 |
+| menstruous women | las mujeres en su menstruación | John Gill, Juan 8–19 |
+| new mothers | las recién paridas | John Gill, Juan 8–19 |
+| second passover | segunda pascua | John Gill, Juan 8–19 |
+| rejoicing of the law | regocijo de la ley | John Gill, Juan 8–19 |
+| death of cutting off | muerte de cortamiento | John Gill, Juan 8–19 |
+| Methurgeman | *methurgeman* (intérprete) | John Gill, Juan 8–19 |
+| bone luz | hueso *luz* | John Gill, Juan 8–19 |
+| Aferema / Ramatem / Ramola / Tamna | Aferema / Ramatem / Ramola / Tamna | John Gill, Juan 8–19 |
+| Ramathaim Zophim | Ramataim de Zofim | John Gill, Juan 8–19 |
+| Nazianzen | Nacianceno | John Gill, Juan 8–19 |
+| Martial | Marcial | John Gill, Juan 8–19 |
