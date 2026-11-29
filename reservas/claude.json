@@ -2817,5 +2817,10 @@
       "archivo": "traducciones/john-gill/1SA/26.md"
     }
   ],
-  "hechos": []
+  "hechos": [
+    "john-gill/COL/1#v24-v29",
+    "john-gill/1PE/2#v24-v25",
+    "john-gill/LEV/11#v23-v40",
+    "john-gill/LEV/13#v47-v59"
+  ]
 }
