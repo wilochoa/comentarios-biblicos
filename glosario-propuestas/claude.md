@@ -1005,3 +1005,15 @@
 | curious girdle | cinto (del efod) | John Gill, Éxodo 28 |
 | robe of the ephod | manto del efod | John Gill, Éxodo 28 |
 | plate (of pure gold) | plancha | John Gill, Éxodo 28 |
+| Asham Talui | *asham talui* (ofrenda por la culpa dudosa) | John Gill, Levítico 5 |
+| oath of testimony | juramento del testimonio | John Gill, Levítico 5 |
+| rise of the altar | subida del altar | John Gill, Levítico 6 |
+| house of ashes | casa de las cenizas | John Gill, Levítico 6 |
+| Xylophoria | *Xiloforia* | John Gill, Levítico 6 |
+| Velleius Paterculus | Veleyo Patérculo | John Gill, Levítico 6 |
+| Mantinia | Mantinea | John Gill, Levítico 6 |
+| Eryce | Érice | John Gill, Levítico 6 |
+| Eleans | eleos | John Gill, Levítico 6 |
+| Munster | Munster | John Gill, Levítico 6 |
+| L'Empereur | L'Empereur | John Gill, Levítico 6 |
+| Bartenora | Bartenora | John Gill, Levítico 6 |
