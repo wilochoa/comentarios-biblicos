@@ -1106,3 +1106,4 @@
 | Betzur | Bet-sur | John Gill, Números 13 |
 | Ahiman | Aimán | John Gill, Números 13 |
 | Sheshai | Sesai | John Gill, Números 13 |
+| perquisites (del sacerdocio) | emolumentos | John Gill, Números 18 |
