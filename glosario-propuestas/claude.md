@@ -695,3 +695,12 @@
 | annates | anatas | John Gill, Isaías 14 |
 | mystical Babylon | la Babilonia mística | John Gill, Isaías 14 |
 | Romish antichrist | el anticristo romanista | John Gill, Isaías 14 |
+| Psammiticus | Psamético | John Gill, Isaías 19–20 |
+| Sarchedonus | Sarquedonos | John Gill, Isaías 19–20 |
+| Achiacharus | Aquiacaro | John Gill, Isaías 19–20 |
+| Tanathan | Tanatán | John Gill, Isaías 19–20 |
+| nome | nomo | John Gill, Isaías 19–20 |
+| Tanitic nome | nomo tanítico | John Gill, Isaías 19–20 |
+| paper reeds | cañas de papel | John Gill, Isaías 19–20 |
+| Sethon | Setón | John Gill, Isaías 19–20 |
+| lake of Moeris | lago Meris | John Gill, Isaías 19–20 |
