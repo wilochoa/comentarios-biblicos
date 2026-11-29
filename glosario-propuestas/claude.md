@@ -294,3 +294,12 @@
 | remission of sins | remisión de los pecados | John Gill, Salmo 126 |
 | Gadites | gaditas | John Gill, Salmo 135 |
 | Andronicus Cyrrhestes | Andrónico de Cirro | John Gill, Salmo 135 |
+| love of complacency and delight | amor de complacencia y deleite | John Gill, Salmo 149 |
+| dispensation of Providence | dispensación de la Providencia | John Gill, Salmo 149 |
+| freewill power | poder del libre albedrío | John Gill, Salmo 149 |
+| Claromontane copy / exemplar | ejemplar claromontano | John Gill, Efesios 1–2 |
+| Beelzebub | Beelzebú | John Gill, Efesios 1–2 |
+| Pythagoras | Pitágoras | John Gill, Efesios 1–2 |
+| Plato | Platón | John Gill, Efesios 1–2 |
+| manifestative glory | gloria manifestativa | John Gill, Efesios 1–2 |
+| meetness (for heaven) | idoneidad | John Gill, Efesios 1–2 |
