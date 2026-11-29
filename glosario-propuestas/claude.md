@@ -708,3 +708,4 @@
 | merchant city | ciudad mercante | John Gill, Isaías 22–23 |
 | Sochenite | sochenita | John Gill, Isaías 22–23 |
 | amarcal | *amarcal* | John Gill, Isaías 22–23 |
+| Christ mystical | Cristo místico | John Gill, Filipenses 1 |
