@@ -157,3 +157,5 @@
 | Deists | deístas | John Gill, Mateo 26–28, Salmo 1 |
 | Tigurine version | versión Tigurina | John Gill, Salmo 2 |
 | Rock of ages | la Roca de los siglos | John Gill, Salmo 2 |
+| currus falcati | *currus falcati* (carros falcados) | John Gill, Salmo 20 |
+| athnach | *athnach* | John Gill, Salmo 20 |
