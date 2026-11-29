@@ -292,3 +292,5 @@
 | Theodoret | Teodoreto | John Gill, Salmo 121 |
 | Isaac Vossius | Isaac Vossius | John Gill, Salmo 121 |
 | remission of sins | remisión de los pecados | John Gill, Salmo 126 |
+| Gadites | gaditas | John Gill, Salmo 135 |
+| Andronicus Cyrrhestes | Andrónico de Cirro | John Gill, Salmo 135 |
