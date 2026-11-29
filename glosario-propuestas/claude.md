@@ -844,3 +844,13 @@
 | saltpetre | salitre | John Gill, Proverbios 25 |
 | golden pippins | camuesas doradas | John Gill, Proverbios 25 |
 | golden rennets | reinetas doradas | John Gill, Proverbios 25 |
+| Hermae | hermas | John Gill, Proverbios 26 y 30 |
+| chelidonian islands | islas quelidonias | John Gill, Proverbios 26 y 30 |
+| Ithiel | Itiel | John Gill, Proverbios 26 y 30 |
+| Jakeh | Jaqué | John Gill, Proverbios 26 y 30 |
+| Ucal | Ucal | John Gill, Proverbios 26 y 30 |
+| Agur | Agur | John Gill, Proverbios 26 y 30 |
+| Theognis | Teognis | John Gill, Proverbios 26 y 30 |
+| Aeolus | Eolo | John Gill, Proverbios 26 y 30 |
+| Horace | Horacio | John Gill, Proverbios 26 y 30 |
+| demensum | *demensum* | John Gill, Proverbios 26 y 30 |
