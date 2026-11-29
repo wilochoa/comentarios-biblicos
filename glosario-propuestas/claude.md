@@ -230,3 +230,9 @@
 | R. Jose bar Chanina | R. José bar Chanina | John Gill, Mateo 22–26 |
 | Herodian doves | palomas herodianas | John Gill, Mateo 22–26 |
 | Caesarean penny | denario cesáreo | John Gill, Mateo 22–26 |
+| Hephzibah | Hefzi-bá | John Gill, Salmos 18 y 22 |
+| Ziklag | Siclag | John Gill, Salmos 18 y 22 |
+| Michal | Mical | John Gill, Salmos 18 y 22 |
+| the Delphian rock | la roca délfica | John Gill, Salmos 18 y 22 |
+| Ben Chayim | Ben Chayim | John Gill, Salmos 18 y 22 |
+| monoceros | monoceronte | John Gill, Salmos 18 y 22 |
