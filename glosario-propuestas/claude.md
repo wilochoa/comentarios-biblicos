@@ -670,3 +670,28 @@
 | Ctesiphon | Ctesifonte | John Gill, Isaías 10 |
 | Armillus | Armilo | John Gill, Isaías 11 |
 | nursing fathers | ayos (Is 49:23 RVA) | John Gill, Isaías 11 |
+| Heshbon | Hesbón | John Gill, Isaías 15–16 |
+| Elealeh | Eleale | John Gill, Isaías 15–16 |
+| Joktheel | Jocteel | John Gill, Isaías 15–16 |
+| Tartan | Tartán | John Gill, Isaías 15–16 |
+| Rabshakeh | Rabsaces | John Gill, Isaías 15–16 |
+| Kirharesh | Kir-hares | John Gill, Isaías 15–16 |
+| Kirheres | Kir-heres | John Gill, Isaías 15–16 |
+| Bajith | Bayit | John Gill, Isaías 15–16 |
+| Bethbaalmeon | Bet-baal-meón | John Gill, Isaías 15–16 |
+| Bamoth | Bamot | John Gill, Isaías 15–16 |
+| Dibonhabbamoth | Dibón-habamot | John Gill, Isaías 15–16 |
+| Jahaz | Jahas | John Gill, Isaías 15–16 |
+| Jahazah | Jahaza | John Gill, Isaías 15–16 |
+| Eneglaim | En-eglaim | John Gill, Isaías 15–16 |
+| Horonaim | Horonaim | John Gill, Isaías 15–16 |
+| Bethnimrah | Bet-nimra | John Gill, Isaías 15–16 |
+| Nimrim | Nimrim | John Gill, Isaías 15–16 |
+| Beerelim | Beer-elim | John Gill, Isaías 15–16 |
+| Dimon | Dimón | John Gill, Isaías 15–16 |
+| Hyrcanus | Hircano | John Gill, Isaías 15–16 |
+| Lahajath | Lahajat | John Gill, Isaías 15–16 |
+| Peter's pence | el dinero de San Pedro | John Gill, Isaías 14 |
+| annates | anatas | John Gill, Isaías 14 |
+| mystical Babylon | la Babilonia mística | John Gill, Isaías 14 |
+| Romish antichrist | el anticristo romanista | John Gill, Isaías 14 |
