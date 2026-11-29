@@ -1300,3 +1300,49 @@
 | Legio | Legio | John Gill, Josué 12–13 |
 | Galgala | Gálgala | John Gill, Josué 12–13 |
 | Masaloth | Masalot | John Gill, Josué 12–13 |
+| Japhlet | Jaflet | John Gill, Josué 15–18 |
+| Michmethah | Micmetat | John Gill, Josué 15–18 |
+| Taanathshiloh | Tanat-silo | John Gill, Josué 15–18 |
+| Janohah | Janoa | John Gill, Josué 15–18 |
+| Naarath | Naarat (RVA Naarata) | John Gill, Josué 15–18 |
+| Kanah (arroyo) | Cana (RVA) | John Gill, Josué 15–18 |
+| Archi | Arqui | John Gill, Josué 15–18 |
+| Atarothaddar | Atarot-adar | John Gill, Josué 15–18 |
+| Archiataroth | Arqui-atarot | John Gill, Josué 15–18 |
+| Geliloth | Gelilot | John Gill, Josué 15–18 |
+| Bohan | Bohán | John Gill, Josué 15–18 |
+| Bethhoglah | Bet-hogla | John Gill, Josué 15–18 |
+| Emekkeziz | Emek-casis | John Gill, Josué 15–18 |
+| Chepharhaammonai | Cefar-hamonai | John Gill, Josué 15–18 |
+| Ophni | Ofni | John Gill, Josué 15–18 |
+| Chephirah | Cafira | John Gill, Josué 15–18 |
+| Mozah | Moza | John Gill, Josué 15–18 |
+| Rekem (ciudad) | Recom | John Gill, Josué 15–18 |
+| Taralah | Tarala | John Gill, Josué 15–18 |
+| Eleph | Elef | John Gill, Josué 15–18 |
+| Anaximander | Anaximandro | John Gill, Josué 15–18 |
+| Acrabatena | Acrabatena | John Gill, Josué 15–18 |
+| nomes (Egipto) | nomos | John Gill, Josué 15–18 |
+| Jeezer | Jezer | John Gill, Josué 15–18 |
+| Helek | Helec | John Gill, Josué 15–18 |
+| Asriel | Esriel | John Gill, Josué 15–18 |
+| Shemida | Semida | John Gill, Josué 15–18 |
+| Entappuah | En-tapúa | John Gill, Josué 15–18 |
+| Ibleam | Ibleam | John Gill, Josué 15–18 |
+| Naphothdor | Nafot-dor | John Gill, Josué 15–18 |
+| Maalehacrabbim | Maale-acrabim | John Gill, Josué 15–18 |
+| Hazaraddar | Hasar-adar | John Gill, Josué 15–18 |
+| Enshemesh | En-semes | John Gill, Josué 15–18 |
+| Enrogel | En-rogel | John Gill, Josué 15–18 |
+| Chesalon | Quesalón | John Gill, Josué 15–18 |
+| Shicron | Sicrón | John Gill, Josué 15–18 |
+| Kirjathsepher | Quiriat-sefer | John Gill, Josué 15–18 |
+| Kabzeel | Cabseel | John Gill, Josué 15–18 |
+| Kinah | Cina | John Gill, Josué 15–18 |
+| Dimonah | Dimona | John Gill, Josué 15–18 |
+| Adadah | Adada | John Gill, Josué 15–18 |
+| Ithnan | Itnán | John Gill, Josué 15–18 |
+| Bealoth | Bealot | John Gill, Josué 15–18 |
+| Hazorhadattah | Hasor-hadata | John Gill, Josué 15–18 |
+| Keriothhezron | Queriot-hezrón | John Gill, Josué 15–18 |
+| Moladah | Molada | John Gill, Josué 15–18 |
