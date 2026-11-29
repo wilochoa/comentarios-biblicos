@@ -1190,3 +1190,9 @@
 | Batanea | Batanea | John Gill, Números 21 |
 | Adara | Adara | John Gill, Números 21 |
 | proverbialists | proverbistas | John Gill, Números 21 |
+| Ataroth | Atarot | John Gill, Números 32 |
+| Shebam | Sabán | John Gill, Números 32 |
+| Beon | Beón | John Gill, Números 32 |
+| Baalmeon | Baal-meón | John Gill, Números 32 |
+| Betharam | Bet-aram | John Gill, Números 32 |
+| Machirites | maquiritas | John Gill, Números 32 |
