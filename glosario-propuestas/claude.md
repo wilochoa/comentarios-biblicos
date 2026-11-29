@@ -1144,3 +1144,5 @@
 | ophiomancy | ofiomancia | John Gill, Números 24 |
 | Sethites | setitas | John Gill, Números 24 |
 | Cainites | cainitas | John Gill, Números 24 |
+| confirming grace | gracia confirmadora | John Gill, Colosenses 1 |
+| reconciling grace | gracia reconciliadora | John Gill, Colosenses 1 |
