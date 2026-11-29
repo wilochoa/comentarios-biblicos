@@ -190,3 +190,5 @@
 | Ramathaim Zophim | Ramataim de Zofim | John Gill, Juan 8–19 |
 | Nazianzen | Nacianceno | John Gill, Juan 8–19 |
 | Martial | Marcial | John Gill, Juan 8–19 |
+| Nahum, the man Gamzu | Nahúm, el hombre Gamzú | John Gill, Romanos 8 |
+| groanings which cannot be uttered | gemidos indecibles | John Gill, Romanos 8 |
