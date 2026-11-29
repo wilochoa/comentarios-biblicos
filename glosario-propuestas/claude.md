@@ -1178,7 +1178,7 @@
 | Job Ludolphus | Job Ludolfo | John Gill, Números 11 |
 | Nasamones | nasamones | John Gill, Números 11 |
 | Sulpitius | Sulpicio | John Gill, Números 11 |
-| Talith | *Talith* | John Gill, Números 15 |
+| Talith | *talit* | John Gill, Números 15 |
 | Arbah Canfot | *Arbah Canfot* | John Gill, Números 15 |
 | fringes (Nm 15) | franjas | John Gill, Números 15 |
 | Dibon | Dibón | John Gill, Números 21 |
@@ -1411,3 +1411,19 @@
 | Saraph | Saraf | John Gill, Rut 1 |
 | Priapus | Príapo | John Gill, Rut 1 |
 | Oenome | Enone | John Gill, Rut 1 |
+| widow's weed | ropa de luto de viuda | John Gill, Rut 2–3, 1 Samuel |
+| parched corn (Rt 2:14) | grano tostado | John Gill, Rut 2–3, 1 Samuel |
+| Huetius | Huet | John Gill, Rut 2–3, 1 Samuel |
+| Nazariteship | nazareato | John Gill, Rut 2–3, 1 Samuel |
+| Lord of Sabaoth | Señor de Sabaot | John Gill, Rut 2–3, 1 Samuel |
+| ejaculations (oración) | jaculatorias | John Gill, Rut 2–3, 1 Samuel |
+| Ramathaimzophim | Ramataim de Sofim | John Gill, Rut 2–3, 1 Samuel |
+| Zuphites | sufitas | John Gill, Rut 2–3, 1 Samuel |
+| Tohu | Tohu | John Gill, Rut 2–3, 1 Samuel |
+| Abishua | Abisúa | John Gill, Rut 2–3, 1 Samuel |
+| Bukki | Buqui | John Gill, Rut 2–3, 1 Samuel |
+| Nahath | Nahat | John Gill, Rut 2–3, 1 Samuel |
+| Zophai | Sofai | John Gill, Rut 2–3, 1 Samuel |
+| Toah | Toa | John Gill, Rut 2–3, 1 Samuel |
+| Xantippe | Jantipa | John Gill, Rut 2–3, 1 Samuel |
+| Jupiter Sabazius | Júpiter Sabazio | John Gill, Rut 2–3, 1 Samuel |
