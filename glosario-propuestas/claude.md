@@ -255,3 +255,5 @@
 | Ichthyophagy | ictiófagos | John Gill, Salmo 74 |
 | Assideans | asideos | John Gill, Salmo 79 |
 | Pompey | Pompeyo | John Gill, Salmo 79 |
+| common person (Cristo como representante) | persona pública | John Gill, Romanos 8 |
+| foreknowledge / prescience | presciencia / conocimiento anticipado | John Gill, Romanos 8 |
