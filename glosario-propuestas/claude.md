@@ -453,3 +453,6 @@
 | headship (of Christ) | condición de cabeza | John Gill, Efesios 1 |
 | dispensatory fulness | plenitud dispensatoria | John Gill, Efesios 1 |
 | relative fulness | plenitud relativa | John Gill, Efesios 1 |
+| Stephens's copies | los ejemplares de Stephens | John Gill, Filipenses 1 y 4 |
+| all-sufficiency | todosuficiencia | John Gill, Filipenses 1 y 4 |
+| subscription (de una epístola) | suscripción | John Gill, Filipenses 1 y 4 |
