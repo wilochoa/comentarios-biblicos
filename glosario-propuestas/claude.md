@@ -1370,3 +1370,9 @@
 | Bezer | Beser | John Gill, Josué 19–22 |
 | Alemeth | Alemet | John Gill, Josué 19–22 |
 | Masorites | masoretas | John Gill, Josué 19–22 |
+| Bochim | Boquim | John Gill, Jueces 2 |
+| Timnathheres | Timnat-heres | John Gill, Jueces 2 |
+| Gaash | Gaas | John Gill, Jueces 2 |
+| Thallus | Talo | John Gill, Jueces 2 |
+| Mahlon | Mahlón | John Gill, Jueces 2 |
+| Chilion | Quelión | John Gill, Jueces 2 |
