@@ -283,3 +283,5 @@
 | Polybius | Polibio | John Gill, Salmo 95 |
 | Cyrnon (isla) | Cirno | John Gill, Salmo 95 |
 | penetrals | penetrales | John Gill, Salmo 95 |
+| shovelard | espátula | John Gill, Salmo 102 |
+| condemned hole | calabozo de los condenados | John Gill, Salmo 102 |
