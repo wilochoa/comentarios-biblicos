@@ -575,3 +575,17 @@
 | Captain of salvation | Capitán de la salvación | John Gill, Hebreos 2 |
 | the universal scheme | el sistema universal | John Gill, Hebreos 2 |
 | analogy of faith | analogía de la fe | John Gill, Hebreos 2 |
+| antitype | antitipo | John Gill, Hebreos 7 |
+| Valentinians | valentinianos | John Gill, Hebreos 7 |
+| Adonizedek | Adonisedec | John Gill, Hebreos 7 |
+| Peleg | Peleg | John Gill, Hebreos 7 |
+| Rehu | Reu | John Gill, Hebreos 7 |
+| Bela | Bela | John Gill, Hebreos 7 |
+| Heraclim | Heraclim | John Gill, Hebreos 7 |
+| Sahid Aben Batric | Sahid Aben Batric | John Gill, Hebreos 7 |
+| Azariah the son of Oded | Azarías hijo de Obed (RVA 2 Cr 15:1) | John Gill, Hebreos 7 |
+| constitution sin | pecado de temperamento | John Gill, Hebreos 12 |
+| chastisements of love | castigos de amor | John Gill, Hebreos 12 |
+| translation (de Enoc) | traslado | John Gill, Hebreos 11 |
+| traditionary elders | ancianos de la tradición | John Gill, Hebreos 11 |
+| ark of the testimony | arca del testimonio | John Gill, Hebreos 10 |
