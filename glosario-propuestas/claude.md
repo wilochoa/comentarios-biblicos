@@ -1541,3 +1541,15 @@
 | Selahammahlekoth | Sela-hama-lecot | John Gill, 1 Samuel 23–26 |
 | Echela | Echela | John Gill, 1 Samuel 23–26 |
 | Masada | Masada | John Gill, 1 Samuel 23–26 |
+| familiar spirit | espíritu de pitón | John Gill, 1 Samuel 28–31 |
+| mistress of the bottle | dueña del odre | John Gill, 1 Samuel 28–31 |
+| Malchishua | Melquisúa | John Gill, 1 Samuel 28–31 |
+| Cherethites | cereteos | John Gill, 1 Samuel 28–31 |
+| Nysa | Nisa | John Gill, 1 Samuel 28–31 |
+| Siphmoth | Sifmot | John Gill, 1 Samuel 28–31 |
+| Rachal | Racal | John Gill, 1 Samuel 28–31 |
+| Chorashan | Corasán | John Gill, 1 Samuel 28–31 |
+| Athach | Atac | John Gill, 1 Samuel 28–31 |
+| Jattir | Jatir | John Gill, 1 Samuel 28–31 |
+| Eshtemoa | Estemoa | John Gill, 1 Samuel 28–31 |
+| Pisidians | pisidios | John Gill, 1 Samuel 28–31 |
