@@ -1577,3 +1577,11 @@
 | Shobach | Sobac | John Gill, 2 Samuel 6–10 |
 | Hadarezer | Hadar-ezer | John Gill, 2 Samuel 6–10 |
 | Aurengzeb | Aurangzeb | John Gill, 2 Samuel 6–10 |
+| Bathshua | Betsúa | John Gill, 2 Samuel 11–13 |
+| Eliam | Eliam | John Gill, 2 Samuel 11–13 |
+| Jerubbesheth | Jerubeset | John Gill, 2 Samuel 11–13 |
+| Bellerophon | Belerofonte | John Gill, 2 Samuel 11–13 |
+| Sthenobaea | Estenebea | John Gill, 2 Samuel 11–13 |
+| Jobates | Yóbates | John Gill, 2 Samuel 11–13 |
+| heart cakes | tortas de corazón | John Gill, 2 Samuel 11–13 |
+| sheepshearing (feast) | banquete del esquileo | John Gill, 2 Samuel 11–13 |
