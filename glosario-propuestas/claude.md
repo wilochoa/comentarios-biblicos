@@ -1620,3 +1620,33 @@
 | Abijam | Abiam | John Gill, 2 Samuel 21–24, 1 Reyes |
 | Ahijah the Shilonite | Ahías silonita | John Gill, 2 Samuel 21–24, 1 Reyes |
 | Jebus | Jebús | John Gill, 2 Samuel 21–24, 1 Reyes |
+| vicegerent | lugarteniente | John Gill, 1 Reyes 1–4 |
+| Haggith | Haguit | John Gill, 1 Reyes 1–4 |
+| Zoheleth | Zohelet | John Gill, 1 Reyes 1–4 |
+| Rei | Reihi | John Gill, 1 Reyes 1–4 |
+| Chileab | Quileab | John Gill, 1 Reyes 1–4 |
+| Abishag | Abisag | John Gill, 1 Reyes 1–4 |
+| Pelethites | peleteos | John Gill, 1 Reyes 1–4 |
+| Bellarmine | Belarmino | John Gill, 1 Reyes 1–4 |
+| Elihoreph | Elioref | John Gill, 1 Reyes 1–4 |
+| Shisha | Sisa | John Gill, 1 Reyes 1–4 |
+| Ahishar | Ahisar | John Gill, 1 Reyes 1–4 |
+| Dekar | Decar | John Gill, 1 Reyes 1–4 |
+| Makaz | Macas | John Gill, 1 Reyes 1–4 |
+| Shaalbim | Saalbim | John Gill, 1 Reyes 1–4 |
+| Aruboth | Arubot | John Gill, 1 Reyes 1–4 |
+| Taphath | Tafat | John Gill, 1 Reyes 1–4 |
+| Bethshean | Bet-seán | John Gill, 1 Reyes 1–4 |
+| Basmath | Basemat | John Gill, 1 Reyes 1–4 |
+| Aloth | Alot | John Gill, 1 Reyes 1–4 |
+| Paruah | Farúa | John Gill, 1 Reyes 1–4 |
+| Tiphsah | Tifsa | John Gill, 1 Reyes 1–4 |
+| Thapsacus | Tápsaco | John Gill, 1 Reyes 1–4 |
+| Ethan the Ezrahite | Etán ezraíta | John Gill, 1 Reyes 1–4 |
+| Chalcol | Calcol | John Gill, 1 Reyes 1–4 |
+| Vilalpandus | Villalpando | John Gill, 1 Reyes 1–4 |
+| Seth Calvisius | Seth Calvisio | John Gill, 1 Reyes 1–4 |
+| Salianus | Saliano | John Gill, 1 Reyes 1–4 |
+| Pherecydes | Ferécides | John Gill, 1 Reyes 1–4 |
+| intercalated month | mes intercalado | John Gill, 1 Reyes 1–4 |
+| Barbary fowls | aves de Berbería | John Gill, 1 Reyes 1–4 |
