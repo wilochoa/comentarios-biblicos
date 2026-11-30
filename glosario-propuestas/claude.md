@@ -1681,3 +1681,15 @@
 | Mnevis | Mnevis | John Gill, 1 Reyes 11–15 |
 | Hierapolis | Hierápolis | John Gill, 1 Reyes 11–15 |
 | liege lord | señor natural | John Gill, 1 Reyes 11–15 |
+| Tishbite | tisbita | John Gill, 1 Reyes 17–20 |
+| Cherith | Querit | John Gill, 1 Reyes 17–20 |
+| Ethbaal | Et-baal | John Gill, 1 Reyes 17–20 |
+| Ithobalus | Itobalo | John Gill, 1 Reyes 17–20 |
+| Carmelites | carmelitas | John Gill, 1 Reyes 17–20 |
+| Salii | salios | John Gill, 1 Reyes 17–20 |
+| Bellona | Belona | John Gill, 1 Reyes 17–20 |
+| Aphaca | Afaca | John Gill, 1 Reyes 17–20 |
+| Syracusans | siracusanos | John Gill, 1 Reyes 17–20 |
+| knights of the post | testigos a sueldo | John Gill, 1 Reyes 21–22 |
+| little ease (calabozo) | el poco alivio | John Gill, 1 Reyes 21–22 |
+| sheriff | alguacil mayor | John Gill, 1 Reyes 21–22 |
