@@ -1585,3 +1585,13 @@
 | Jobates | Yóbates | John Gill, 2 Samuel 11–13 |
 | heart cakes | tortas de corazón | John Gill, 2 Samuel 11–13 |
 | sheepshearing (feast) | banquete del esquileo | John Gill, 2 Samuel 11–13 |
+| Shimei (2 S) | Semei | John Gill, 2 Samuel 16–20 |
+| Hushai | Husai | John Gill, 2 Samuel 16–20 |
+| Bahurim | Bahurim | John Gill, 2 Samuel 16–20 |
+| Rogelim | Rogelim | John Gill, 2 Samuel 16–20 |
+| Bichri | Bicri | John Gill, 2 Samuel 16–20 |
+| Bethmaachah | Bet-maaca | John Gill, 2 Samuel 16–20 |
+| Berites | beritas | John Gill, 2 Samuel 16–20 |
+| Ikkesh | Iqués | John Gill, 2 Samuel 16–20 |
+| Jairite | jaireo | John Gill, 2 Samuel 16–20 |
+| Ira the Ithrite | Ira de Itri | John Gill, 2 Samuel 16–20 |
