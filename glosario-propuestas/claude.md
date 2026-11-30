@@ -1595,3 +1595,28 @@
 | Ikkesh | Iqués | John Gill, 2 Samuel 16–20 |
 | Jairite | jaireo | John Gill, 2 Samuel 16–20 |
 | Ira the Ithrite | Ira de Itri | John Gill, 2 Samuel 16–20 |
+| David's worthies | los valientes de David | John Gill, 2 Samuel 21–24, 1 Reyes |
+| chronologers | cronólogos | John Gill, 2 Samuel 21–24, 1 Reyes |
+| Rizpah | Rispa | John Gill, 2 Samuel 21–24, 1 Reyes |
+| Aiah | Aja | John Gill, 2 Samuel 21–24, 1 Reyes |
+| Armoni | Armoni | John Gill, 2 Samuel 21–24, 1 Reyes |
+| Ishbibenob | Isbi-benob | John Gill, 2 Samuel 21–24, 1 Reyes |
+| Sibbechai | Sibecai | John Gill, 2 Samuel 21–24, 1 Reyes |
+| Hushathite | husatita | John Gill, 2 Samuel 21–24, 1 Reyes |
+| Sippai | Sipai | John Gill, 2 Samuel 21–24, 1 Reyes |
+| Elhanan | Elhanán | John Gill, 2 Samuel 21–24, 1 Reyes |
+| Jaareoregim | Jaare-oregim | John Gill, 2 Samuel 21–24, 1 Reyes |
+| Lahmi | Lahmi | John Gill, 2 Samuel 21–24, 1 Reyes |
+| Philostratus | Filóstrato | John Gill, 2 Samuel 21–24, 1 Reyes |
+| Tachmonite | tacmonita | John Gill, 2 Samuel 21–24, 1 Reyes |
+| Jashobeam | Jasobam | John Gill, 2 Samuel 21–24, 1 Reyes |
+| Eznite | eznita | John Gill, 2 Samuel 21–24, 1 Reyes |
+| Ahohite | de Ahohi | John Gill, 2 Samuel 21–24, 1 Reyes |
+| Hararite | araita | John Gill, 2 Samuel 21–24, 1 Reyes |
+| Pasdammim | Pasdamim | John Gill, 2 Samuel 21–24, 1 Reyes |
+| Tahtimhodshi | Tahtim-hodsi (RVA «tierra baja de Absi») | John Gill, 2 Samuel 21–24, 1 Reyes |
+| Danjaan | Dan-jaán | John Gill, 2 Samuel 21–24, 1 Reyes |
+| Antinous | Antínoo | John Gill, 2 Samuel 21–24, 1 Reyes |
+| Abijam | Abiam | John Gill, 2 Samuel 21–24, 1 Reyes |
+| Ahijah the Shilonite | Ahías silonita | John Gill, 2 Samuel 21–24, 1 Reyes |
+| Jebus | Jebús | John Gill, 2 Samuel 21–24, 1 Reyes |
