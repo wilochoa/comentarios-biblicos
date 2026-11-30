@@ -1535,7 +1535,7 @@
 | Abishai | Abisai | John Gill, 1 Samuel 23–26 |
 | Zeruiah | Sarvia | John Gill, 1 Samuel 23–26 |
 | Engedi | Engadi | John Gill, 1 Samuel 23–26 |
-| Fortunatus Scacchus | Fortunato Scacchi | John Gill, 1 Samuel 23–26 |
+| Fortunatus Scacchus | Fortunatus Scacchus | John Gill, 1 Samuel 23–26 |
 | meiosis | meiosis | John Gill, 1 Samuel 23–26 |
 | Maon | Maón | John Gill, 1 Samuel 23–26 |
 | Selahammahlekoth | Sela-hama-lecot | John Gill, 1 Samuel 23–26 |
@@ -1664,3 +1664,20 @@
 | almug trees | árboles de almug (RVA: madera de brasil) | John Gill, 1 Reyes 6–10 |
 | targets (escudos) | paveses | John Gill, 1 Reyes 6–10 |
 | liveries | libreas | John Gill, 1 Reyes 6–10 |
+| simnels | *simnels* | John Gill, 1 Reyes 11–15 |
+| Pontifex Maximus | pontífice máximo | John Gill, 1 Reyes 11–15 |
+| Tahpenes | Tafnes | John Gill, 1 Reyes 11–15 |
+| Genubath | Genubat | John Gill, 1 Reyes 11–15 |
+| Zeruah | Serva | John Gill, 1 Reyes 11–15 |
+| Eliadah | Eliada | John Gill, 1 Reyes 11–15 |
+| Sesostris | Sesostris | John Gill, 1 Reyes 11–15 |
+| Abishalom | Abisalom | John Gill, 1 Reyes 11–15 |
+| Ijon | Ahión (RVA) | John Gill, 1 Reyes 11–15 |
+| Abelbethmaachah | Abel-bet-maaca | John Gill, 1 Reyes 11–15 |
+| Abelmaim | Abel-maim | John Gill, 1 Reyes 11–15 |
+| Tabrimon | Tabrimón | John Gill, 1 Reyes 11–15 |
+| Hezion | Hezión | John Gill, 1 Reyes 11–15 |
+| Adoram | Adoram | John Gill, 1 Reyes 11–15 |
+| Mnevis | Mnevis | John Gill, 1 Reyes 11–15 |
+| Hierapolis | Hierápolis | John Gill, 1 Reyes 11–15 |
+| liege lord | señor natural | John Gill, 1 Reyes 11–15 |
