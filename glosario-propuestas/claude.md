@@ -1650,3 +1650,17 @@
 | Pherecydes | Ferécides | John Gill, 1 Reyes 1–4 |
 | intercalated month | mes intercalado | John Gill, 1 Reyes 1–4 |
 | Barbary fowls | aves de Berbería | John Gill, 1 Reyes 1–4 |
+| oracle (Lugar Santísimo) | oráculo | John Gill, 1 Reyes 6–10 |
+| image work | obra de imágenes | John Gill, 1 Reyes 6–10 |
+| Jiar | Iyar | John Gill, 1 Reyes 6–10 |
+| Florus | Floro | John Gill, 1 Reyes 6–10 |
+| Olaus Magnus | Olao Magno | John Gill, 1 Reyes 6–10 |
+| Hyperon | Hiperón | John Gill, 1 Reyes 6–10 |
+| Amphitrite | Anfitrite | John Gill, 1 Reyes 6–10 |
+| undersetters | hombrillos (RVA) | John Gill, 1 Reyes 6–10 |
+| Hippus the Tyrian | Hipo el tirio | John Gill, 1 Reyes 6–10 |
+| Rhinocorura | Rinocorura | John Gill, 1 Reyes 6–10 |
+| Heroopolitic bay | golfo heroopolita | John Gill, 1 Reyes 6–10 |
+| almug trees | árboles de almug (RVA: madera de brasil) | John Gill, 1 Reyes 6–10 |
+| targets (escudos) | paveses | John Gill, 1 Reyes 6–10 |
+| liveries | libreas | John Gill, 1 Reyes 6–10 |
