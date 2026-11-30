@@ -1565,3 +1565,15 @@
 | Abibalus | Abibalo | John Gill, 2 Samuel 1–5 |
 | Dio Cassius | Dion Casio | John Gill, 2 Samuel 1–5 |
 | tutelar gods | dioses tutelares | John Gill, 2 Samuel 1–5 |
+| Ahio | Ahío | John Gill, 2 Samuel 6–10 |
+| Nachon | Nacón | John Gill, 2 Samuel 6–10 |
+| Chidon | Quidón | John Gill, 2 Samuel 6–10 |
+| Obededom | Obed-edom | John Gill, 2 Samuel 6–10 |
+| Gittite | geteo | John Gill, 2 Samuel 6–10 |
+| Ziba | Siba | John Gill, 2 Samuel 6–10 |
+| Ammiel | Amiel | John Gill, 2 Samuel 6–10 |
+| Lodebar | Lodebar | John Gill, 2 Samuel 6–10 |
+| sophi (of Persia) | sofí | John Gill, 2 Samuel 6–10 |
+| Shobach | Sobac | John Gill, 2 Samuel 6–10 |
+| Hadarezer | Hadar-ezer | John Gill, 2 Samuel 6–10 |
+| Aurengzeb | Aurangzeb | John Gill, 2 Samuel 6–10 |
