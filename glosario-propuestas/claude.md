@@ -1553,3 +1553,15 @@
 | Jattir | Jatir | John Gill, 1 Samuel 28–31 |
 | Eshtemoa | Estemoa | John Gill, 1 Samuel 28–31 |
 | Pisidians | pisidios | John Gill, 1 Samuel 28–31 |
+| charioteers | aurigas | John Gill, 2 Samuel 1–5 |
+| Meribbaal | Merib-baal | John Gill, 2 Samuel 1–5 |
+| Baanah | Baana | John Gill, 2 Samuel 1–5 |
+| Rechab | Recab | John Gill, 2 Samuel 1–5 |
+| Beerothite | beerotita | John Gill, 2 Samuel 1–5 |
+| Shammua | Samúa | John Gill, 2 Samuel 1–5 |
+| Eliphalet | Elifelet | John Gill, 2 Samuel 1–5 |
+| Nogah | Noga | John Gill, 2 Samuel 1–5 |
+| Baalperazim | Baal-perasim | John Gill, 2 Samuel 1–5 |
+| Abibalus | Abibalo | John Gill, 2 Samuel 1–5 |
+| Dio Cassius | Dion Casio | John Gill, 2 Samuel 1–5 |
+| tutelar gods | dioses tutelares | John Gill, 2 Samuel 1–5 |
