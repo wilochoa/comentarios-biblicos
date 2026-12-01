@@ -2241,5 +2241,11 @@
       "archivo": "traducciones/john-gill/JER/42.md"
     }
   ],
-  "hechos": []
+  "hechos": [
+    "john-gill/EST/1#v22",
+    "john-gill/JOB/1#v7-v16",
+    "john-gill/JOB/2#v11-v13",
+    "john-gill/JOB/3#v15-v26",
+    "john-gill/JOB/4#v11-v19"
+  ]
 }
