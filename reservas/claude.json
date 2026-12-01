@@ -2395,5 +2395,11 @@
       "archivo": "traducciones/abbott/ACT/24.md"
     }
   ],
-  "hechos": []
+  "hechos": [
+    "abbott/JHN/5#v1-v45",
+    "abbott/JHN/6#v1-v67",
+    "abbott/JHN/7#v1-v52",
+    "abbott/JHN/8#v1-v57",
+    "abbott/JHN/9#v3-v41"
+  ]
 }
