@@ -2475,5 +2475,11 @@
       "archivo": "traducciones/john-gill/JER/16.md"
     }
   ],
-  "hechos": []
+  "hechos": [
+    "john-gill/DEU/32#v50-v52",
+    "john-gill/2KI/17#v32-v41",
+    "john-gill/2KI/23#v28-v37",
+    "john-gill/NEH/10#v1-v39",
+    "john-gill/NEH/11#v1-v36"
+  ]
 }
