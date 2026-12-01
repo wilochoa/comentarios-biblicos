@@ -1693,3 +1693,92 @@
 | knights of the post | testigos a sueldo | John Gill, 1 Reyes 21–22 |
 | little ease (calabozo) | el poco alivio | John Gill, 1 Reyes 21–22 |
 | sheriff | alguacil mayor | John Gill, 1 Reyes 21–22 |
+| Hophni | Ofni | john-gill 1SA 2 |
+| Zadok | Sadoc | john-gill 1SA 2 |
+| Ahimelech | Ahimelec | john-gill 1SA 2 |
+| Juchanan ben Zaccai | Johanán ben Zakai | john-gill 1SA 2 |
+| wards/courses of the priests | turnos de los sacerdotes | john-gill 1SA 2 |
+| freewillers | partidarios del libre albedrío | john-gill DEU 32 |
+| Pelagians / Arminians | pelagianos / arminianos | john-gill DEU 32 |
+| Melchishua | Melquisúa (en cita RVA: Melchi-sua) | john-gill 1SA 14 |
+| Ahimaaz (padre de Ahinoam) | Aimaas (RVA) | john-gill 1SA 14 |
+| Stilicho | Estilicón | john-gill 2SA 2 |
+| Rhadagaisus | Radagaiso | john-gill 2SA 2 |
+| Labienus | Labieno | john-gill 2SA 2 |
+| Ahimaaz (hijo de Sadoc) | Ahimaas | john-gill 2SA 15 |
+| Ithra | Itra | john-gill 2SA 17 |
+| Jether | Jeter | john-gill 2SA 17 |
+| Nahash | Naas | john-gill 2SA 17 |
+| Shobi | Sobi | john-gill 2SA 17 |
+| Hanun | Hanún | john-gill 2SA 17 |
+| kali | «kali» | john-gill 2SA 17 |
+| avoirdupois weight | peso avoirdupois | john-gill 2SA 14 |
+| habitation of Chimham (Jer 41:17) | la habitación de Quimam | john-gill 2SA 19 |
+| Elika | Elica | john-gill 2SA 23 |
+| Helez | Heles | john-gill 2SA 23 |
+| Mebunnai | Mebunai | john-gill 2SA 23 |
+| Sibbecai | Sibecai | john-gill 2SA 23 |
+| Zalmon | Selmo | john-gill 2SA 23 |
+| Maharai | Maharai | john-gill 2SA 23 |
+| Netophah | Netofa | john-gill 2SA 23 |
+| Heleb | Helec | john-gill 2SA 23 |
+| Heled | Heled | john-gill 2SA 23 |
+| Ribai | Ribai | john-gill 2SA 23 |
+| Hiddai | Hidai | john-gill 2SA 23 |
+| Hurai | Hurai | john-gill 2SA 23 |
+| Abialbon | Abi-albón | john-gill 2SA 23 |
+| Eliahba | Elihaba | john-gill 2SA 23 |
+| Jashen | Jasén | john-gill 2SA 23 |
+| Sharar | Sarar | john-gill 2SA 23 |
+| Eliphelet | Elifelet | john-gill 2SA 23 |
+| Ahasbai | Asbai | john-gill 2SA 23 |
+| Eliphal | Elifal | john-gill 2SA 23 |
+| Hezrai | Hesrai | john-gill 2SA 23 |
+| Hezro | Hesro | john-gill 2SA 23 |
+| Paarai | Farai | john-gill 2SA 23 |
+| Igal | Igal | john-gill 2SA 23 |
+| Zelek | Selec | john-gill 2SA 23 |
+| Naharai | Naharai | john-gill 2SA 23 |
+| Beeroth | Beerot | john-gill 2SA 23 |
+| Gareb | Gareb | john-gill 2SA 23 |
+| Zabad | Zabad | john-gill 2SA 23 |
+| Adina | Adina | john-gill 2SA 23 |
+| golden Chersonese | Quersoneso de Oro | john-gill 1KI 9 |
+| Hispaniola | La Española | john-gill 1KI 9 |
+| West Indies / East Indies | Indias Occidentales / Indias Orientales | john-gill 1KI 9 |
+| Zarthan | Sartán | john-gill 1KI 7 |
+| Zartanah | Zaretán | john-gill 1KI 7 |
+| Zaretan | Saretán | john-gill 1KI 7 |
+| Zeredathah | Seredata | john-gill 1KI 7 |
+| Jacob Leon | Jacob León | john-gill 1KI 7 |
+| Theodorus and Rhaecus, Samians | Teodoro y Reco, de Samos | john-gill 1KI 7 |
+| blasting/blights | tizoncillo/añublo | john-gill 1KI 8 |
+| hecatombs | hecatombes | john-gill 1KI 8 |
+| brasen scaffold | plataforma de bronce | john-gill 1KI 8 |
+| assumption (de Elías) | asunción | john-gill 2KI 2 |
+| she bears | osas | john-gill 2KI 2 |
+| ejaculations (oraciones breves) | jaculatorias | john-gill 2KI 4 |
+| Obadiah | Abdías | john-gill 2KI 4 |
+| Iddo | Iddo | john-gill 2KI 4 |
+| Cimon | Cimón | john-gill 2KI 4 |
+| Naaron | Naarón | john-gill 2KI 5 |
+| Abana | Abana | john-gill 2KI 5 |
+| Pharpar | Farfar | john-gill 2KI 5 |
+| Chrysorrhoas | Crisorroas | john-gill 2KI 5 |
+| Barrady | Barrady | john-gill 2KI 5 |
+| Remman | Remmán | john-gill 2KI 5 |
+| Elioun | Elioun | john-gill 2KI 5 |
+| Jupiter Cassius | Júpiter Casio | john-gill 2KI 5 |
+| a land's length | la longitud de un campo | john-gill 2KI 5 |
+| snuffers | despabiladeras | john-gill 2KI 12 |
+| Jozachar | Josacar | john-gill 2KI 12 |
+| Shimeath | Simaat | john-gill 2KI 12 |
+| Shomer | Somer | john-gill 2KI 12 |
+| Shimrith | Simrit | john-gill 2KI 12 |
+| Millo | Milo | john-gill 2KI 12 |
+| Bethmillo | Bet-milo | john-gill 2KI 12 |
+| Silla | Silla | john-gill 2KI 12 |
+| Tabitha | Tabita | john-gill 2KI 12 |
+| jakes / draught house | letrina (la RVA dice «necesaria») | john-gill 2KI 10 |
+| shearing house | casa de esquileo | john-gill 2KI 10 |
+| Betheked | Bet-eked | john-gill 2KI 10 |
