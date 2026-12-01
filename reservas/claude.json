@@ -1269,5 +1269,10 @@
       "archivo": "traducciones/john-gill/2KI/14.md"
     }
   ],
-  "hechos": []
+  "hechos": [
+    "john-gill/JAS/2#v18-v26",
+    "john-gill/NUM/29#v1-v40",
+    "john-gill/DEU/32#v27-v35",
+    "john-gill/1SA/2#v23-v36"
+  ]
 }
