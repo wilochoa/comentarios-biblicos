@@ -2696,5 +2696,11 @@
       "archivo": "traducciones/john-gill/NEH/9.md"
     }
   ],
-  "hechos": []
+  "hechos": [
+    "john-gill/DEU/32#v36-v49",
+    "john-gill/2KI/4#v39-v44",
+    "john-gill/2KI/15#v1-v38",
+    "john-gill/2KI/16#v1-v20",
+    "john-gill/2KI/17#v1-v31"
+  ]
 }
