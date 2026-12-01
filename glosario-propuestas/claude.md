@@ -1881,8 +1881,8 @@
 | Jahdo | Jado | john-gill 1CH 5 |
 | Hodaviah | Odavía | john-gill 1CH 5 |
 | Jahdiel | Jadiel | john-gill 1CH 5 |
-| Pul (1 Cr 5:26) | Ful (en 2 R 15 quedó «Pul»: revisar) | john-gill 1CH 5 |
-| Halah (1 Cr 5:26) | Halad (en 2 R 17 quedó «Hala»: revisar) | john-gill 1CH 5 |
+| Pul (1 Cr 5:26) | Pul; «Ful» solo dentro de la cita de la RVA en 1 Cr 5:26 | john-gill 1CH 5 |
+| Halah (1 Cr 5:26) | Hala; «Halad» solo dentro de la cita de la RVA en 1 Cr 5:26 | john-gill 1CH 5 |
 | Hepherites / Azrielites | heferitas / azrielitas | john-gill 1CH 5 |
 | Shophan (ciudad) | Sofán | john-gill 1CH 5 |
 | Calebephratah | Caleb de Efrata | john-gill 1CH 2 |
@@ -2025,7 +2025,7 @@
 | See Chapter Introduction | Ver la introducción del capítulo. | john-gill 1CH 17 |
 | chiliarchs and centurions | quiliarcas y centuriones | john-gill 1CH 13 |
 | imperials (moneda) | imperiales | john-gill 1CH 22 |
-| precentors (1 Cr 25) | directores del canto (en 1 Cr 2 y 6 quedó «chantres»: unificar) | john-gill 1CH 25 |
+| precentors (1 Cr 25) | chantres (unificado con 1 Cr 2 y 6) | john-gill 1CH 25 |
 | Asarelah | Asareela | john-gill 1CH 25 |
 | Jesharelah | Jesarela | john-gill 1CH 25 |
 | Zeri | Sesi | john-gill 1CH 25 |
@@ -2091,7 +2091,7 @@
 | Coponius | Coponio | john-gill 1CH 26 |
 | Jupiter Feretrius | Júpiter Feretrio | john-gill 1CH 26 |
 | Tarquinius Superbus | Tarquinio el Soberbio | john-gill 1CH 26 |
-| rix dollars (1 Cr 29) | rixdólares (en 1 Cr 22 quedó «risdales»: unificar) | john-gill 1CH 29 |
+| rix dollars (1 Cr 29) | rixdólares (unificado en 1 Cr 22 y Jue 16) | john-gill 1CH 29 |
 | ducats | ducados | john-gill 1CH 29 |
 | gilders | florines | john-gill 1CH 29 |
 | little ease (celda estrecha) | «poca holgura» | john-gill 2CH 16 |
@@ -2113,7 +2113,7 @@
 | Meunim/Maonites | meunim/maonitas | john-gill 2CH 20 |
 | Meon | Meón | john-gill 2CH 20 |
 | Jehoadan | Joadán | john-gill 2CH 24 |
-| Shimeah/Shimeath (2 Cr 24:26) | Simat (en 2 R 12:21 quedó «Simaat»: unificar) | john-gill 2CH 24 |
+| Shimeah/Shimeath (2 Cr 24:26) | Simaat; «Simat» solo dentro de la cita de la RVA en 2 Cr 24:26 | john-gill 2CH 24 |
 | Jehozabad | Jozabad | john-gill 2CH 24 |
 | Hazael | Hazael | john-gill 2CH 24 |
 | Jamnia | Jamnia | john-gill 2CH 26 |
@@ -2132,9 +2132,9 @@
 | Shocho | Soco | john-gill 2CH 28 |
 | Gimzo | Gimzo | john-gill 2CH 28 |
 | Ganizu | Ganizu | john-gill 2CH 28 |
-| Tilgathpilneser (2 Cr 28) | Tilgat-pilneser (en 1 Cr 5 quedó «Tiglat-pilneser»: unificar) | john-gill 2CH 28 |
+| Tilgathpilneser (2 Cr 28) | Tiglat-pileser (nombres.md); «Tilgat-pilneser» / «Tiglat-pilneser» solo dentro de las citas de la RVA | john-gill 2CH 28 |
 | Sharon | Sarón | john-gill 2CH 28 |
-| Amoz (2 Cr 32) | Amoz (en 2 Cr 26 quedó «Amós»: unificar) | john-gill 2CH 32 |
+| Amoz (2 Cr 32) | Amoz; «Amós» solo dentro de la cita de la RVA en 2 Cr 26:22 | john-gill 2CH 32 |
 | Samiel (poison wind) | «Samiel», el viento ponzoñoso | john-gill 2CH 32 |
 | Azaliah | Asalías | john-gill 2CH 34 |
 | Jupiter Ammon | Júpiter Amón | john-gill 2CH 34 |
