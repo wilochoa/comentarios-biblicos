@@ -1791,3 +1791,407 @@
 | Pisidia | Pisidia | abbott ACT 13 |
 | Bar-jesus | Barjesús | abbott ACT 13 |
 | deputy (procónsul, Hch 13:7) | *el delegado* | abbott ACT 13 |
+| Baalshalisha | Baal-salisa | john-gill 2KI 4 |
+| coloquintida | coloquíntida | john-gill 2KI 4 |
+| white brier / white vine | zarza blanca / vid blanca | john-gill 2KI 4 |
+| Petrobrussians | petrobrusianos | john-gill DEU 32 |
+| Wickliffites | wiclefitas | john-gill DEU 32 |
+| Lollards | lolardos | john-gill DEU 32 |
+| Albigenses | albigenses | john-gill DEU 32 |
+| Hoshea (hijo de Nun) | Oseas | john-gill DEU 32 |
+| Hara | Ara | john-gill 2KI 17 |
+| Ava | Ava | john-gill 2KI 17 |
+| Avim / Avites | heveos | john-gill 2KI 17 |
+| Succothbenoth | Sucot-benot | john-gill 2KI 17 |
+| Nergal | Nergal | john-gill 2KI 17 |
+| Ashima | Asima | john-gill 2KI 17 |
+| Nibhaz | Nibhaz | john-gill 2KI 17 |
+| Tartak | Tartac | john-gill 2KI 17 |
+| Anammelech | Anamelec | john-gill 2KI 17 |
+| Nebat | Nabat | john-gill 2KI 17 |
+| Sabacon | Sabacón | john-gill 2KI 17 |
+| Sambation | Sambatión | john-gill 2KI 17 |
+| Metasthenes | Metástenes | john-gill 2KI 17 |
+| Mylitta | Milita | john-gill 2KI 17 |
+| Sterculius | Estercolio | john-gill 2KI 17 |
+| Dosithaeus | Dositeo | john-gill 2KI 17 |
+| Remaliah | Remalías | john-gill 2KI 15 |
+| Arieh | Arif (RVA «Ariph») | john-gill 2KI 15 |
+| Abel-beth-maachah | Abel-bet-maaca | john-gill 2KI 15 |
+| Janoah | Janoa | john-gill 2KI 15 |
+| Hazor | Asor (RVA) | john-gill 2KI 15 |
+| Jecholiah | Jecolía | john-gill 2KI 15 |
+| Jerusha | Jerusa | john-gill 2KI 15 |
+| Elah (padre de Oseas) | Ela | john-gill 2KI 15 |
+| Gadi | Gadi | john-gill 2KI 15 |
+| Jabesh (padre de Salum) | Jabes | john-gill 2KI 15 |
+| Pul | Pul | john-gill 2KI 15 |
+| Azariah | Azarías | john-gill 2KI 15 |
+| Megasthenes | Megástenes | john-gill 2KI 15 |
+| Belochus | Beloco | john-gill 2KI 15 |
+| interregnum | interregno | john-gill 2KI 15 |
+| Ophites | ofitas | john-gill 2KI 18 |
+| Nehushtan | Nehustán | john-gill 2KI 18 |
+| Tartan / Rabsaris / Rabshakeh | Tartán / Rabsaris / Rabsaces | john-gill 2KI 18 |
+| Enemessar | Enemesar | john-gill 2KI 18 |
+| Meshullemeth | Mesalemet | john-gill 2KI 21 |
+| Haruz | Harus | john-gill 2KI 21 |
+| Jotbah | Jotba | john-gill 2KI 21 |
+| Jotbath | Jotbata | john-gill 2KI 21 |
+| Uzza (huerto) | Uza | john-gill 2KI 21 |
+| Ahab | Acab | john-gill 2KI 21 |
+| Astroarche | Astroarque | john-gill 2KI 21 |
+| antediluvian patriarchs | patriarcas antediluvianos | john-gill 1CH 1 |
+| Neriglissar | Neriglisar | john-gill 2KI 25 |
+| Ellem | Elem | john-gill 2KI 25 |
+| Amilinus | Amilino | john-gill 2KI 25 |
+| Zephaniah | Sofonías | john-gill 2KI 25 |
+| Nehushta | Neusta | john-gill 2KI 24 |
+| Elnathan | Elnatán | john-gill 2KI 24 |
+| Hamutal | Amutal | john-gill 2KI 24 |
+| Mattaniah | Matanías | john-gill 2KI 24 |
+| Coniah | Conías | john-gill 2KI 24 |
+| Jeconiah | Jeconías | john-gill 2KI 24 |
+| Cemarim | quemarim | john-gill 2KI 23 |
+| Nathan-melech | Natán-melec | john-gill 2KI 23 |
+| Zidonians | sidonios | john-gill 2KI 23 |
+| workers with familiar spirits (RVA «pythones») | pitones | john-gill 2KI 23 |
+| teraphim (RVA «terapheos») | terafeos / terafines | john-gill 2KI 23 |
+| Eglah | Egla | john-gill 1CH 3 |
+| Bathsheba | Betsabé | john-gill 1CH 3 |
+| Malchiram | Mequiram (RVA «Mechiram») | john-gill 1CH 3 |
+| Pedaiah | Pedaía | john-gill 1CH 3 |
+| Shenazar | Seneaser | john-gill 1CH 3 |
+| Jecamiah | Jecamía | john-gill 1CH 3 |
+| Hoshama | Hosama | john-gill 1CH 3 |
+| Nedabiah | Nedabía | john-gill 1CH 3 |
+| Shimei (1 Cr 3:19) | Simi | john-gill 1CH 3 |
+| Meshullam | Mesulam | john-gill 1CH 3 |
+| Obadiah (1 Cr 3:21) | Obdías | john-gill 1CH 3 |
+| Shecaniah | Secanías | john-gill 1CH 3 |
+| Achim | Aquim | john-gill 1CH 3 |
+| Matthan | Matán | john-gill 1CH 3 |
+| Eliakim (Mt 1:13) | Eliaquim | john-gill 1CH 3 |
+| precentor | chantre | john-gill 1CH 6 |
+| Tilgathpilneser | Tiglat-pilneser | john-gill 1CH 5 |
+| Shapham | Sefán | john-gill 1CH 5 |
+| Jaanai | Janai | john-gill 1CH 5 |
+| Reaia | Recaía | john-gill 1CH 5 |
+| Jeshishai | Jesiaí | john-gill 1CH 5 |
+| Jahdo | Jado | john-gill 1CH 5 |
+| Hodaviah | Odavía | john-gill 1CH 5 |
+| Jahdiel | Jadiel | john-gill 1CH 5 |
+| Pul (1 Cr 5:26) | Ful (en 2 R 15 quedó «Pul»: revisar) | john-gill 1CH 5 |
+| Halah (1 Cr 5:26) | Halad (en 2 R 17 quedó «Hala»: revisar) | john-gill 1CH 5 |
+| Hepherites / Azrielites | heferitas / azrielitas | john-gill 1CH 5 |
+| Shophan (ciudad) | Sofán | john-gill 1CH 5 |
+| Calebephratah | Caleb de Efrata | john-gill 1CH 2 |
+| Chelubai | Quelubai | john-gill 1CH 2 |
+| Kirjathjearim | Quiriat-jearim | john-gill 1CH 2 |
+| Manahethites | manahetitas | john-gill 1CH 2 |
+| Zareathites / Zorites | soratitas / soraítas | john-gill 1CH 2 |
+| Tirathites, Shimeathites, Suchathites | tirateos, simateos, sucateos | john-gill 1CH 2 |
+| Jerahmeel | Jerameel | john-gill 1CH 2 |
+| Hillerus | Hillerus | john-gill 1CH 2 |
+| Conrad Pellican | Conrad Pellican | john-gill 1CH 2 |
+| Reaiah | Reaías | john-gill 1CH 4 |
+| Haroeh | Haroe | john-gill 1CH 4 |
+| Jahath | Jahat | john-gill 1CH 4 |
+| Zorathites | soratitas | john-gill 1CH 4 |
+| Hazelelponi | Haslelponi | john-gill 1CH 4 |
+| Hareph | Haref | john-gill 1CH 4 |
+| Hushah | Husa | john-gill 1CH 4 |
+| Helah | Helea | john-gill 1CH 4 |
+| Naarah | Naara | john-gill 1CH 4 |
+| Ahuzam | Auzam | john-gill 1CH 4 |
+| Haahashtari | Ahastari | john-gill 1CH 4 |
+| Zereth | Seret | john-gill 1CH 4 |
+| Ethnan | Etnán | john-gill 1CH 4 |
+| Coz | Cos | john-gill 1CH 4 |
+| Anub | Anob | john-gill 1CH 4 |
+| Zobebah | Sobeba | john-gill 1CH 4 |
+| Harum | Arum | john-gill 1CH 4 |
+| Jabez | Jabes | john-gill 1CH 4 |
+| Mehir | Maquir | john-gill 1CH 4 |
+| Eshton | Estón | john-gill 1CH 4 |
+| Bethrapha | Bet-rafa | john-gill 1CH 4 |
+| Tehinnah | Tehina | john-gill 1CH 4 |
+| Irnahash | Ir-nahas | john-gill 1CH 4 |
+| Rechah | Reca | john-gill 1CH 4 |
+| Hathath | Hatat | john-gill 1CH 4 |
+| Meonothai | Maonati | john-gill 1CH 4 |
+| Charashim | Carisim | john-gill 1CH 4 |
+| Jehaleleel | Jalelel | john-gill 1CH 4 |
+| Ziphah | Zifa | john-gill 1CH 4 |
+| Jehudijah | Judaía | john-gill 1CH 4 |
+| Hodiah | Odías | john-gill 1CH 4 |
+| Garmite | de Garmi | john-gill 1CH 4 |
+| Maachathite | de Maacati | john-gill 1CH 4 |
+| Lecah | Leca | john-gill 1CH 4 |
+| Laadah | Laada | john-gill 1CH 4 |
+| Ashbea | Asbea | john-gill 1CH 4 |
+| Jokim | Joacim | john-gill 1CH 4 |
+| Chozeba | Cozeba | john-gill 1CH 4 |
+| Jashubilehem | Jasubi-lehem | john-gill 1CH 4 |
+| Zacchur | Zacur | john-gill 1CH 4 |
+| Tochen | Toquén | john-gill 1CH 4 |
+| Baalathbeer | Baalat-beer | john-gill 1CH 4 |
+| Meshobab | Mesobab | john-gill 1CH 4 |
+| Jamlech | Jamlec | john-gill 1CH 4 |
+| Jamblichus | Jámblico | john-gill 1CH 4 |
+| Fabritius | Fabricio | john-gill 1CH 4 |
+| Vatablus | Vatablo | john-gill 1CH 4 |
+| Pelatiah | Pelatías | john-gill 1CH 4 |
+| Neariah | Nearías | john-gill 1CH 4 |
+| Rephaiah | Refaías | john-gill 1CH 4 |
+| Mineans | mineos | john-gill 1CH 4 |
+| Maonites | maonitas | john-gill 1CH 4 |
+| Nethinims | netineos | john-gill 1CH 9 |
+| Uthai | Urai (RVA) | john-gill 1CH 9 |
+| Imri | Imrai | john-gill 1CH 9 |
+| Jeuel | Jehuel | john-gill 1CH 9 |
+| Sallu | Salú | john-gill 1CH 9 |
+| Ibneiah | Ibnías | john-gill 1CH 9 |
+| Jedaiah (1 Cr 9) | Jedaía | john-gill 1CH 9 |
+| Meraioth | Meraiot | john-gill 1CH 9 |
+| Malchijah | Malquías | john-gill 1CH 9 |
+| Maasiai | Masai | john-gill 1CH 9 |
+| Jahzerah | Jazera | john-gill 1CH 9 |
+| Meshillemith | Mesilemit | john-gill 1CH 9 |
+| Shemaiah | Semeías | john-gill 1CH 9 |
+| Hashub | Hasub | john-gill 1CH 9 |
+| Azrikam | Azricam | john-gill 1CH 9 |
+| Hashabiah | Hasabías | john-gill 1CH 9 |
+| Bakbakkar | Bacbacar | john-gill 1CH 9 |
+| Mattaniah (1 Cr 9) | Matanía | john-gill 1CH 9 |
+| Zichri | Zicri | john-gill 1CH 9 |
+| Bakbukiah | Bacbucías | john-gill 1CH 9 |
+| Jeduthun | Jedutún | john-gill 1CH 9 |
+| Akkub | Acub | john-gill 1CH 9 |
+| Kore | Core | john-gill 1CH 9 |
+| Ebiasaph | Abiasaf | john-gill 1CH 9 |
+| Korahites | coreítas | john-gill 1CH 9 |
+| Meshelemiah | Meselemía | john-gill 1CH 9 |
+| Mattithiah | Matatías | john-gill 1CH 9 |
+| Kohathites | coatitas | john-gill 1CH 9 |
+| Shelanites | selaítas | john-gill 1CH 9 |
+| Tola | Tola | john-gill 1CH 7 |
+| Shimron | Simrón | john-gill 1CH 7 |
+| Uzzi | Uzi | john-gill 1CH 7 |
+| Izrahiah | Izrahías | john-gill 1CH 7 |
+| Jediael | Jediael | john-gill 1CH 7 |
+| Ezbon | Esbón | john-gill 1CH 7 |
+| Jerimoth | Jerimot | john-gill 1CH 7 |
+| Bilhan | Bilhán | john-gill 1CH 7 |
+| Chenaanah | Quenaana | john-gill 1CH 7 |
+| Zethan | Zetán | john-gill 1CH 7 |
+| Ahishahar | Ahisahar | john-gill 1CH 7 |
+| Shuppim | Supim | john-gill 1CH 7 |
+| Shupham/Hupham | Supam/Hupam | john-gill 1CH 7 |
+| Hushim | Husim | john-gill 1CH 7 |
+| Jahziel | Jaoel | john-gill 1CH 7 |
+| Ashriel | Asriel | john-gill 1CH 7 |
+| Peresh/Sheresh | Peres/Seres | john-gill 1CH 7 |
+| Rakem | Recem | john-gill 1CH 7 |
+| Hammoleketh | Molequet | john-gill 1CH 7 |
+| Ishod | Isod | john-gill 1CH 7 |
+| Likhi | Licci | john-gill 1CH 7 |
+| Shuthelah | Sutela | john-gill 1CH 7 |
+| Tahath | Tahat | john-gill 1CH 7 |
+| Eladah | Elada | john-gill 1CH 7 |
+| Elead | Elad | john-gill 1CH 7 |
+| Sherah | Seera | john-gill 1CH 7 |
+| Uzzensherah | Uzen-seera | john-gill 1CH 7 |
+| Rephah | Refa | john-gill 1CH 7 |
+| Resheph | Resef | john-gill 1CH 7 |
+| Telah | Tela | john-gill 1CH 7 |
+| Tahan | Taán | john-gill 1CH 7 |
+| Birzavith | Birzabit | john-gill 1CH 7 |
+| Shomer/Shamer | Semer | john-gill 1CH 7 |
+| Hotham | Hotam | john-gill 1CH 7 |
+| Pasach | Pasac | john-gill 1CH 7 |
+| Ashvath | Asvat | john-gill 1CH 7 |
+| Rohgah | Roega | john-gill 1CH 7 |
+| Jehubbah | Jehuba | john-gill 1CH 7 |
+| Zophah | Sofa | john-gill 1CH 7 |
+| Shelesh | Seles | john-gill 1CH 7 |
+| Harnepher | Harnefer | john-gill 1CH 7 |
+| Shamma | Sama | john-gill 1CH 7 |
+| Shilshah | Silsa | john-gill 1CH 7 |
+| Ithran | Itrán | john-gill 1CH 7 |
+| Pispah | Pispa | john-gill 1CH 7 |
+| Ulla | Ula | john-gill 1CH 7 |
+| Rezia | Resia | john-gill 1CH 7 |
+| See Chapter Introduction | Ver la introducción del capítulo. | john-gill 1CH 17 |
+| chiliarchs and centurions | quiliarcas y centuriones | john-gill 1CH 13 |
+| imperials (moneda) | imperiales | john-gill 1CH 22 |
+| precentors (1 Cr 25) | directores del canto (en 1 Cr 2 y 6 quedó «chantres»: unificar) | john-gill 1CH 25 |
+| Asarelah | Asareela | john-gill 1CH 25 |
+| Jesharelah | Jesarela | john-gill 1CH 25 |
+| Zeri | Sesi | john-gill 1CH 25 |
+| Izri | Isri | john-gill 1CH 25 |
+| Shimei (1 Cr 25:17) | Simi | john-gill 1CH 25 |
+| Bukkiah | Buquía | john-gill 1CH 25 |
+| Mattaniah (hijo de Hemán) | Matanía | john-gill 1CH 25 |
+| Azareel | Azareel | john-gill 1CH 25 |
+| Shubael | Subael | john-gill 1CH 25 |
+| Eliathah | Eliata | john-gill 1CH 25 |
+| Giddalti | Gidalti | john-gill 1CH 25 |
+| Romamtiezer | Romamti-ezer | john-gill 1CH 25 |
+| Joshbekashah | Josbecasa | john-gill 1CH 25 |
+| Mallothi | Malotí | john-gill 1CH 25 |
+| Hothir | Otir | john-gill 1CH 25 |
+| Mahazioth | Mahaziot | john-gill 1CH 25 |
+| Abihu | Abiú | john-gill 1CH 24 |
+| Hakkoz | Cos | john-gill 1CH 24 |
+| Gamul | Hamul (RVA) | john-gill 1CH 24 |
+| Mattathias | Matatías | john-gill 1CH 24 |
+| Modin | Modín | john-gill 1CH 24 |
+| Izharites | izharitas | john-gill 1CH 24 |
+| Shelomoth | Selemot | john-gill 1CH 24 |
+| Michah (1 Cr 24:24) | Micá | john-gill 1CH 24 |
+| Dodai the Ahohite | Dodai ahohíta | john-gill 1CH 27 |
+| Mikloth | Miclot | john-gill 1CH 27 |
+| Ammizabad | Amisabad | john-gill 1CH 27 |
+| Shamhuth | Sambut | john-gill 1CH 27 |
+| Shammoth | Samot | john-gill 1CH 27 |
+| Ira son of Ikkesh | Ira hijo de Iques | john-gill 1CH 27 |
+| Helez the Pelonite | Heles pelonita | john-gill 1CH 27 |
+| Sibbecai the Hushathite | Sibecai husatita | john-gill 1CH 27 |
+| Heldai/Heled | Heldai/Heled | john-gill 1CH 27 |
+| Shephatiah | Sefatías | john-gill 1CH 27 |
+| Ishmaiah | Ismaías | john-gill 1CH 27 |
+| Azaziah | Azazía | john-gill 1CH 27 |
+| Jaasiel | Jaaciel | john-gill 1CH 27 |
+| Chelub | Quelub | john-gill 1CH 27 |
+| Ramath | Ramat | john-gill 1CH 27 |
+| Shepham | Sefam | john-gill 1CH 27 |
+| Shitrai the Sharonite | Sitrai saronita | john-gill 1CH 27 |
+| Obil the Ishmaelite | Obil ismaelita | john-gill 1CH 27 |
+| Jehdeiah the Meronothite | Jedías meronotita | john-gill 1CH 27 |
+| Jaziz the Hagarite | Jaziz agareno | john-gill 1CH 27 |
+| Shimea | Sima | john-gill 1CH 27 |
+| Jehiel the Hachmonite | Jehiel hacmonita | john-gill 1CH 27 |
+| Hushai the Archite | Husai arquita | john-gill 1CH 27 |
+| Ziv | Zif | john-gill 1CH 27 |
+| Cisleu | Quisleu | john-gill 1CH 27 |
+| Sheber (por Shebat) | Sebat | john-gill 1CH 27 |
+| Faustulus | Fáustulo | john-gill 1CH 27 |
+| Amulius | Amulio | john-gill 1CH 27 |
+| Tyrrhus | Tirro | john-gill 1CH 27 |
+| porters (de las puertas del templo) | porteros | john-gill 1CH 26 |
+| Asuppim | Asupim | john-gill 1CH 26 |
+| Parbar | Parbar | john-gill 1CH 26 |
+| Shallecheth | Salequet | john-gill 1CH 26 |
+| Achîas/Ahijah (1 Cr 26:20) | Aquías | john-gill 1CH 26 |
+| Chenaniah (1 Cr 26:29) | Quenanía | john-gill 1CH 26 |
+| Jerijah | Jerías | john-gill 1CH 26 |
+| Zetham | Zetán | john-gill 1CH 26 |
+| Uzzielites / Amramites | uzielitas / amramitas | john-gill 1CH 26 |
+| Coponius | Coponio | john-gill 1CH 26 |
+| Jupiter Feretrius | Júpiter Feretrio | john-gill 1CH 26 |
+| Tarquinius Superbus | Tarquinio el Soberbio | john-gill 1CH 26 |
+| rix dollars (1 Cr 29) | rixdólares (en 1 Cr 22 quedó «risdales»: unificar) | john-gill 1CH 29 |
+| ducats | ducados | john-gill 1CH 29 |
+| gilders | florines | john-gill 1CH 29 |
+| little ease (celda estrecha) | «poca holgura» | john-gill 2CH 16 |
+| apothecary | boticario | john-gill 2CH 16 |
+| Oded | Obed (forma de la RVA 1909) | john-gill 2CH 15 |
+| Ashtaroth | Astarot | john-gill 2CH 15 |
+| Sivan | Siván | john-gill 2CH 15 |
+| Mareshah | Maresa | john-gill 2CH 14 |
+| Zephathah | Sefata | john-gill 2CH 14 |
+| Lubim | lubim | john-gill 2CH 14 |
+| Libyans | libios | john-gill 2CH 14 |
+| Cushite Arabs | árabes cusitas | john-gill 2CH 14 |
+| Tamerlane | Tamerlán | john-gill 2CH 14 |
+| Bajazet | Bayaceto | john-gill 2CH 14 |
+| Jeruel | Jeruel | john-gill 2CH 20 |
+| Ziz | Sis | john-gill 2CH 20 |
+| Berachah | Beraca | john-gill 2CH 20 |
+| Dodavah | Dodava | john-gill 2CH 20 |
+| Meunim/Maonites | meunim/maonitas | john-gill 2CH 20 |
+| Meon | Meón | john-gill 2CH 20 |
+| Jehoadan | Joadán | john-gill 2CH 24 |
+| Shimeah/Shimeath (2 Cr 24:26) | Simat (en 2 R 12:21 quedó «Simaat»: unificar) | john-gill 2CH 24 |
+| Jehozabad | Jozabad | john-gill 2CH 24 |
+| Hazael | Hazael | john-gill 2CH 24 |
+| Jamnia | Jamnia | john-gill 2CH 26 |
+| Gur-baal | Gur-baal | john-gill 2CH 26 |
+| Mehunims | meunitas | john-gill 2CH 26 |
+| Jeiel | Jehiel (RVA) | john-gill 2CH 26 |
+| Carthaginians | cartagineses | john-gill 2CH 26 |
+| Cato Major | Catón el Viejo | john-gill 2CH 26 |
+| heave offerings | ofrendas elevadas | john-gill 2CH 30 |
+| thank offerings | ofrendas de acción de gracias | john-gill 2CH 30 |
+| Meshillemoth | Mesilemot | john-gill 2CH 28 |
+| Jehizkiah | Ezequías | john-gill 2CH 28 |
+| Hadlai | Hadlai | john-gill 2CH 28 |
+| Bethshemesh | Bet-semes | john-gill 2CH 28 |
+| Gederoth | Gederot | john-gill 2CH 28 |
+| Shocho | Soco | john-gill 2CH 28 |
+| Gimzo | Gimzo | john-gill 2CH 28 |
+| Ganizu | Ganizu | john-gill 2CH 28 |
+| Tilgathpilneser (2 Cr 28) | Tilgat-pilneser (en 1 Cr 5 quedó «Tiglat-pilneser»: unificar) | john-gill 2CH 28 |
+| Sharon | Sarón | john-gill 2CH 28 |
+| Amoz (2 Cr 32) | Amoz (en 2 Cr 26 quedó «Amós»: unificar) | john-gill 2CH 32 |
+| Samiel (poison wind) | «Samiel», el viento ponzoñoso | john-gill 2CH 32 |
+| Azaliah | Asalías | john-gill 2CH 34 |
+| Jupiter Ammon | Júpiter Amón | john-gill 2CH 34 |
+| darics / darcemons | dáricos / darcemones | john-gill EZR 2 |
+| chiliarch | quiliarca | john-gill EZR 2 |
+| Tirshatha | Tirsata | john-gill EZR 2 |
+| Tattenai/Tatnai | Tatnai | john-gill EZR 5 |
+| Shetharboznai | Setar-boznai | john-gill EZR 5 |
+| Apharsachites | afarsaqueos | john-gill EZR 5 |
+| Rehum | Rehum | john-gill EZR 5 |
+| Shimshai | Simsai | john-gill EZR 5 |
+| Mithras | Mitra | john-gill EZR 1 |
+| Africanus | Africano | john-gill EZR 1 |
+| Sallust | Salustio | john-gill EZR 1 |
+| Cicero | Cicerón | john-gill EZR 1 |
+| Megadinians | megadinios | john-gill EZR 1 |
+| Sacae | sacas | john-gill EZR 1 |
+| Asnappar | Asnapar | john-gill EZR 4 |
+| Bishlam | Bislam | john-gill EZR 4 |
+| Mithredath | Mitrídates | john-gill EZR 4 |
+| Smerdis | Esmerdis | john-gill EZR 4 |
+| Darius Hystaspis | Darío Histaspes | john-gill EZR 4 |
+| Darius Nothus | Darío Noto | john-gill EZR 4 |
+| Dinaites, Apharsathchites, Tarpelites, Apharsites, Archevites, Susanchites, Dehavites | dineos, afarsataqueos, tefarleos, afarseos, erqueos, susanqueos, dieveos (RVA modernizada) | john-gill EZR 4 |
+| Achmetha | Acmeta | john-gill EZR 6 |
+| huckster | mercachifle | john-gill EZR 6 |
+| Euboic talents | talentos euboicos | john-gill EZR 6 |
+| proselytes of righteousness | prosélitos de justicia | john-gill EZR 6 |
+| Hystaspes | Histaspes | john-gill EZR 6 |
+| Atossa | Atosa | john-gill EZR 6 |
+| Artaxerxes Mnemon | Artajerjes Mnemón | john-gill EZR 6 |
+| Emperor Julian | emperador Juliano | john-gill EZR 6 |
+| Shechaniah | Secanías | john-gill EZR 10 |
+| Jahaziah | Jaazías | john-gill EZR 10 |
+| Tikvah | Ticva | john-gill EZR 10 |
+| Shabbethai | Sabetai | john-gill EZR 10 |
+| Jozadak | Josadac | john-gill EZR 10 |
+| Hachaliah | Hacalías | john-gill NEH 1 |
+| Prexaspes | Prexaspes | john-gill NEH 1 |
+| Ganymedes | Ganímedes | john-gill NEH 1 |
+| druggists | drogueros | john-gill NEH 3 |
+| Rauwolff | Rauwolff | john-gill NEH 3 |
+| Meremoth | Meremot | john-gill NEH 3 |
+| Malchijah/Malchiah | Malquías | john-gill NEH 3 |
+| Pahathmoab | Pahat-moab | john-gill NEH 3 |
+| Beth-haccerem | Bet-haquerem | john-gill NEH 3 |
+| Beth-zur | Bet-sur | john-gill NEH 3 |
+| Colhozeh | Col-hoze | john-gill NEH 3 |
+| Zabbai | Zacai | john-gill NEH 3 |
+| Binnui | Binúi | john-gill NEH 3 |
+| Zalaph | Salaf | john-gill NEH 3 |
+| Tekoites | tecoítas | john-gill NEH 3 |
+| Chenani | Quenani | john-gill NEH 9 |
+| Bunni | Buni | john-gill NEH 9 |
+| Hashabniah | Hosabnías | john-gill NEH 9 |
+| Hodijah | Odaías | john-gill NEH 9 |
+| Pethahiah | Petaía | john-gill NEH 9 |
+| Kadmiel | Cadmiel | john-gill NEH 9 |
+| Shebaniah | Sebanías | john-gill NEH 9 |
+| Sherebiah | Serebías | john-gill NEH 9 |
