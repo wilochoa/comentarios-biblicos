@@ -159,18 +159,47 @@ const MENSAJE_RVA =
   'Usa las palabras de la RVA (solo la parte que la nota cita; «…» si saltas texto). Si la RVA dice algo distinto ' +
   'y la nota explica justamente esa palabra, escribe la frase en cursiva: *frase*:';
 
+/**
+ * Versículos desde..hasta de la RVA. Si el rango pasa del último versículo con
+ * texto del capítulo (o empieza antes del primero), agrega el comienzo del
+ * capítulo siguiente (o el final del anterior): en algunos capítulos la RVA
+ * numera distinto que la KJV que comenta el autor (Nm 12:16 de la KJV es Nm 13:1
+ * en la RVA, que deja 12:16 vacío). `obtener(libro, capitulo)` devuelve un Map
+ * número → texto.
+ */
+export async function textoRva(libro, capitulo, desde, hasta, obtener = versosRva) {
+  const conTexto = async (cap) => {
+    if (cap < 1) return new Map();
+    const mapa = await obtener(libro, cap);
+    return new Map([...mapa].filter(([, t]) => t?.trim()));
+  };
+  const versos = await conTexto(capitulo);
+  if (!versos.size) return [];
+  const numeros = [...versos.keys()];
+  const primero = Math.min(...numeros);
+  const ultimo = Math.max(...numeros);
+  const textos = [];
+  if (desde < primero) {
+    const anterior = await conTexto(capitulo - 1);
+    const fin = Math.max(0, ...anterior.keys());
+    for (let v = fin - (primero - desde) + 1; v <= fin; v++) if (anterior.has(v)) textos.push(anterior.get(v));
+  }
+  for (let v = desde; v <= hasta; v++) if (versos.has(v)) textos.push(versos.get(v));
+  if (hasta > ultimo) {
+    const siguiente = await conTexto(capitulo + 1);
+    for (let v = 1; v <= hasta - ultimo; v++) if (siguiente.has(v)) textos.push(siguiente.get(v));
+  }
+  return textos;
+}
+
 /** Revisa una cita traducida (c) contra la RVA, si su par en inglés (enIngles) es de verdad una cita del versículo. */
 async function revisarUna(libro, c, enIngles) {
   if (!enIngles || /^\*.*\*$/.test(c.frase)) return null;
   if (!(await esCitaDelVersiculo(libro, enIngles))) return null;
-  const versos = await versosRva(libro, c.capitulo);
-  if (!versos.size) return null;
   // Un versículo de margen: la numeración de la RVA a veces difiere en uno.
-  const rva = [];
-  for (let v = c.desde - 1; v <= c.hasta + 1; v++) if (versos.has(v)) rva.push(versos.get(v));
+  const rva = await textoRva(libro, c.capitulo, c.desde - 1, c.hasta + 1);
   if (!rva.length || cobertura(c.frase, rva.join(' ')) >= 0.6) return null;
-  const exacto = [];
-  for (let v = c.desde; v <= c.hasta; v++) if (versos.has(v)) exacto.push(versos.get(v));
+  const exacto = await textoRva(libro, c.capitulo, c.desde, c.hasta);
   return `la cita «${c.frase}» (${c.ref}) no sale de la RVA 1909, que dice: «${(exacto.length ? exacto : rva).join(' ')}». ${MENSAJE_RVA}`;
 }
 

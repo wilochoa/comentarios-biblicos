@@ -48,6 +48,24 @@ test('reconoce la cita larga que Gill corta con «,....»', async () => {
   assert.deepEqual(citasSinReferenciaTraduccion(traduccion).map((c) => c.frase), ['Verdad digo en Cristo, no miento…', 'dándome testimonio mi conciencia']);
 });
 
+test('busca en el capítulo vecino cuando la RVA numera distinto (Nm 12:16 = 13:1)', async () => {
+  const { textoRva } = await import('./citas.mjs');
+  const caps = {
+    11: new Map([[1, 'once uno'], [35, 'once final']]),
+    12: new Map([[14, 'doce catorce'], [15, 'doce quince'], [16, '']]),
+    13: new Map([[1, 'Y después movió el pueblo de Haseroth'], [2, 'trece dos']]),
+  };
+  const obtener = async (_libro, cap) => caps[cap] ?? new Map();
+  // 12:16 vacío en la RVA: con el margen de uno (15–17) entra 13:1 y 13:2.
+  assert.deepEqual(await textoRva('NUM', 12, 15, 17, obtener), ['doce quince', 'Y después movió el pueblo de Haseroth', 'trece dos']);
+  // Solo 12:16: sale 13:1, no un texto vacío.
+  assert.deepEqual(await textoRva('NUM', 12, 16, 16, obtener), ['Y después movió el pueblo de Haseroth']);
+  // Dentro del capítulo no cambia nada.
+  assert.deepEqual(await textoRva('NUM', 12, 14, 15, obtener), ['doce catorce', 'doce quince']);
+  // Antes del primer versículo con texto: entra el final del capítulo anterior.
+  assert.deepEqual(await textoRva('NUM', 12, 13, 14, obtener), ['once final', 'doce catorce']);
+});
+
 test('reconoce las citas numeradas de Calvino', async () => {
   const { citasNumeradas } = await import('./citas.mjs');
   const original = '3. What indeed if some, etc. As before, while regarding the Jews.\n\nShall their unbelief, etc. Katargein is properly to render void.\n\n1. Though Paul has clearly proved that bare circumcision brought nothing to the Jews, yet since.';
