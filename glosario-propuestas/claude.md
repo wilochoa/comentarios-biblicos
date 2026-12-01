@@ -2364,3 +2364,77 @@
 | Amanus | Amano | john-gill JER 14 |
 | Tacitus | Tácito | john-gill JER 14 |
 | Aristotle | Aristóteles | john-gill JER 14 |
+| Sauchites, Sauchaeans, Sacceans | sauquitas, sauqueos, saceos | john-gill JOB 2 |
+| Minaeans | mineos | john-gill JOB 2 |
+| Naamath | Naamat | john-gill JOB 2 |
+| divine desertions | abandonos divinos | john-gill JOB 6 |
+| black frost | helada negra | john-gill JOB 6 |
+| English annotator | anotador inglés | john-gill JOB 16 |
+| Annotator of the Assembly of Divines | el anotador de la Asamblea de Teólogos | john-gill JOB 15 |
+| bosses (of bucklers) | protuberancias (de los escudos) | john-gill JOB 15 |
+| housebreaking / housebreakers | asalto de casas / los que asaltan casas | john-gill JOB 24 |
+| sin of Onan | pecado de Onán | john-gill JOB 24 |
+| light of nature | luz de la naturaleza | john-gill JOB 26 |
+| crocodile | cocodrilo | john-gill JOB 26 |
+| distinguishing grace and mercy | gracia y misericordia que hacen distinción | john-gill JOB 28 |
+| valuable consideration | compensación de valor | john-gill JOB 28 |
+| experimental religion | religión de experiencia | john-gill JOB 28 |
+| burning glasses | espejos ustorios | john-gill JOB 28 |
+| Johannes Camerensis | Johannes Camerensis | john-gill JOB 41 |
+| Attilius Regulus | Atilio Régulo | john-gill JOB 41 |
+| Bagrade | el Bagrada | john-gill JOB 41 |
+| Orosius | Orosio | john-gill JOB 41 |
+| Nereus | Nereo | john-gill JOB 41 |
+| Columbus | Colón | john-gill JOB 41 |
+| Charles's wain | el Carro de Carlos | john-gill JOB 38 |
+| judicial astrologers | astrólogos judiciarios | john-gill JOB 38 |
+| Baleazarus | Baleazaro | john-gill ECC 4 |
+| Abdastratus | Abdastrato | john-gill ECC 4 |
+| posse (of devils) | hueste | john-gill ECC 9 |
+| hand grenades | granadas de mano | john-gill ECC 9 |
+| bulwarks, batteries, and engines | baluartes, baterías y máquinas de guerra | john-gill ECC 9 |
+| rafters | cabrios | john-gill SNG 1 |
+| spikenard | espicanardo | john-gill SNG 1 |
+| Mr. Maundrell | el señor Maundrell | john-gill SNG 4 |
+| Calypso / Ulysses | Calipso / Ulises | john-gill SNG 4 |
+| lovely flowers (dudaim) | flores amorosas | john-gill SNG 7 |
+| Cyprus trees | cipreses | john-gill SNG 7 |
+| Ravius | Ravius | john-gill SNG 7 |
+| Levinus Lemnius | Levinus Lemnius | john-gill SNG 7 |
+| standard bearer | abanderado | john-gill SNG 5 |
+| nitre | nitro | john-gill JER 2 |
+| fullers' herb | hierba de los lavadores | john-gill JER 2 |
+| Baalzebub | Baal-zebub | john-gill JER 2 |
+| perfectionist | perfeccionista | john-gill JER 17 |
+| heath (planta) | brezo | john-gill JER 17 |
+| Magormissabib | Magor-misabib | john-gill JER 21 |
+| Tyropaeon | Tiropeón | john-gill JER 21 |
+| Elasah | Elasa | john-gill JER 29 |
+| Gemariah | Gemarías | john-gill JER 29 |
+| Kolaiah | Colaías | john-gill JER 29 |
+| Jaazaniah | Jaazanías | john-gill JER 29 |
+| chamberlains | camareros | john-gill JER 29 |
+| Hanameel | Hanameel | john-gill JER 32 |
+| Nebuchadrezzar | Nabucodonosor | john-gill JER 32 |
+| reversion (derecho sucesorio) | reversión | john-gill JER 32 |
+| half a crown / pounds, shillings, pence | media corona / libras, chelines, peniques | john-gill JER 32 |
+| Habaziniah | Habasinías | john-gill JER 35 |
+| Igdaliah | Igdalías | john-gill JER 35 |
+| Hasidaeans | asideos | john-gill JER 35 |
+| amarcalim | *amarcalim* | john-gill JER 35 |
+| Micaiah (hijo de Gemarías) | Miqueas | john-gill JER 36 |
+| Delaiah | Delaías | john-gill JER 36 |
+| Jehudi | Jehudí | john-gill JER 36 |
+| Shelemiah | Selemías | john-gill JER 36 |
+| Cushi | Cusi | john-gill JER 36 |
+| apparitor | ujier | john-gill JER 36 |
+| scrutoire | escritorio | john-gill JER 36 |
+| Ramathon | Ramatón | john-gill JER 40 |
+| Tanhumeth | Tanhumet | john-gill JER 40 |
+| Ephai | Efi | john-gill JER 40-41 |
+| Kareah | Carea | john-gill JER 41 |
+| Chimham | Quimam | john-gill JER 41 |
+| Geruth-chimham | Gerut-quimam | john-gill JER 41 |
+| Atarah | Atara | john-gill JER 41 |
+| Helkathhazzurim | Helcat-asurim | john-gill JER 41 |
+| Ebedmelech | Ebed-melec | john-gill JER 41 |
