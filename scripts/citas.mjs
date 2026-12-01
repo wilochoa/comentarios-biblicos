@@ -125,12 +125,39 @@ const palabras = (s) =>
 // Raíz simple para tolerar flexión («quebrantado» / «quebrantaste»).
 const raiz = (w) => w.slice(0, Math.max(4, Math.ceil(w.length * 0.7)));
 
+// Nombres propios (palabras con mayúscula), ya normalizados como en `palabras`.
+const nombres = (s) => (s.match(/\p{Lu}\p{L}+/gu) ?? []).flatMap((w) => palabras(w));
+
+function distancia(a, b) {
+  let previa = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const fila = [i];
+    for (let j = 1; j <= b.length; j++) {
+      fila[j] = Math.min(previa[j] + 1, fila[j - 1] + 1, previa[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    }
+    previa = fila;
+  }
+  return previa[b.length];
+}
+
+// La traducción escribe los nombres en su forma actual (nombres.md) y la RVA
+// de 1909 en la antigua: «Belén» / «Bethlehem», «Jerusalén» / «Jerusalem».
+// Un nombre cuenta si se parece a un nombre de la RVA: misma inicial y una o
+// dos letras de diferencia, según el largo.
+const nombreParecido = (w, nombresRva) =>
+  w.length >= 4 &&
+  nombresRva.some((n) => n[0] === w[0] && distancia(w, n) <= (Math.min(w.length, n.length) >= 5 ? 2 : 1));
+
 /** Qué tanto de la frase está en el texto de la RVA (0 a 1). */
 export function cobertura(frase, rva) {
-  const objetivo = palabras(frase.replace(/\([^)]*\)/g, ' '));
+  const limpia = frase.replace(/\([^)]*\)/g, ' ');
+  const objetivo = palabras(limpia);
   if (!objetivo.length) return 1;
   const raices = new Set(palabras(rva).map(raiz));
-  return objetivo.filter((w) => raices.has(raiz(w))).length / objetivo.length;
+  const nombresFrase = new Set(nombres(limpia));
+  const nombresRva = nombres(rva);
+  const esta = (w) => raices.has(raiz(w)) || (nombresFrase.has(w) && nombreParecido(w, nombresRva));
+  return objetivo.filter(esta).length / objetivo.length;
 }
 
 const enRango = (mapa, c, margen) => {

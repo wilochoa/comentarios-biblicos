@@ -28,6 +28,17 @@ test('mide qué tanto de la cita sale de la RVA (sin acentos, «h» ni flexión 
   assert.equal(cobertura('gobernantes (o dioses)', 'gobernantes'), 1);
 });
 
+test('acepta los nombres propios en su forma actual frente a la de la RVA', () => {
+  const rva = 'Y COMO fue nacido Jesús en Bethlehem de Judea en días del rey Herodes, he aquí unos magos vinieron del oriente a Jerusalem,';
+  assert.equal(cobertura('Belén', rva), 1);
+  assert.equal(cobertura('a Jerusalén', rva), 1);
+  // Solo los nombres: una palabra común distinta sigue sin pasar.
+  assert.ok(cobertura('Sabios', rva) < 0.6);
+  assert.ok(cobertura('belén', 'nacido en bethlehem') < 0.6);
+  // Un nombre distinto con la misma inicial tampoco pasa.
+  assert.ok(cobertura('Betania', rva) < 0.6);
+});
+
 test('encuentra las citas sin referencia (Abbott) en el original y en la traducción', async () => {
   const { citasSinReferenciaOriginal, citasSinReferenciaTraduccion } = await import('./citas.mjs');
   const original = 'Rude in speech; unskilful in oratory.—Made manifest; made known; that is, they had opportunities.\n\nIn Damascus, &c. The apostle here mentions a case.—Kept the city—with a garrison; guarded the gates.\n\nThis language is obscure; no satisfactory explanation of it has been given.';
