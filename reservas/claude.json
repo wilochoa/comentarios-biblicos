@@ -2484,5 +2484,11 @@
       "archivo": "traducciones/john-gill/EZK/43.md"
     }
   ],
-  "hechos": []
+  "hechos": [
+    "john-gill/JOB/1#v17-v22",
+    "john-gill/JOB/4#v20-v21",
+    "john-gill/JOB/5#v22-v27",
+    "john-gill/JOB/6#v24-v30",
+    "john-gill/JOB/7#v21"
+  ]
 }
