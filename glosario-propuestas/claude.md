@@ -2195,3 +2195,172 @@
 | Kadmiel | Cadmiel | john-gill NEH 9 |
 | Shebaniah | Sebanías | john-gill NEH 9 |
 | Sherebiah | Serebías | john-gill NEH 9 |
+| wood offering | ofrenda de la leña | john-gill NEH 10 |
+| Zattu | Zatu | john-gill NEH 10 |
+| Senaah | Senaa | john-gill NEH 10 |
+| Parosh | Paros | john-gill NEH 10 |
+| Arach | Ara | john-gill NEH 10 |
+| Uthai (Neh 11:4) | Utai (en 1 Cr 9:4 quedó «Urai»: unificar) | john-gill NEH 11 |
+| Chorasin (valley of craftsmen) | Carisim (RVA 1 Cr 4:14) | john-gill NEH 11 |
+| Cadytis | Cadytis | john-gill NEH 11 |
+| Pitholaus | Pitolao | john-gill NEH 11 |
+| Megillah | *Meguilá* | john-gill EST intro |
+| Melito | Melitón | john-gill EST intro |
+| Judas Maccabaeus | Judas Macabeo | john-gill EST intro |
+| Baxter | Baxter | john-gill EST intro |
+| Vashti | Vasti | john-gill EST 2 |
+| Shimei (Est 2:5) | Simi | john-gill EST 2 |
+| former Targum / latter Targum (Ester) | el primer Tárgum / el segundo Tárgum | john-gill EST 2 |
+| Amestris | Amestris | john-gill EST 2 |
+| Masistis | Masistes | john-gill EST 2 |
+| Barnabazus | Barnabazo | john-gill EST 2 |
+| Scaliger | Escalígero | john-gill EST 2 |
+| Tarsians / Tarsian language | tarsios / lengua tarsia | john-gill EST 2 |
+| Darius Codomannus | Darío Codomano | john-gill NEH 12 |
+| Jaddus (Josefo) | Jadús | john-gill NEH 12 |
+| Melicu | Melicá | john-gill NEH 12 |
+| Sallu (Neh 12) | Salum (en 1 Cr 9 quedó «Salú»: revisar) | john-gill NEH 12 |
+| Ginnetho / Ginnethon | Gineto / Ginetón | john-gill NEH 12 |
+| Jezrahiah | Israhía | john-gill NEH 12 |
+| tower of Meah | torre de Hamat (RVA) | john-gill NEH 12 |
+| Unni | Uni | john-gill NEH 12 |
+| Netophathi | Netofati | john-gill NEH 12 |
+| Bethazmaveth | Bet-azmavet | john-gill NEH 12 |
+| Bishop Usher | el obispo Ussher | john-gill NEH 13 |
+| household stuff (RVA «alhajas») | alhajas (muebles de la casa) | john-gill NEH 13 |
+| drive away the sabbath (expresión judía) | «desplazar el sábado» | john-gill NEH 13 |
+| the former / latter Targum (Est 1) | el Tárgum anterior / posterior (en Est 2 quedó «el primer / el segundo Tárgum»: unificar) | john-gill EST 1 |
+| Mehuman | Mehumán | john-gill EST 1 |
+| Biztha | Bizta | john-gill EST 1 |
+| Bigtha | Bigta | john-gill EST 1 |
+| Abagtha | Abagta | john-gill EST 1 |
+| Zethar | Zetar | john-gill EST 1 |
+| Carshena | Carsena | john-gill EST 1 |
+| Shethar | Setar | john-gill EST 1 |
+| Admatha | Admata | john-gill EST 1 |
+| Memucan | Memucán | john-gill EST 1 |
+| Darius Ochus | Darío Oco | john-gill EST 1 |
+| Mardonius | Mardonio | john-gill EST 1 |
+| Choerilus | Quérilo | john-gill EST 1 |
+| Hatach | Atac | john-gill EST 4 |
+| Dejoces | Deyoces | john-gill EST 4 |
+| Nisaean horses | caballos niseos | john-gill EST 6 |
+| Orosangae | *orosangae* | john-gill EST 6 |
+| Zeresh | Zeres | john-gill EST 6 |
+| Artabanus | Artábano | john-gill EST 6 |
+| Trebazus | Trebazo | john-gill EST 6 |
+| Bucephalus | Bucéfalo | john-gill EST 6 |
+| Hammedatha | Hamedata | john-gill EST 3 |
+| Agagite | agageo | john-gill EST 3 |
+| Timagoras | Timágoras | john-gill EST 3 |
+| Empedocles | Empédocles | john-gill EST 3 |
+| Tzephat | Safed | john-gill EST 10 |
+| Hamdan | Hamdán | john-gill EST 10 |
+| Uz | Uz | john-gill JOB intro |
+| Jobab | Jobab | john-gill JOB intro |
+| Chasdim | *Chasdim* | john-gill JOB intro |
+| adversaria | *adversaria* [apuntes] | john-gill JOB intro |
+| David de Pomis | David de Pomis | john-gill EST 8 |
+| Curtius | Curcio | john-gill EST 8 |
+| keeper of the seals | guardasellos | john-gill EST 8 |
+| ahashteranim | *ahashteranim* | john-gill EST 8 |
+| intercalary year | año intercalar | john-gill EST 9 |
+| Lebush / Schulchan Aruch | Lebush / Schulchan Aruch (sin traducir) | john-gill EST 9 |
+| Oroites | Oroetes | john-gill EST 9 |
+| Bagapates (Parysatis) | Bagapates (Parisatis) | john-gill EST 9 |
+| adopting grace | gracia adoptiva | john-gill JOB 1 |
+| Uz (tierra de Job, Job 1) | Hus (RVA | john-gill JOB 1 |
+| en la introducción de Job quedó «Uz»: unificar) |  | john-gill JOB 1 |
+| Bacchaeus | Bacchaeus | john-gill JOB 1 |
+| Aristaeus | Aristeas | john-gill JOB 1 |
+| Polyhistor | Polihistor | john-gill JOB 1 |
+| Geryon / Polyphemus | Gerión / Polifemo | john-gill JOB 1 |
+| Sephorno | Sephorno (se deja como en el original) | john-gill JOB 6 |
+| Simeon bar Tzemach | Simeón bar Tzemach | john-gill JOB 3 |
+| Levana (diosa) | Levana | john-gill JOB 3 |
+| Vansleb | Vansleb | john-gill JOB 3 |
+| prosopopoeia | prosopopeya | john-gill JOB 3 |
+| flag (planta, Job 8:11) | espadaña | john-gill JOB 8 |
+| sedge | juncia | john-gill JOB 8 |
+| bulrush | enea | john-gill JOB 8 |
+| paper reed (Septuaginta) | papiro | john-gill JOB 8 |
+| physicians of no value | médicos nulos (RVA) | john-gill JOB 13 |
+| idol physicians | médicos ídolos | john-gill JOB 13 |
+| daubers of lies | encostradores de mentiras | john-gill JOB 13 |
+| tympanization | timpanización | john-gill JOB 17 |
+| tabret | tamboril | john-gill JOB 17 |
+| notional professors | profesantes de mera noción | john-gill JOB 18 |
+| idle shepherd | pastor ocioso | john-gill JOB 18 |
+| constitution sins | pecados de temperamento | john-gill JOB 20 |
+| the English annotator | el anotador inglés | john-gill JOB 20 |
+| man of arms | hombre de brazo | john-gill JOB 22 |
+| the man accepted of face | el hombre aceptado de rostro | john-gill JOB 22 |
+| Lynceus | Linceo | john-gill JOB 28 |
+| mammon of falsehood | mamón de falsedad | john-gill JOB 27 |
+| head knowledge | conocimiento de cabeza | john-gill JOB 27 |
+| Troglodytes | trogloditas | john-gill JOB 30 |
+| Theocritus | Teócrito | john-gill JOB 30 |
+| Dioscorides | Dioscórides | john-gill JOB 30 |
+| Avicenna | Avicena | john-gill JOB 30 |
+| Barachel | Baraquel | john-gill JOB 32 |
+| Buzite | buzita | john-gill JOB 32 |
+| corrections of the Scribes | correcciones de los escribas | john-gill JOB 32 |
+| Shimei (el que maldijo a David) | Semei (RVA | john-gill JOB 34 |
+| en otras traducciones aparecen «Semei», «Simei» y «Simi»: unificar) |  | john-gill JOB 34 |
+| Tentyritae | tentiritas | john-gill JOB 41 |
+| spermaceti | esperma de ballena | john-gill JOB 41 |
+| spermaceti whale | cachalote | john-gill JOB 41 |
+| harpoon / harping-iron | arpón | john-gill JOB 41 |
+| Hermionic purple | púrpura hermiónica | john-gill ECC 2 |
+| choraules | *choraules* (flautistas) | john-gill ECC 2 |
+| epicure | sibarita | john-gill ECC 2 |
+| Macrobii | macrobios | john-gill ECC 6 |
+| ordinary gloss | la glosa ordinaria | john-gill ECC 6 |
+| Crassus Agelastus | Craso Agelasto | john-gill ECC 6 |
+| Persius | Persio | john-gill ECC 6 |
+| scraper | limpiabarros | john-gill ECC 5 |
+| Pheraulas | Feraulas | john-gill ECC 5 |
+| Cincinnatus | Cincinato | john-gill ECC 5 |
+| Vulcan | Vulcano | john-gill ECC 5 |
+| Achilles | Aquiles | john-gill ECC 5 |
+| judicial astrology | astrología judiciaria | john-gill ECC 8 |
+| discharge (Ec 8:8) | *licencia* (la RVA dice «no valen armas») | john-gill ECC 8 |
+| vicegerents | lugartenientes (de Dios) | john-gill ECC 8 |
+| written full (Masora) | escrita plena | john-gill SNG intro |
+| Little Masorah | Masora menor | john-gill SNG intro |
+| Doeg | Doeg | john-gill ECC 10 |
+| Bede | Beda | john-gill ECC 10 |
+| Edward VI | Eduardo VI | john-gill ECC 10 |
+| traduction (origen del alma) | traducianismo | john-gill ECC 11 |
+| closet (lugar de oración) | aposento | john-gill SNG 3 |
+| sedan (silla) | silla de manos | john-gill SNG 3 |
+| Arabic interpreter | intérprete árabe | john-gill SNG 3 |
+| woodbind / honeysuckle | madreselva | john-gill SNG 2 |
+| camphire | alheña | john-gill SNG 2 |
+| banqueting house | sala del banquete | john-gill SNG 2 |
+| flagons | frascos (RVA) | john-gill SNG 2 |
+| my undefiled (título de la esposa) | inmaculada mía | john-gill SNG 5 |
+| flammeum | «flammeum» | john-gill SNG 5 |
+| Scenites | escenitas | john-gill SNG 1 |
+| Bedouin Arabs | árabes beduinos | john-gill SNG 1 |
+| Gospel order | orden del evangelio | john-gill SNG 1 |
+| Selkiah (versión árabe) | Selkiah | john-gill JER 1 |
+| amarcalin (Tárgum) | *amarcalin* | john-gill JER 1 |
+| Tammuz (mes) | Tamuz | john-gill JER 1 |
+| Ab (mes) | Ab | john-gill JER 1 |
+| fish pools (Cnt 7:4) | pesqueras | john-gill SNG 7 |
+| Bathrabbim | Bat-rabim | john-gill SNG 7 |
+| Anthylla | Antila | john-gill SNG 7 |
+| galleries (Cnt 7:5) | corredores | john-gill SNG 7 |
+| covenant interest | participación en el pacto | john-gill JER 2 |
+| Noph | Nof | john-gill JER 2 |
+| wolf of the evenings | lobo de las tardes | john-gill JER 5 |
+| to give quarters | dar cuartel | john-gill JER 5 |
+| treacle | triaca | john-gill JER 8 |
+| Uphaz | Ufaz | john-gill JER 10 |
+| longsuffering | longanimidad | john-gill JER 15 |
+| Chalybes | cálibes | john-gill JER 15 |
+| Shiloah | Siloé | john-gill JER 14 |
+| Amanus | Amano | john-gill JER 14 |
+| Tacitus | Tácito | john-gill JER 14 |
+| Aristotle | Aristóteles | john-gill JER 14 |
