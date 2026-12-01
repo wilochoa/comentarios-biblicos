@@ -1782,3 +1782,12 @@
 | jakes / draught house | letrina (la RVA dice «necesaria») | john-gill 2KI 10 |
 | shearing house | casa de esquileo | john-gill 2KI 10 |
 | Betheked | Bet-eked | john-gill 2KI 10 |
+| Jewry | *Tierra de los judíos* (glosa a Judea) | abbott JHN 7 |
+| mediatorial capacity | condición de mediador | abbott ROM 9 |
+| philosophical necessity | necesidad filosófica | abbott ROM 9 |
+| Christian dispensation | dispensación cristiana | abbott ROM 9 |
+| community of goods | comunidad de bienes | abbott ACT 11 |
+| Seleucia | Seleucia | abbott ACT 13 |
+| Pisidia | Pisidia | abbott ACT 13 |
+| Bar-jesus | Barjesús | abbott ACT 13 |
+| deputy (procónsul, Hch 13:7) | *el delegado* | abbott ACT 13 |
