@@ -1,0 +1,18 @@
+---
+comentario: john-gill
+libro: JER
+unidad: intro
+estado: borrador
+fuente: https://bible.helloao.org/api/c/john-gill/books.json
+fuente_sha256: 0c6bf308d6be50ca322751180448398660b365f9d9882a3e9d91db5e85291a87
+traducido_por: Claude Opus 5.5 (IA)
+traducido_el: 2026-12-01
+revisado_por:
+revisado_el:
+---
+
+## introduccion
+
+El título del libro en la Vulgata latina es «la profecía de Jeremías»; en las versiones siríaca y árabe, «la profecía del profeta Jeremías». Según una tradición de los judíos (a), este libro ocupa el primer lugar entre los Profetas, cuyo orden es Jeremías, Ezequiel, Isaías y los doce. Kimchi lo menciona en un prefacio a su comentario de este libro; y el doctor Lightfoot concluye de aquí que esta es la razón por la que un pasaje de Zacarías se cita con el nombre de Jeremías (Mt 27:9): como él estaba en primer lugar en el volumen de los Profetas, dio nombre al conjunto; así como el libro de los Salmos, por ser el primero de los Hagiógrafos, les da a estos el nombre de los Salmos (Lc 24:44). El nombre del escritor de este libro, Jeremías, significa «el SEÑOR exaltará» o «será exaltado»; o bien «que exalta al SEÑOR», pues se compone de la palabra que significa «él exaltará» y del nombre «Jehová», según Hillerus (b). Aunque otros (c) lo toman por compuesto de dos palabras que significan «el SEÑOR derribará», como derribó a sus enemigos, y también a él mismo, pues fue muy afligido; y esto concuerda con el tema de su libro, que predice el rechazo del pueblo de los judíos. Su estilo, en opinión de Jerónimo (d), es más rústico que el de Isaías y algunos otros profetas, y lo atribuye a que nació y se crio en una aldea del campo; y Abarbanel, a su edad, pues era un niño cuando comenzó a profetizar. Profetizó durante cuarenta años y más. Comenzó a profetizar en el año trece del reinado de Josías, en el año del mundo 3375, o 629 antes de la era de Cristo, según el obispo Ussher (e), el señor Whiston (f) y la *Historia universal* (g); y, según el señor Bedford (h), en el 627. Si se puede dar algún crédito a Epifanio (i), o al escritor que lleva su nombre, el pueblo lo mató a pedradas en Tafnes, en Egipto, y fue sepultado donde habitaba Faraón. Abulfaragio, escritor árabe (k), dice que fue a Egipto, donde algunos de los judíos lo tomaron y lo metieron en un pozo, y después lo sacaron y lo apedrearon hasta que murió, y fue sepultado en Egipto; y que de allí lo trasladó Alejandro, en su tiempo, a Alejandría, y allí fue sepultado. Y tanto Tertuliano (l) como Jerónimo (m) afirman que el pueblo lo apedreó. Esta profecía contiene varios discursos dirigidos al pueblo de los judíos, en los que se les acusa de muchos pecados de que eran culpables, se les exhorta al arrepentimiento, se les amenaza con la destrucción de su ciudad y su templo y con la cautividad en Babilonia, y se consuela a los santos no solo con la promesa de librarlos de allí, sino también con la de la redención espiritual por medio del Mesías. Contiene además varias predicciones de juicios sobre otras naciones, y da un relato detallado de la destrucción de Jerusalén y de cómo se llevó cautivos a Babilonia a los judíos, lo cual él vivió para ver como cumplimiento de sus profecías.
+
+(a) T. Bab. Bava Bathra, fol. 14. 2. (b) Onomastic. Sacr. p. 326, 508. (c) Schmidt in loc. (d) Praefat. in Hieremiam, tom. 3. fol. 9. B, (e) Annales Vet. Test, A. M. 3375. (f) Chronological Tables, cent. 9. (g) Vol. 21. p. 56. (h) Scripture Chronology, p. 673. (i) De Vit. Prophet. c. 8. Ver Isidor. Hispalens. de Vit. & Mort. Sanct. c. 38. (k) Hist. Dynast. p. 46. Ver Elmacin. Hist. Eccl. p. 128, Apud Hottinger. Thesaur. Phil. p. 478. (l) Scorpiace, c. 8. (m) Adv. Jovinian. l. 2, tom. 2. fol. 32. I.
