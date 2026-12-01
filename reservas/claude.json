@@ -1,0 +1,36 @@
+{
+  "quien": "claude",
+  "modelo": "Claude Opus 5.5",
+  "desde": "2026-12-01T17:35:11.574Z",
+  "vence": "2026-12-02T05:35:11.574Z",
+  "tramos": [
+    {
+      "id": "john-gill/NUM/12#v1-v16",
+      "comentario": "john-gill",
+      "libro": "NUM",
+      "unidad": 12,
+      "secciones": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5",
+        "v6",
+        "v7",
+        "v8",
+        "v9",
+        "v10",
+        "v11",
+        "v12",
+        "v13",
+        "v14",
+        "v15",
+        "v16"
+      ],
+      "palabras": 3829,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/NUM/12.md"
+    }
+  ],
+  "hechos": []
+}
