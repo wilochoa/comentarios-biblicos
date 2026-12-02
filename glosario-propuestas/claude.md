@@ -2870,3 +2870,8 @@
 | the Branch (título mesiánico, en el comentario) | el Renuevo (en la cita de Zac 6:12 se deja «Pimpollo», como la RVA) | john-gill Zac 6 |
 | men wondered at (Zac 3:8, nota) | *hombres que causan asombro* | john-gill Zac 3 |
 | walking places | lugares para andar | john-gill Zac 3 |
+| natural man | hombre natural | john-gill 1Co 2 |
+| Nicodemus | Nicodemo | john-gill 1Co 2 |
+| analogy of faith | analogía de la fe | john-gill 1Co 2 |
+| R. Chayah Rabba | R. Chiya Rabba | john-gill Mal 2 |
+| the holy blessed God | el Dios santo y bendito | john-gill Mal 2 |
