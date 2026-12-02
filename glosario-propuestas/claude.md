@@ -2841,3 +2841,5 @@
 | Judas Maccabaeus | Judas Macabeo | john-gill Dan 11 |
 | Jupiter Olympius | Júpiter Olímpico | john-gill Dan 11 |
 | Eulaeus / Lennaeeus | Euleo / Leneo | john-gill Dan 11 |
+| Keri / Cetib | *Keri* / *Ketib* | john-gill Mic 1 |
+| sea calf | becerro marino | john-gill Mic 1 |
