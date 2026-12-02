@@ -2829,3 +2829,15 @@
 | the Port (corte otomana) | la Puerta | john-gill Dan 2 |
 | river horse | caballo de río | john-gill Job 40 |
 | sea morss | morsa marina | john-gill Job 40 |
+| Seleucus Ceraunus | Seleuco Cerauno | john-gill Dan 11 |
+| Seleucus Callinicus | Seleuco Calinico | john-gill Dan 11 |
+| Seleucus Nicator | Seleuco Nicátor | john-gill Dan 11 |
+| Euergetes | Evergetes | john-gill Dan 11 |
+| Caius Popilius Laenas | Cayo Popilio Lenas | john-gill Dan 11 |
+| Velleius Paterculus | Veleyo Patérculo | john-gill Dan 11 |
+| Bacchides | Báquides | john-gill Dan 11 |
+| Lysias | Lisias | john-gill Dan 11 |
+| Mattathias | Matatías | john-gill Dan 11 |
+| Judas Maccabaeus | Judas Macabeo | john-gill Dan 11 |
+| Jupiter Olympius | Júpiter Olímpico | john-gill Dan 11 |
+| Eulaeus / Lennaeeus | Euleo / Leneo | john-gill Dan 11 |
