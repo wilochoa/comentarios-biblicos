@@ -2710,3 +2710,111 @@
 | epiphonema | epifonema | john-gill JON 2 |
 | outward mercies | misericordias exteriores | john-gill JON 4 |
 | palma Christi / ricinus | *ricinus* o *palma Christi* (ricino) | john-gill JON 4 |
+| inward court worshippers | adoradores del atrio interior | john-gill EZK 44 |
+| round heads | «cabezas redondas» | john-gill EZK 44 |
+| Hephzibah and Beulah | Hefzi-bá y Beula | john-gill EZK 48 |
+| Cornelius a Lapide | Cornelio a Lápide | john-gill EZK 48 |
+| Jehovah Shammah | Jehová Shammah | john-gill EZK 48 |
+| Socinians | socinianos | john-gill EZK 48 |
+| Melzar | Melsar | john-gill DAN 1 |
+| Mandane | Mandane | john-gill DAN 1 |
+| lycanthropy | licantropía | john-gill DAN 4 |
+| Battle of Ipsus | batalla de Ipso | john-gill DAN 8 |
+| Antigonus | Antígono | john-gill DAN 8 |
+| Popilius | Popilio | john-gill DAN 8 |
+| Ptolemy Philometer | Ptolomeo Filométor | john-gill DAN 8 |
+| Atropatii | atropatenos | john-gill DAN 8 |
+| Jupiter Olympius | Júpiter Olímpico | john-gill DAN 8 |
+| Palmoni | *Palmoni* | john-gill DAN 8 |
+| Agathocles / Agathoclea | Agatocles / Agatoclea | john-gill DAN 11 |
+| Scopas | Escopas | john-gill DAN 11 |
+| Livius Salinator | Livio Salinátor | john-gill DAN 11 |
+| Aemilius Regillus | Emilio Régilo | john-gill DAN 11 |
+| Myonnesus | Mioneso | john-gill DAN 11 |
+| Mount Siphylus | monte Sípilo | john-gill DAN 11 |
+| Jupiter Elymaeus | Júpiter Elimeo | john-gill DAN 11 |
+| Epimanes | Epímanes | john-gill DAN 11 |
+| Eropus, Menocles, Damoxenus | Éropo, Menocles, Damóxeno | john-gill DAN 11 |
+| Sutorius | Sutorio | john-gill DAN 11 |
+| Attalus | Átalo | john-gill DAN 11 |
+| Pergamus | Pérgamo | john-gill DAN 11 |
+| troops of Tema | caravanas de Tema | john-gill JOL 2 |
+| Siccuth | Sicut | john-gill AMO 5 |
+| Remphan / Rephan | Renfán / Refán | john-gill AMO 5 |
+| Scylla / Charybdis | Escila / Caribdis | john-gill AMO 5 |
+| Delphic oracle | oráculo de Delfos | john-gill AMO 5 |
+| torch bearer (pyrophorus) | portador de la antorcha («pirróforo») | john-gill OBA 1 |
+| Cabalistic writers | escritores cabalistas | john-gill OBA 1 |
+| Sephela | Sefela | john-gill OBA 1 |
+| Casphon | Casfón | john-gill OBA 1 |
+| Maspha | Masfa | john-gill OBA 1 |
+| R. Tanchum | R. Tanjum | john-gill MIC 5 |
+| Constantius Chlorus | Constancio Cloro | john-gill MIC 5 |
+| Dioclesian | Diocleciano | john-gill MIC 5 |
+| Bethafarim | Bethafarim | john-gill NAM intro |
+| Begabar | Begabar | john-gill NAM intro |
+| Einsiphla | Einsiphla | john-gill NAM intro |
+| Huzzab | Huzab | john-gill NAM 2 |
+| Gellius | Gelio | john-gill NAM 2 |
+| Lycus and Caprus | el Lico y el Capro | john-gill NAM 2 |
+| R. Judah ben Balaam | R. Judá ben Balaam | john-gill NAM 2 |
+| Haitho | Haitón | john-gill NAM 1 |
+| master of wrath | dueño de la ira | john-gill NAM 1 |
+| Shigionoth | Sigionot | john-gill HAB 3 |
+| Shiggaion | Sigaión | john-gill HAB 3 |
+| Strobilus | Estróbilo | john-gill HAB 3 |
+| Elparan | El-parán | john-gill HAB 3 |
+| Simon of Gerasa | Simón de Gerasa | john-gill HAB 3 |
+| Sardian church state | estado de la iglesia de Sardis | john-gill HAB 3 |
+| Amariah | Amarías | john-gill ZEP 1 |
+| Hassenaah | Senaa | john-gill ZEP 1 |
+| Maktesh | Mactes | john-gill ZEP 1 |
+| Gareb, Goath | Gareb, Goa | john-gill ZEP 1 |
+| occasional conformists | conformistas ocasionales | john-gill ZEP 1 |
+| Genebrard | Genebrard | john-gill HAG 1 |
+| Sisinnes / Sathrabuzanes (1 Esdras) | Sisinnes / Sathrabuzanes | john-gill HAG 1 |
+| Elul | Elul | john-gill HAG 1 |
+| Sozomen | Sozomeno | john-gill ZEC intro |
+| Theodosius | Teodosio | john-gill ZEC intro |
+| Caphar Zechariah | Cafar Zacarías | john-gill ZEC intro |
+| Pseudo-Epiphanius | Pseudo-Epifanio | john-gill ZEC intro |
+| Cippi Hebraici | *Cippi Hebraici* | john-gill ZEC intro |
+| Manlius Capitolinus | Manlio Capitolino | john-gill ZEC 3 |
+| Appius Claudius | Apio Claudio | john-gill ZEC 3 |
+| Sherezer | Saraser | john-gill ZEC 7 |
+| Regemmelech | Regem-melec | john-gill ZEC 7 |
+| Negeb | *Negeb* | john-gill ZEC 7 |
+| Ether, Jether, Jethan | Eter, Jeter, Jetán | john-gill ZEC 7 |
+| headstone (Zac 4:7, última piedra) | piedra de remate | john-gill ZEC 4 |
+| headstone of the corner | cabeza del ángulo | john-gill ZEC 4 |
+| grisled / bay (Zac 6) | overos / ruciorodados | john-gill ZEC 6 |
+| starling coloured | color de estornino | john-gill ZEC 6 |
+| henbane | beleño | john-gill ZEC 6 |
+| pennyweight | *pennyweight* | john-gill ZEC 5 |
+| Troy weight | peso troy | john-gill ZEC 5 |
+| ells | anas | john-gill ZEC 5 |
+| wine gallons | galones de vino | john-gill ZEC 5 |
+| exactor | exactor | john-gill ZEC 9 |
+| Hadrach | Hadrac | john-gill ZEC 9 |
+| Hadadrimmon | Adadrimón | john-gill ZEC 12 |
+| Tabrimmon | Tabrimón | john-gill ZEC 12 |
+| Maximianopolis | Maximianópolis | john-gill ZEC 12 |
+| Caesarea in Palestine | Cesarea de Palestina | john-gill ZEC 12 |
+| outward court worshippers | adoradores del atrio exterior | john-gill ZEC 13 |
+| will of command | voluntad de mandato | john-gill ZEC 13 |
+| Philadelphian church state | estado filadelfiano de la iglesia | john-gill ZEC 13 |
+| Bacchis | Báquides | john-gill ZEC 13 |
+| Locris | Lócride | john-gill ZEC 13 |
+| R. Samuel Marochianus | R. Samuel Marochianus | john-gill ZEC 13 |
+| Manasseh ben Israel | Manasés ben Israel | john-gill ZEC 13 |
+| Jereede | el Jereede | john-gill ZEC 10 |
+| former sea / hinder sea | mar delantero / mar de atrás | john-gill ZEC 14 |
+| gilgul hammetim | *gilgul hammetim* | john-gill ZEC 14 |
+| corner gate | puerta de la esquina | john-gill ZEC 14 |
+| distinguishing (love of God) | distintivo | john-gill MAL 1 |
+| Boanergeses / Barnabases (ministros) | «boanerges» / «bernabés» | john-gill 1CO 3 |
+| thatched house | casa con techo de paja | john-gill 1CO 3 |
+| idiots (hediotot) | legos | john-gill 1CO 6 |
+| bench of idiots / bench of authorized persons | el tribunal de los legos / el tribunal de los autorizados | john-gill 1CO 6 |
+| pecuniary judgments / judgments of souls | juicios de dinero / juicios de almas | john-gill 1CO 6 |
+| strange service | culto extraño | john-gill 1CO 6 |
