@@ -2540,3 +2540,173 @@
 | Mr. Shoringham | el señor Shoringham | john-gill EZK 42 |
 | settle (del altar) | descanso | john-gill EZK 43 |
 | hand breadth | ancho de mano | john-gill EZK 43 |
+| Antaradians | antaradios | john-gill JER 49 |
+| Arvadim / Aradians | arvadeos / aradios | john-gill JER 49 |
+| Elymaites / Elymaeans | elimaítas / elimeos | john-gill JER 49 |
+| Nomades | nómadas | john-gill JER 49 |
+| Monsieur Thevenot | el señor Thevenot | john-gill JER 49 |
+| Itabyrium | Itabirio | john-gill JER 46 |
+| Caypha | Caifa | john-gill JER 46 |
+| Table of Isis (Mensa Isiaca) | Tabla de Isis | john-gill JER 46 |
+| Bethgamul | Bet-gamul | john-gill JER 48 |
+| Bethmeon | Bet-meón | john-gill JER 48 |
+| Lyranus | Lira | john-gill JER 48 |
+| Jannaeus | Janeo | john-gill JER 48 |
+| tikkun sopherim | *tikkun sopherim* (corrección de los escribas) | john-gill EZK 8 |
+| church militant / church triumphant | iglesia militante / iglesia triunfante | john-gill EZK 1 |
+| Sandalphon | Sandalfón | john-gill EZK 1 |
+| belomancy | belomancia | john-gill EZK 21 |
+| hepatoscopy | hepatoscopia | john-gill EZK 21 |
+| Aruspices / Extispices | arúspices / extíspices | john-gill EZK 21 |
+| battering rams | arietes | john-gill EZK 21 |
+| Minnith | Minit | john-gill EZK 27 |
+| Pannag | Panag | john-gill EZK 27 |
+| Canneh | Cane | john-gill EZK 27 |
+| Chilmad | Quilmad | john-gill EZK 27 |
+| Chalybon | Calibón | john-gill EZK 27 |
+| Charrae | Carras | john-gill EZK 27 |
+| Arabia Deserta / Petraea / Felix | Arabia Desierta / Pétrea / Feliz | john-gill EZK 27 |
+| kibbesh | *kibbesh* (rampa de tierra del altar) | john-gill EZK 43 |
+| pew openers | acomodadores de bancos | john-gill EZK 44 |
+| lay communion | comunión laica | john-gill EZK 44 |
+| surrogates and curates | suplentes y coadjutores | john-gill EZK 44 |
+| Protestant dissenters | disidentes protestantes | john-gill EZK 44 |
+| week day lectures | predicaciones de entre semana | john-gill EZK 46 |
+| suburbs (del santuario) | ejidos | john-gill EZK 45 |
+| oblation | ofrenda | john-gill EZK 48 |
+| Hethlon | Hetlón | john-gill EZK 48 |
+| Hazarenan | Haser-enón | john-gill EZK 48 |
+| watchers (Dn 4) | vigilantes | john-gill DAN 4 |
+| afflatus (divine) | inspiración divina | john-gill DAN 4 |
+| Rachiophantae | *Rachiophantae* | john-gill DAN 1 |
+| Jupiter Belus | Júpiter Belo | john-gill DAN 1 |
+| seraglio | serrallo | john-gill DAN 1 |
+| pascha, aga, spahee | bajá, agá, espahí | john-gill DAN 1 |
+| R. Samuel Bar Nachman | R. Samuel bar Najmán | john-gill DAN 1 |
+| R. Jeshuah | R. Jeshúa | john-gill DAN 1 |
+| Sinus Issicus | golfo de Iso | john-gill DAN 1 |
+| sackbut | *sacabuche* (la RVA dice arpa) | john-gill DAN 3 |
+| dulcimer | *dulcémele* (la RVA dice zampoña) | john-gill DAN 3 |
+| Sinaetus | Sinaetus | john-gill DAN 2 |
+| Artabazus | Artabazo | john-gill DAN 2 |
+| Bessus | Beso | john-gill DAN 2 |
+| Spurius Maelius | Espurio Melio | john-gill DAN 2 |
+| M. Manlius Capitolinus | M. Manlio Capitolino | john-gill DAN 2 |
+| Caius Cassius | Cayo Casio | john-gill DAN 2 |
+| Astylus Crotoniata | Ástilo de Crotona | john-gill DAN 2 |
+| Leutychides | Leotíquidas | john-gill DAN 2 |
+| Damien | Damiens | john-gill DAN 2 |
+| judiciary astrology | astrología judiciaria | john-gill DAN 2 |
+| Sachaenan feast / Sacaea | fiesta de las Saceas | john-gill DAN 5 |
+| Laborosoarchod | Laborosoarcod | john-gill DAN 5 |
+| Nabonadius | Nabonadio | john-gill DAN 5 |
+| Nabonnedus | Nabonedo | john-gill DAN 5 |
+| Nabannidochus | Nabanidoco | john-gill DAN 5 |
+| Labynitus | Labineto | john-gill DAN 5 |
+| Naboandelus | Naboandelo | john-gill DAN 5 |
+| Amyitis | Amitis | john-gill DAN 5 |
+| Nitocris | Nitocris | john-gill DAN 5 |
+| Pythius Bythinus | Pitio Bitino | john-gill DAN 5 |
+| Dutch annotators | anotadores holandeses | john-gill DAN 10 |
+| Dean (Prideaux) | el deán Prideaux | john-gill DAN 10 |
+| Cyaxares | Ciaxares | john-gill DAN 10 |
+| Zeilan | Ceilán | john-gill DAN 10 |
+| Ulai | Ulai | john-gill DAN 8 |
+| Aristagoras | Aristágoras | john-gill DAN 8 |
+| Cleomenes | Cleómenes | john-gill DAN 8 |
+| Tithon | Titón | john-gill DAN 8 |
+| Memnon | Memnón | john-gill DAN 8 |
+| Molon | Molón | john-gill DAN 8 |
+| Eulaeus | Euleo | john-gill DAN 8 |
+| Choaspes | Coaspes | john-gill DAN 8 |
+| Polycletus | Policleto | john-gill DAN 8 |
+| Sir John Chardin | sir John Chardin | john-gill DAN 8 |
+| Persepolis | Persépolis | john-gill DAN 8 |
+| Caranus | Carano | john-gill DAN 8 |
+| Aegeas / Aegeades | Egeas / egéadas | john-gill DAN 8 |
+| Parmenio | Parmenión | john-gill DAN 8 |
+| Philotas | Filotas | john-gill DAN 8 |
+| Clitus | Clito | john-gill DAN 8 |
+| Hellespont | Helesponto | john-gill DAN 8 |
+| Granicus | Gránico | john-gill DAN 8 |
+| Gaugamela | Gaugamela | john-gill DAN 8 |
+| Arbela | Arbela | john-gill DAN 8 |
+| Thais | Tais | john-gill DAN 8 |
+| Gorionides | Gorionides | john-gill DAN 8 |
+| Arimazes | Arimazes | john-gill DAN 7 |
+| Sogdiana | Sogdiana | john-gill DAN 7 |
+| Cassander | Casandro | john-gill DAN 7 |
+| Lysimachus | Lisímaco | john-gill DAN 7 |
+| Seleucus | Seleuco | john-gill DAN 7 |
+| Pipin | Pipino | john-gill DAN 7 |
+| Lewis the pious | Luis el Piadoso | john-gill DAN 7 |
+| exarchate of Ravenna | exarcado de Rávena | john-gill DAN 7 |
+| Longobards / Lombards | longobardos / lombardos | john-gill DAN 7 |
+| Campagnia of Rome | la Campaña de Roma | john-gill DAN 7 |
+| Seleucus Nicator | Seleuco Nicátor | john-gill DAN 11 |
+| Seleucus Callinicus | Seleuco Calinico | john-gill DAN 11 |
+| Seleucus Ceraunus | Seleuco Cerauno | john-gill DAN 11 |
+| Antiochus Theos / Soter / Hierax | Antíoco Teos / Sóter / Hierax | john-gill DAN 11 |
+| Ptolemy Lagus / Euergetes / Philopator / Epiphanes | Ptolomeo Lago / Evergetes / Filopátor / Epífanes | john-gill DAN 11 |
+| Laodice | Laodice | john-gill DAN 11 |
+| Hamilcar | Amílcar | john-gill DAN 11 |
+| Arsinoe | Arsínoe | john-gill DAN 11 |
+| Ozymandias | Osimandias | john-gill DAN 11 |
+| Lagidae / Seleucidae | lágidas / seléucidas | john-gill DAN 11 |
+| Raphia | Rafia | john-gill DAN 11 |
+| Daphne | Dafne | john-gill DAN 11 |
+| Timarchus | Timarco | john-gill DAN 11 |
+| Leonnatus | Leonato | john-gill DAN 11 |
+| Roxane | Roxana | john-gill DAN 11 |
+| Hercules (hijo de Alejandro) | Heracles | john-gill DAN 11 |
+| Thermopylae | Termópilas | john-gill DAN 11 |
+| lesser Asia | Asia Menor | john-gill DAN 11 |
+| lethec | letec | john-gill HOS 3 |
+| seahs | satos | john-gill HOS 3 |
+| bushels | fanegas | john-gill HOS 3 |
+| hawkers | halconeros | john-gill HOS 5 |
+| Jareb | Jareb | john-gill HOS 5 |
+| rhabdomancy | rabdomancia | john-gill HOS 4 |
+| Slavonia | Eslavonia | john-gill HOS 4 |
+| Carians | carios | john-gill HOS 4 |
+| Moph | Mof | john-gill HOS 9 |
+| Fegor (monte) | Fegor | john-gill HOS 9 |
+| Bosheth | Boset | john-gill HOS 9 |
+| Charon / Acherusia | Caronte / Aquerusia | john-gill HOS 9 |
+| Chemarims | quemarim | john-gill HOS 10 |
+| Bethaven | Bet-avén | john-gill HOS 12 |
+| backslider | descarriado | john-gill HOS 14 |
+| Aemilius (Emiliano, en Apuleyo) | Emiliano | john-gill HOS 13 |
+| Caecilius | Cecilio | john-gill HOS 13 |
+| Agrigentum | Agrigento | john-gill HOS 13 |
+| Gussetius | Gussetius | john-gill HOS 13 |
+| tarantantara | *tarantantara* | john-gill JOL 2 |
+| Pisidas | Pisidas | john-gill JOL 2 |
+| Remigius | Remigio | john-gill JOL 2 |
+| palmer worm | oruga | john-gill JOL 1 |
+| canker worm | pulgón | john-gill JOL 1 |
+| caterpillar | revoltón | john-gill JOL 1 |
+| Pethuel | Petuel | john-gill JOL 1 |
+| the valley of concision (Vulgata) | el valle de la concisión | john-gill JOL 3 |
+| blasting | quemazón | john-gill AMO 4 |
+| mildew | añublo | john-gill AMO 4 |
+| lintel | dintel | john-gill AMO 9 |
+| troop (Am 9:6) | tropa | john-gill AMO 9 |
+| bundle (Am 9:6) | manojo | john-gill AMO 9 |
+| Bishops' Bible | Biblia de los Obispos | john-gill AMO 9 |
+| Zygaena | *Zygaena* | john-gill AMO 9 |
+| see ormen | *see ormen* | john-gill AMO 9 |
+| Erich Pontoppidan | Erich Pontoppidan | john-gill AMO 9 |
+| Typhon | Tifón | john-gill AMO 9 |
+| Damiata | Damieta | john-gill AMO 9 |
+| Sirbon | Sirbón | john-gill JON 2 |
+| Euxine sea | mar Euxino | john-gill JON 2 |
+| Propontis | Propóntide | john-gill JON 2 |
+| Scanderoon | Escanderún | john-gill JON 2 |
+| Alexandretta | Alejandreta | john-gill JON 2 |
+| Arion | Arión | john-gill JON 2 |
+| Andromede | Andrómeda | john-gill JON 2 |
+| Cepheus | Cefeo | john-gill JON 2 |
+| epiphonema | epifonema | john-gill JON 2 |
+| outward mercies | misericordias exteriores | john-gill JON 4 |
+| palma Christi / ricinus | *ricinus* o *palma Christi* (ricino) | john-gill JON 4 |
