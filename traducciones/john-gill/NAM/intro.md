@@ -1,0 +1,18 @@
+---
+comentario: john-gill
+libro: NAM
+unidad: intro
+estado: borrador
+fuente: https://bible.helloao.org/api/c/john-gill/books.json
+fuente_sha256: 980d3c4665ce96e267bd7aa566f9348c809034f89a44997508307343cdfcf656
+traducido_por: Claude Opus 5.5 (IA)
+traducido_el: 2026-12-02
+revisado_por:
+revisado_el:
+---
+
+## introduccion
+
+En la versión de la Vulgata latina este libro se llama «la Profecía de Nahúm»; en las versiones siríaca y árabe, «la Profecía del profeta Nahúm»; y en Nah 1:1 se le llama «el Libro de la visión de Nahúm», lo cual es muy singular; y de ahí sabemos de qué lugar era este profeta; pero de esto se dirá más sobre ese versículo. Su nombre significa «consolación»; y aunque el tema de su profecía tiene que ver principalmente con la destrucción del Imperio asirio y de Nínive, su ciudad principal, esto era un consuelo para el pueblo de los judíos: que un enemigo tan poderoso, que tanto los afligía y al que tanto temían, sería destruido algún día. No se dice en qué época vivió Nahúm, y los escritores discrepan mucho al respecto. Algunos lo hacen el más antiguo de todos los profetas, pues suponen que profetizó la destrucción de Nínive antes de los reinados de Joás, rey de Judá, y de Jehú, rey de Israel, como observa Huet (a); y otros lo sitúan mucho más tarde, después de Ezequiel, en tiempos de Sedequías, como Clemente de Alejandría (b); ninguna de las dos cosas es probable. Los cronólogos judíos (c) por lo general lo hacen vivir en tiempos de Manasés, y así Abarbanel; pero Josefo (d), con más probabilidad, lo pone en tiempos de Jotam; aunque quizá lo más acertado sea lo que sostiene el mayor número de intérpretes: que vivió en tiempos de Ezequías y fue contemporáneo de Isaías, Oseas, Amós y Miqueas; y que esta profecía se pronunció después de que el rey de Asiria llevó cautivas a las diez tribus, lo cual sucedió en el sexto año de Ezequías, y antes de la invasión de Judea por Senaquerib y del asedio de Jerusalén, que fue en el año catorce de su reinado; y se piensa que a esto se alude en el «primer» capítulo de esta profecía. El señor Whiston (e) lo sitúa en el año del mundo 3278, o 726 a. C., y dice que predijo la destrucción de Nínive ciento quince años antes de que sucediera; así lo dice también Josefo (f). Cuánto tiempo vivió este profeta, y dónde murió y fue sepultado, es incierto. Pseudo-Epifanio (g) dice que murió y fue sepultado en Begabar. Isidoro (h) dice que fue en Bethafarim; y ambos deben corregirse por Doroteo, que llama al lugar Betábara, como observa Huet (i), el mismo lugar donde Juan bautizaba (Jn 1:28); pero Benjamín de Tudela (k) dice que su sepulcro podía verse en un lugar llamado Einsiphla, en la tierra de Caldea, y habla de una sinagoga de este profeta en la provincia de Asiria (l); pero de estas cosas no podemos fiarnos. De la autoridad de esta profecía no hay por qué dudar, como se ve por el título del libro, por lo sublime y majestuoso del estilo y por su acuerdo con otros profetas (ver Nah 1:15, comparado con Is 52:7); y por el cumplimiento de las profecías que contiene, que se refieren a la ruina del Imperio asirio, y en particular de Nínive, su metrópoli; la causa de esa ruina fueron los pecados y las transgresiones de que eran culpables sus habitantes, y que en ella se señalan.
+
+(a) Demonstr. Evangel. prop. 4. p. 298. (b) Strom. l. 1. p. 329. (c) Seder Olam Rabbi, c. 10. p. 55. & Zuta, p. 105. Juchasin, fol. 12. 2. Tzemach David, fol. 15. 1. Shalshelet Hakabala, fol. 12. 1. (d) Antiqu. l. 9. c. 11. sect. 3. (e) Chronological Tables, cent. 8. (f) Antiqu. l. 9. c. 11. sect. 3. (g) De Proph. Vit. & Inter. c. 17. (h) De Vit. & Mort. Sanct. c. 46. (i) Ut supra. (Demonstr. Evangel. prop. 4. p. 298.) (k) Itinerarium, p. 30. (l) Ibid. p. 62.
