@@ -2818,3 +2818,14 @@
 | bench of idiots / bench of authorized persons | el tribunal de los legos / el tribunal de los autorizados | john-gill 1CO 6 |
 | pecuniary judgments / judgments of souls | juicios de dinero / juicios de almas | john-gill 1CO 6 |
 | strange service | culto extraño | john-gill 1CO 6 |
+| spiritual reign | reino espiritual | john-gill Dan 2 |
+| personal reign | reinado personal | john-gill Dan 2 |
+| Millennium state | estado del milenio | john-gill Dan 2 |
+| Megasthenes | Megástenes | john-gill Dan 2 |
+| Justin (historiador) | Justino | john-gill Dan 2 |
+| Lagidae | lágidas | john-gill Dan 2 |
+| Darius Codomannus | Darío Codomano | john-gill Dan 2 |
+| Artaxerxes Mnemon | Artajerjes Mnemón | john-gill Dan 2 |
+| the Port (corte otomana) | la Puerta | john-gill Dan 2 |
+| river horse | caballo de río | john-gill Job 40 |
+| sea morss | morsa marina | john-gill Job 40 |

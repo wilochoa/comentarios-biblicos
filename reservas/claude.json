@@ -1931,5 +1931,11 @@
       "archivo": "traducciones/john-gill/2JN/intro.md"
     }
   ],
-  "hechos": []
+  "hechos": [
+    "john-gill/JOB/39#v23-v30",
+    "john-gill/JOB/40#v19-v24",
+    "john-gill/EZK/16#v55-v63",
+    "john-gill/DAN/2#v38-v49",
+    "john-gill/DAN/4#v36-v37"
+  ]
 }
