@@ -2867,3 +2867,6 @@
 | Scenitae | escenitas | john-gill Hab 3 |
 | remoras | estorbos | john-gill Hab 3 |
 | Captain of our salvation | Capitán de nuestra salvación | john-gill Hab 3 |
+| the Branch (título mesiánico, en el comentario) | el Renuevo (en la cita de Zac 6:12 se deja «Pimpollo», como la RVA) | john-gill Zac 6 |
+| men wondered at (Zac 3:8, nota) | *hombres que causan asombro* | john-gill Zac 3 |
+| walking places | lugares para andar | john-gill Zac 3 |
