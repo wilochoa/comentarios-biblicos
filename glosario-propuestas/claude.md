@@ -2438,3 +2438,105 @@
 | Atarah | Atara | john-gill JER 41 |
 | Helkathhazzurim | Helcat-asurim | john-gill JER 41 |
 | Ebedmelech | Ebed-melec | john-gill JER 41 |
+| Scopelism | escopelismo | john-gill JOB 5 |
+| Anthropomorphites | antropomorfitas | john-gill ECC 7 |
+| femoralia | *femoralia* | john-gill SNG 5 |
+| ransom price | precio de rescate | john-gill SNG 2 |
+| Bether | Beter | john-gill SNG 2 |
+| Druses | drusos | john-gill JER 22 |
+| Maronites | maronitas | john-gill JER 22 |
+| Canobine | Canobín | john-gill JER 22 |
+| Epicurus | Epicuro | john-gill JER 22 |
+| mounts (terraplenes de asedio) | baluartes | john-gill JER 32 |
+| Hammelech | Hamelec | john-gill JER 36 |
+| Astibares | Astibares | john-gill JER 36 |
+| Joachim (en Eupólemo) | Joaquim | john-gill JER 36 |
+| Caphutkia | Caphutkia | john-gill JER 47 |
+| Lydus Ascalus | el lidio Ascalo | john-gill JER 47 |
+| Jamne | Jamnia | john-gill JER 47 |
+| Hailah | Hailah | john-gill JER 49 |
+| Malcam | Malcam | john-gill JER 49 |
+| Antilibanus | Antilíbano | john-gill JER 49 |
+| Psammis | Psammis | john-gill JER 46 |
+| Apries | Apries | john-gill JER 46 |
+| Necos | Necos | john-gill JER 46 |
+| Apis | Apis | john-gill JER 46 |
+| culver | torcaz | john-gill JER 46 |
+| wine coopers | toneleros | john-gill JER 48 |
+| Jahazah / Jahaz | Jahaza / Jahaz | john-gill JER 48 |
+| Misgab | Misgab | john-gill JER 48 |
+| Rabbathmoab | Rabat-moab | john-gill JER 48 |
+| Athenaeus | Ateneo | john-gill JER 48 |
+| Megilloth | *Meguilot* | john-gill LAM intro |
+| Nicephorus | Nicéforo | john-gill LAM intro |
+| Helena the empress | la emperatriz Elena | john-gill LAM intro |
+| athbash | *athbash* | john-gill JER 51 |
+| brigandine / coat of mail | loriga / cota de malla | john-gill JER 51 |
+| provost marshal | preboste del ejército | john-gill JER 52 |
+| muster-master-general | comisario general de revistas | john-gill JER 52 |
+| Telabib | Telabib | john-gill EZK 3 |
+| Haesher | Haesher | john-gill EZK 3 |
+| Mount Masius | monte Masio | john-gill EZK 3 |
+| Saocoras | Saocoras | john-gill EZK 3 |
+| Veadar (mes intercalado) | *Veadar* | john-gill EZK 4 |
+| egg shells (medida rabínica) | cascarones de huevo | john-gill EZK 4 |
+| chasmal | *chasmal* | john-gill EZK 1 |
+| aurichalcum | *aurichalcum* | john-gill EZK 1 |
+| Chebar | Quebar | john-gill EZK 1 |
+| Briareus | Briareo | john-gill EZK 1 |
+| Diblath | Diblat | john-gill EZK 6 |
+| Beth-diblathaim | Bet-diblataim | john-gill EZK 6 |
+| Almon-diblathaim | Almón-diblataim | john-gill EZK 6 |
+| Epiphania (Siria) | Epifanía | john-gill EZK 6 |
+| writer's inkhorn | escribanía de escribano | john-gill EZK 9 |
+| slaughter weapon | arma de matanza | john-gill EZK 9 |
+| levee | recepción de corte | john-gill EZK 10 |
+| untempered mortar | lodo suelto | john-gill EZK 13 |
+| daub / daubing | encostrar / embarradura | john-gill EZK 13 |
+| badgers' skin | tejón (como la RVA) | john-gill EZK 16 |
+| Susannah (apócrifo) | Susana | john-gill EZK 16 |
+| Pekodaites, Shoaites, Koaites | pekoditas, soaítas, coaítas | john-gill EZK 23 |
+| pedlars | buhoneros | john-gill EZK 22 |
+| Baalmeon / Bethbaalmeon | Baal-meón / Bet-baal-meón | john-gill EZK 25 |
+| Cherethims | cereteos | john-gill EZK 25 |
+| Judas Maccabeus | Judas Macabeo | john-gill EZK 25 |
+| Medeba | Medeba | john-gill EZK 25 |
+| Caphtor | Caftor | john-gill EZK 25 |
+| Saladine | Saladino | john-gill EZK 26 |
+| Arvad | Arvad | john-gill EZK 27 |
+| Gammadims | gammadeos | john-gill EZK 27 |
+| Gebal | Gebal | john-gill EZK 27 |
+| Senir | Senir | john-gill EZK 27 |
+| ship's husband | encargado de abastecer los barcos | john-gill EZK 27 |
+| caulkers | calafates | john-gill EZK 27 |
+| Syene | Siene | john-gill EZK 30 |
+| Aven | Avén | john-gill EZK 30 |
+| Phibeseth | Pibeset | john-gill EZK 30 |
+| Pathros | Patros | john-gill EZK 30 |
+| Chub | Cub | john-gill EZK 30 |
+| Tehaphnehes / Tahpanhes | Tafnes | john-gill EZK 30 |
+| Pithom | Pitón | john-gill EZK 30 |
+| Mamalucks | mamelucos | john-gill EZK 30 |
+| Bubastic nome | nomo bubastita | john-gill EZK 30 |
+| pastor kings | reyes pastores | john-gill EZK 30 |
+| Jupiter Hammon | Júpiter Amón | john-gill EZK 30 |
+| basha | bajá | john-gill EZK 29 |
+| begs | beyes | john-gill EZK 29 |
+| Lagidae | Lágidas | john-gill EZK 29 |
+| Ochus | Oco | john-gill EZK 29 |
+| Thebais | Tebaida | john-gill EZK 29 |
+| Hamonah | Hamona | john-gill EZK 39 |
+| Grand Seignior | Gran Señor (de los turcos) | john-gill EZK 39 |
+| the Turkish woe | el ay turco | john-gill EZK 39 |
+| the Turk (el sultán otomano) | el Turco | john-gill EZK 38 |
+| janizaries | jenízaros | john-gill EZK 38 |
+| eastern antichrist | anticristo oriental | john-gill EZK 38 |
+| storey | piso | john-gill EZK 41 |
+| side chambers | cámaras laterales | john-gill EZK 41 |
+| winding stairs | escalera de caracol | john-gill EZK 41 |
+| rebatements | retallos | john-gill EZK 41 |
+| frontispiece | frontispicio | john-gill EZK 41 |
+| Solomon Ben Virga | Salomón ben Virga | john-gill EZK 42 |
+| Mr. Shoringham | el señor Shoringham | john-gill EZK 42 |
+| settle (del altar) | descanso | john-gill EZK 43 |
+| hand breadth | ancho de mano | john-gill EZK 43 |
