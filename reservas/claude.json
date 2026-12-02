@@ -1987,5 +1987,11 @@
       "archivo": "traducciones/john-gill/1CO/6.md"
     }
   ],
-  "hechos": []
+  "hechos": [
+    "john-gill/JER/31#v36-v40",
+    "john-gill/JER/49#v37-v39",
+    "john-gill/JER/50#v42-v46",
+    "john-gill/JER/51#v45-v64",
+    "john-gill/LAM/3#v47-v66"
+  ]
 }
