@@ -2855,3 +2855,15 @@
 | Oeteans | eteos | john-gill Nah 3 |
 | Mount Sipylus | monte Sípilo | john-gill Nah 3 |
 | Turkish Sarmatia | Sarmacia turca | john-gill Nah 3 |
+| Hephzibah | Hefzi-bá | john-gill Sof 3 |
+| Beulah | Beula | john-gill Sof 3 |
+| Tigurine version | versión tigurina | john-gill Sof 3 |
+| eastern antichrist | anticristo oriental | john-gill Sof 3 |
+| bittern | avetoro | john-gill Sof 2 |
+| mire drum | tambor del fango | john-gill Sof 2 |
+| by fire and faggot | con el fuego y la hoguera | john-gill Hab 2 |
+| Wickliff | Wiclef | john-gill Hab 2 |
+| Hussites | husitas | john-gill Hab 2 |
+| Scenitae | escenitas | john-gill Hab 3 |
+| remoras | estorbos | john-gill Hab 3 |
+| Captain of our salvation | Capitán de nuestra salvación | john-gill Hab 3 |
