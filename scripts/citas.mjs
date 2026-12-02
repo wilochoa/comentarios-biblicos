@@ -205,19 +205,20 @@ export async function textoRva(libro, capitulo, desde, hasta, obtener = versosRv
   const numeros = [...versos.keys()];
   const primero = Math.min(...numeros);
   const ultimo = Math.max(...numeros);
+  const anterior = desde < primero ? await conTexto(capitulo - 1) : new Map();
+  const fin = Math.max(0, ...anterior.keys());
+  const siguiente = hasta > ultimo ? await conTexto(capitulo + 1) : new Map();
   const textos = [];
-  if (desde < primero) {
-    const anterior = await conTexto(capitulo - 1);
-    const fin = Math.max(0, ...anterior.keys());
-    for (let v = fin - (primero - desde) + 1; v <= fin; v++) if (anterior.has(v)) textos.push(anterior.get(v));
-  }
-  for (let v = desde; v <= hasta; v++) if (versos.has(v)) textos.push(versos.get(v));
-  if (hasta > ultimo) {
-    const siguiente = await conTexto(capitulo + 1);
-    for (let v = 1; v <= hasta - ultimo; v++) if (siguiente.has(v)) textos.push(siguiente.get(v));
+  for (let v = desde; v <= hasta; v++) {
+    const [mapa, n] = v < primero ? [anterior, fin - (primero - v) + 1] : v > ultimo ? [siguiente, v - ultimo] : [versos, v];
+    if (mapa.has(n)) textos.push(mapa.get(n));
   }
   return textos;
 }
+
+// Desfase máximo (en versículos) entre la numeración de la KJV que comenta el
+// autor y la de la RVA. En Job 38–41 la RVA corre hasta 5 versículos.
+const DESFASE_MAXIMO = 8;
 
 /** Revisa una cita traducida (c) contra la RVA, si su par en inglés (enIngles) es de verdad una cita del versículo. */
 async function revisarUna(libro, c, enIngles) {
@@ -226,6 +227,14 @@ async function revisarUna(libro, c, enIngles) {
   // Un versículo de margen: la numeración de la RVA a veces difiere en uno.
   const rva = await textoRva(libro, c.capitulo, c.desde - 1, c.hasta + 1);
   if (!rva.length || cobertura(c.frase, rva.join(' ')) >= 0.6) return null;
+  // Si no aparece, busca la misma ventana corrida hasta DESFASE_MAXIMO versículos
+  // (también en el capítulo vecino): en algunos libros la RVA numera distinto.
+  for (let d = 1; d <= DESFASE_MAXIMO; d++) {
+    for (const s of [-d, d]) {
+      const corrido = await textoRva(libro, c.capitulo, c.desde + s - 1, c.hasta + s + 1);
+      if (corrido.length && cobertura(c.frase, corrido.join(' ')) >= 0.6) return null;
+    }
+  }
   const exacto = await textoRva(libro, c.capitulo, c.desde, c.hasta);
   return `la cita «${c.frase}» (${c.ref}) no sale de la RVA 1909, que dice: «${(exacto.length ? exacto : rva).join(' ')}». ${MENSAJE_RVA}`;
 }

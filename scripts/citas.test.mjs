@@ -77,6 +77,20 @@ test('busca en el capítulo vecino cuando la RVA numera distinto (Nm 12:16 = 13:
   assert.deepEqual(await textoRva('NUM', 12, 13, 14, obtener), ['once final', 'doce catorce']);
 });
 
+test('una ventana corrida cae entera en el capítulo vecino (Job 39–40: la RVA corre hasta 5 versículos)', async () => {
+  const { textoRva } = await import('./citas.mjs');
+  const caps = {
+    39: new Map(Array.from({ length: 35 }, (_, i) => [i + 1, `39:${i + 1}`])),
+    40: new Map(Array.from({ length: 24 }, (_, i) => [i + 1, `40:${i + 1}`])),
+    41: new Map(Array.from({ length: 25 }, (_, i) => [i + 1, `41:${i + 1}`])),
+  };
+  const obtener = async (_libro, cap) => caps[cap] ?? new Map();
+  // KJV 40:1-5 = RVA 39:31-35: la ventana corrida 5 hacia atrás queda toda en el capítulo anterior.
+  assert.deepEqual(await textoRva('JOB', 40, -4, 0, obtener), ['39:31', '39:32', '39:33', '39:34', '39:35']);
+  // Y hacia adelante, toda en el siguiente, sin empezar desde el versículo 1.
+  assert.deepEqual(await textoRva('JOB', 40, 27, 28, obtener), ['41:3', '41:4']);
+});
+
 test('reconoce las citas numeradas de Calvino', async () => {
   const { citasNumeradas } = await import('./citas.mjs');
   const original = '3. What indeed if some, etc. As before, while regarding the Jews.\n\nShall their unbelief, etc. Katargein is properly to render void.\n\n1. Though Paul has clearly proved that bare circumcision brought nothing to the Jews, yet since.';
