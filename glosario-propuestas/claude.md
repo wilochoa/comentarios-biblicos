@@ -2843,3 +2843,15 @@
 | Eulaeus / Lennaeeus | Euleo / Leneo | john-gill Dan 11 |
 | Keri / Cetib | *Keri* / *Ketib* | john-gill Mic 1 |
 | sea calf | becerro marino | john-gill Mic 1 |
+| drag (red de pesca, Hab 1:15-16) | aljerife (como la RVA) | john-gill Hab 1 |
+| Tikkun Sopherim | *Tikkun Sopherim* («la corrección de los escribas») | john-gill Hab 1 |
+| Quadi | cuados | john-gill Hab 1 |
+| Scythians | escitas | john-gill Hab 1 |
+| Sithalces | Sitalces | john-gill Nah 3 |
+| Saracus | Saraco | john-gill Nah 3 |
+| Chyniladanus | Quiniladano | john-gill Nah 3 |
+| Sardanapalus | Sardanápalo | john-gill Nah 3 |
+| Pharaohnecho | el faraón Necao | john-gill Nah 3 |
+| Oeteans | eteos | john-gill Nah 3 |
+| Mount Sipylus | monte Sípilo | john-gill Nah 3 |
+| Turkish Sarmatia | Sarmacia turca | john-gill Nah 3 |
