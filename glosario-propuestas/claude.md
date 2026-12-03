@@ -2885,3 +2885,5 @@
 | ministering angels | ángeles ministradores | john-gill 1Co 13 |
 | alms dish | plato de las limosnas | john-gill 1Co 16 |
 | subscription (nota final de una epístola) | suscripción | john-gill 1Co 16 |
+| Hiphil (conjugación hebrea) | *hifil* | john-gill 2Co 2 |
+| Complutensian edition | edición complutense | john-gill 2Co 2 |
