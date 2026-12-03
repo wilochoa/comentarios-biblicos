@@ -115,12 +115,14 @@ Archivos JSON estáticos (pensados para GitHub Pages o Cloudflare Pages). Se pub
 
 | Ruta | Contenido |
 |---|---|
-| `/v1/comentarios.json` | Comentarios disponibles, licencias, atribución |
+| `/v1/comentarios.json` | Catálogo: comentarios publicados (licencias, atribución, `nombre_corto`, `estilo`, `orden`, `cobertura`) y `en_traduccion` (los del plan que aún no se publican) |
 | `/v1/<comentario>/libros.json` | Libros con introducción y capítulos publicados (y su estado) |
 | `/v1/<comentario>/<LIBRO>/introduccion.json` | Introducción del libro |
 | `/v1/<comentario>/<LIBRO>/<capítulo>.json` | Comentario del capítulo, por secciones (`versiculo` donde empieza cada una) |
 
 `<LIBRO>` es el código USFM (`GEN`, `JHN`, `1CO`…). Quien use la API debe mostrar el campo `atribucion`.
+
+La web y la app de Iglesy arman su lista de comentarios con `comentarios.json`: para que aparezca un comentario nuevo basta con ponerle `"publicar": true`. En `comentarios.json` del repo se pueden agregar, opcionales, `nombre_corto` (lo que dice el botón del selector, p. ej. «Gill»), `estilo` (`breve`, `medio` o `extenso`) y `orden` (menor sale primero). `cobertura` (libros, introducciones, capítulos, revisados y testamentos) se calcula al construir.
 
 **Dirección pública:** https://comentarios.iglesy.net/v1/comentarios.json
 

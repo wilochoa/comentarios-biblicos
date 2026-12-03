@@ -4,6 +4,9 @@
       "id": "tyndale",
       "fuente": "tyndale",
       "nombre": "Notas de estudio de Tyndale",
+      "nombre_corto": "Tyndale",
+      "estilo": "breve",
+      "orden": 10,
       "autor": "Tyndale House Publishers",
       "descripcion": "Notas de estudio modernas y evangélicas, con introducción a cada libro y notas por versículo.",
       "original": {
@@ -21,6 +24,9 @@
       "fuente": "abbott",
       "formato_citas": "sin-referencia",
       "nombre": "Nuevo Testamento ilustrado de Abbott",
+      "nombre_corto": "Abbott",
+      "estilo": "breve",
+      "orden": 50,
       "autor": "John S. C. Abbott y Jacob Abbott (1878)",
       "descripcion": "Notas breves y devocionales a todo el Nuevo Testamento, con introducción a cada libro.",
       "original": {
@@ -38,6 +44,9 @@
       "fuente": "john-gill",
       "formato_citas": "sin-referencia",
       "nombre": "Exposición de toda la Biblia de John Gill",
+      "nombre_corto": "Gill",
+      "estilo": "extenso",
+      "orden": 20,
       "autor": "John Gill (1697–1771)",
       "descripcion": "Comentario versículo por versículo de toda la Biblia, doctrinal y erudito, con abundantes referencias a fuentes judías.",
       "original": {
@@ -54,6 +63,9 @@
       "id": "matthew-henry",
       "fuente": "matthew-henry",
       "nombre": "Comentario de Matthew Henry",
+      "nombre_corto": "Henry",
+      "estilo": "extenso",
+      "orden": 30,
       "autor": "Matthew Henry (1662–1714)",
       "descripcion": "Comentario devocional y práctico de toda la Biblia, uno de los más leídos de la tradición reformada.",
       "original": {
@@ -71,6 +83,9 @@
       "fuente": "john-calvin",
       "formato_citas": "numerada",
       "nombre": "Comentarios de Juan Calvino",
+      "nombre_corto": "Calvino",
+      "estilo": "extenso",
+      "orden": 40,
       "autor": "Juan Calvino (1509–1564)",
       "descripcion": "Comentarios del reformador a 48 libros de la Biblia, traducidos aquí de la versión inglesa de la Calvin Translation Society.",
       "original": {
