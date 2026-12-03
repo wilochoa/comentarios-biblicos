@@ -2906,3 +2906,9 @@
 | Philetus | Fileto | john-gill 1Ti 1 |
 | Sephirot | *sefirot* | john-gill 1Ti 1 |
 | Valentinians | valentinianos | john-gill 1Ti 1 |
+| deaconess | diaconisa | john-gill 1Ti 3, 1Ti 5 |
+| gadding widow | viuda andariega | john-gill 1Ti 5 |
+| contentment | contentamiento | john-gill 1Ti 6 |
+| self-sufficiency | autosuficiencia | john-gill 1Ti 6 |
+| strifes of words / logomachies | contiendas de palabras / logomaquias | john-gill 1Ti 6 |
+| flamines (sacerdotes romanos) | flámines | john-gill 1Ti 3 |
