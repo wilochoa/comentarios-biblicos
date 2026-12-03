@@ -2987,3 +2987,19 @@
 | hieroglyphic | jeroglífico | john-gill Apocalipsis 6 |
 | living creature (Ap 4–6) | ser viviente | john-gill Apocalipsis 6 |
 | ministration (of the Gospel) | ministración | john-gill Apocalipsis 6 |
+| manly birth | fruto varonil | john-gill Apocalipsis 12 |
+| deputies (gobierno de provincias romanas) | delegados | john-gill Apocalipsis 12 |
+| Ancuialus/Anchialus (Marcial) | Anquíalo | john-gill Apocalipsis 10 |
+| Mr. Daubuz | el señor Daubuz | john-gill Apocalipsis 10 |
+| halcyon days | días de bonanza | john-gill Apocalipsis 10 |
+| Piedmont | Piamonte | john-gill Apocalipsis 11 |
+| Paganized Christians | cristianos paganizados | john-gill Apocalipsis 11 |
+| baptized and congregational churches | iglesias bautistas y congregacionales | john-gill Apocalipsis 11 |
+| table of fat | mesa de los sebos | john-gill Apocalipsis 8 |
+| magrephah | *magrephah* | john-gill Apocalipsis 8 |
+| Hagarenes | agarenos | john-gill Apocalipsis 9 |
+| Brightman | Brightman | john-gill Apocalipsis 9 |
+| Phocas | Focas | john-gill Apocalipsis 9 |
+| Boniface the Third | Bonifacio III | john-gill Apocalipsis 9 |
+| Valens | Valente | john-gill Apocalipsis 9 |
+| western/eastern locusts | langostas occidentales/orientales | john-gill Apocalipsis 9 |
