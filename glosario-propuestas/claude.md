@@ -2950,3 +2950,7 @@
 | Modin | Modín | john-gill Dan 11 |
 | Aemilius Sura | Emilio Sura | john-gill Dan 11 |
 | spiritual whoredom | prostitución espiritual | john-gill Hab 2 |
+| venery | placeres venéreos | john-gill 1Co 9 |
+| castaway | reprobado / desechado | john-gill 1Co 9 |
+| formal professors | profesantes formales | john-gill 1Co 10 |
+| destroying angels | ángeles destructores | john-gill 1Co 10 |
