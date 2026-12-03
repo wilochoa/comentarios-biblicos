@@ -3046,3 +3046,7 @@
 | Clinics | clínicos (bautizados en el lecho) | john-gill 1 Corintios 15 |
 | Sabellian | sabeliano | john-gill 1 Corintios 15 |
 | Eutychian | eutiquiano | john-gill 1 Corintios 15 |
+| Cataphrygian | herejía catafrigia | john-gill Apocalipsis 2 |
+| she pope | papisa | john-gill Apocalipsis 2 |
+| Stephanus Byzantius | Esteban de Bizancio | john-gill Apocalipsis 2 |
+| Maximilla | Maximila / Quintila | john-gill Apocalipsis 2 |
