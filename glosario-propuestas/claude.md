@@ -3054,3 +3054,17 @@
 | Jurkemo | Jurkemo | john-gill Apocalipsis 14 |
 | Gethsemane | Getsemaní | john-gill Apocalipsis 14 |
 | Paulus Venetus | Paulo Véneto | john-gill Apocalipsis 20 |
+| Agrippa the younger | Agripa el Joven | abbott Hechos 25 |
+| public excitement | agitación pública | abbott Marcos 1 |
+| bottles (de cuero) | odres | abbott Lucas 5 |
+| cavils | reparos capciosos | abbott Lucas 5 |
+| Mosaic institutions | instituciones mosaicas | abbott Hebreos (introducción) |
+| mediatorial kingdom | reino mediador | abbott Hebreos 1 |
+| spiritualities | realidades espirituales | abbott Hebreos 8 |
+| Diana (diosa de Éfeso) | Diana | abbott 1 Corintios (introducción) |
+| shrines (of Diana) | templecillos | abbott 1 Corintios (introducción) |
+| Demas | Demas | abbott 2 Timoteo 4 |
+| Troas | Troas | abbott 2 Timoteo 4 |
+| Prisca | Prisca | abbott 2 Timoteo 4 |
+| Erastus | Erasto | abbott 2 Timoteo 4 |
+| Trophimus | Trófimo | abbott 2 Timoteo 4 |
