@@ -3018,3 +3018,7 @@
 | deadness (spiritual) | amortecimiento | john-gill Apocalipsis 21 |
 | general conflagration | conflagración general | john-gill Apocalipsis 21 |
 | the poet Mantuan | el poeta Mantuano | john-gill Apocalipsis 18 |
+| Gassanii | gasánidas | john-gill 2 Corintios 11 |
+| Yamanensians | yamanenses | john-gill 2 Corintios 11 |
+| Hirensians | hirenses | john-gill 2 Corintios 11 |
+| Cyzicum | Cícico | john-gill 2 Corintios 11 |
