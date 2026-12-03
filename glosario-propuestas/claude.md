@@ -2887,3 +2887,4 @@
 | subscription (nota final de una epístola) | suscripción | john-gill 1Co 16 |
 | Hiphil (conjugación hebrea) | *hifil* | john-gill 2Co 2 |
 | Complutensian edition | edición complutense | john-gill 2Co 2 |
+| torpedo / cramp fish | torpedo o pez tembladera | john-gill 2Co 11 |
