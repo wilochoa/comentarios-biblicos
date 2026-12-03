@@ -2875,3 +2875,11 @@
 | analogy of faith | analogía de la fe | john-gill 1Co 2 |
 | R. Chayah Rabba | R. Chiya Rabba | john-gill Mal 2 |
 | the holy blessed God | el Dios santo y bendito | john-gill Mal 2 |
+| beatific vision | visión beatífica | john-gill 1Co 10 |
+| Kibroth Hataavah | Kibrot-hataava | john-gill 1Co 10 |
+| Mattanah | Matana | john-gill 1Co 10 |
+| Gataker | Gataker | john-gill 1Co 10 |
+| Priapus | Príapo | john-gill 1Co 10 |
+| Mahomet | Mahoma | john-gill 1Co 10 |
+| rooter up / remover of mountains | desarraigador / removedor de montes | john-gill 1Co 13 |
+| ministering angels | ángeles ministradores | john-gill 1Co 13 |
