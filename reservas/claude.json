@@ -4013,5 +4013,11 @@
       "archivo": "traducciones/abbott/REV/22.md"
     }
   ],
-  "hechos": []
+  "hechos": [
+    "abbott/ACT/25#v1-v26",
+    "abbott/ACT/26#v3-v29",
+    "abbott/ACT/27#v1-v43",
+    "abbott/ACT/28#v3-v22",
+    "abbott/MRK/intro#introduccion"
+  ]
 }
