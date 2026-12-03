@@ -2897,3 +2897,6 @@
 | Claudius Caesar | Claudio César | john-gill 1Ts intro |
 | reprobate silver | plata reprobada | john-gill 2Co 13 |
 | apostolic rod | vara apostólica | john-gill 2Co 13 |
+| punishment of sense | pena de sentido | john-gill 2Ts 1 |
+| punishment of loss | pena de daño | john-gill 2Ts 1 |
+| deists | deístas | john-gill 2Ts 1 |
