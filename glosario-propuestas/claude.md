@@ -2888,3 +2888,12 @@
 | Hiphil (conjugación hebrea) | *hifil* | john-gill 2Co 2 |
 | Complutensian edition | edición complutense | john-gill 2Co 2 |
 | torpedo / cramp fish | torpedo o pez tembladera | john-gill 2Co 11 |
+| Jason | Jasón | john-gill 1Ts intro |
+| Cassander | Casandro | john-gill 1Ts intro |
+| Thessalia | Tesalia | john-gill 1Ts intro |
+| Philip king of Macedon | Filipo, rey de Macedonia | john-gill 1Ts intro |
+| Therme | Terme | john-gill 1Ts intro |
+| Halis | Halis | john-gill 1Ts intro |
+| Claudius Caesar | Claudio César | john-gill 1Ts intro |
+| reprobate silver | plata reprobada | john-gill 2Co 13 |
+| apostolic rod | vara apostólica | john-gill 2Co 13 |
