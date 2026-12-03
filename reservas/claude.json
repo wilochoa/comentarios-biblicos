@@ -1,0 +1,1488 @@
+{
+  "quien": "claude",
+  "modelo": "Claude Opus 5.5",
+  "desde": "2026-12-03T05:35:37.618Z",
+  "vence": "2026-12-03T17:35:37.618Z",
+  "tramos": [
+    {
+      "id": "john-gill/DAN/11#v33-v44",
+      "comentario": "john-gill",
+      "libro": "DAN",
+      "unidad": 11,
+      "secciones": [
+        "v33",
+        "v34",
+        "v35",
+        "v36",
+        "v37",
+        "v38",
+        "v39",
+        "v40",
+        "v41",
+        "v42",
+        "v43",
+        "v44"
+      ],
+      "palabras": 4493,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/DAN/11.md"
+    },
+    {
+      "id": "john-gill/MIC/1#v16",
+      "comentario": "john-gill",
+      "libro": "MIC",
+      "unidad": 1,
+      "secciones": [
+        "v16"
+      ],
+      "palabras": 588,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/MIC/1.md"
+    },
+    {
+      "id": "john-gill/MIC/7#v19-v20",
+      "comentario": "john-gill",
+      "libro": "MIC",
+      "unidad": 7,
+      "secciones": [
+        "v19",
+        "v20"
+      ],
+      "palabras": 1388,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/MIC/7.md"
+    },
+    {
+      "id": "john-gill/HAB/2#v15-v20",
+      "comentario": "john-gill",
+      "libro": "HAB",
+      "unidad": 2,
+      "secciones": [
+        "v15",
+        "v16",
+        "v17",
+        "v18",
+        "v19",
+        "v20"
+      ],
+      "palabras": 3205,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/HAB/2.md"
+    },
+    {
+      "id": "john-gill/HAB/3#v14-v19",
+      "comentario": "john-gill",
+      "libro": "HAB",
+      "unidad": 3,
+      "secciones": [
+        "v14",
+        "v15",
+        "v16",
+        "v17",
+        "v18",
+        "v19"
+      ],
+      "palabras": 4184,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/HAB/3.md"
+    },
+    {
+      "id": "john-gill/ZEC/9#v13-v17",
+      "comentario": "john-gill",
+      "libro": "ZEC",
+      "unidad": 9,
+      "secciones": [
+        "v13",
+        "v14",
+        "v15",
+        "v16",
+        "v17"
+      ],
+      "palabras": 2515,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/ZEC/9.md"
+    },
+    {
+      "id": "john-gill/1CO/1#v26-v31",
+      "comentario": "john-gill",
+      "libro": "1CO",
+      "unidad": 1,
+      "secciones": [
+        "v26",
+        "v27",
+        "v28",
+        "v29",
+        "v30",
+        "v31"
+      ],
+      "palabras": 2363,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/1CO/1.md"
+    },
+    {
+      "id": "john-gill/1CO/7#v12-v20",
+      "comentario": "john-gill",
+      "libro": "1CO",
+      "unidad": 7,
+      "secciones": [
+        "v12",
+        "v13",
+        "v14",
+        "v15",
+        "v16",
+        "v17",
+        "v18",
+        "v19",
+        "v20"
+      ],
+      "palabras": 4861,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/1CO/7.md"
+    },
+    {
+      "id": "john-gill/1CO/9#v16-v27",
+      "comentario": "john-gill",
+      "libro": "1CO",
+      "unidad": 9,
+      "secciones": [
+        "v16",
+        "v17",
+        "v18",
+        "v19",
+        "v20",
+        "v21",
+        "v22",
+        "v23",
+        "v24",
+        "v25",
+        "v26",
+        "v27"
+      ],
+      "palabras": 4766,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/1CO/9.md"
+    },
+    {
+      "id": "john-gill/1CO/10#v9-v20",
+      "comentario": "john-gill",
+      "libro": "1CO",
+      "unidad": 10,
+      "secciones": [
+        "v9",
+        "v10",
+        "v11",
+        "v12",
+        "v13",
+        "v14",
+        "v15",
+        "v16",
+        "v17",
+        "v18",
+        "v19",
+        "v20"
+      ],
+      "palabras": 4902,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/1CO/10.md"
+    },
+    {
+      "id": "john-gill/1CO/11#v10-v22",
+      "comentario": "john-gill",
+      "libro": "1CO",
+      "unidad": 11,
+      "secciones": [
+        "v10",
+        "v11",
+        "v12",
+        "v13",
+        "v14",
+        "v15",
+        "v16",
+        "v17",
+        "v18",
+        "v19",
+        "v20",
+        "v21",
+        "v22"
+      ],
+      "palabras": 4363,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/1CO/11.md"
+    },
+    {
+      "id": "john-gill/1CO/12#v15-v31",
+      "comentario": "john-gill",
+      "libro": "1CO",
+      "unidad": 12,
+      "secciones": [
+        "v15",
+        "v16",
+        "v17",
+        "v18",
+        "v19",
+        "v20",
+        "v21",
+        "v22",
+        "v23",
+        "v24",
+        "v25",
+        "v26",
+        "v27",
+        "v28",
+        "v29",
+        "v30",
+        "v31"
+      ],
+      "palabras": 4951,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/1CO/12.md"
+    },
+    {
+      "id": "john-gill/1CO/13#v6-v13",
+      "comentario": "john-gill",
+      "libro": "1CO",
+      "unidad": 13,
+      "secciones": [
+        "v6",
+        "v7",
+        "v8",
+        "v9",
+        "v10",
+        "v11",
+        "v12",
+        "v13"
+      ],
+      "palabras": 3878,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/1CO/13.md"
+    },
+    {
+      "id": "john-gill/1CO/14#v16-v26",
+      "comentario": "john-gill",
+      "libro": "1CO",
+      "unidad": 14,
+      "secciones": [
+        "v16",
+        "v17",
+        "v18",
+        "v19",
+        "v20",
+        "v21",
+        "v22",
+        "v23",
+        "v24",
+        "v25",
+        "v26"
+      ],
+      "palabras": 4778,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/1CO/14.md"
+    },
+    {
+      "id": "john-gill/1CO/15#v12-v23",
+      "comentario": "john-gill",
+      "libro": "1CO",
+      "unidad": 15,
+      "secciones": [
+        "v12",
+        "v13",
+        "v14",
+        "v15",
+        "v16",
+        "v17",
+        "v18",
+        "v19",
+        "v20",
+        "v21",
+        "v22",
+        "v23"
+      ],
+      "palabras": 4735,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/1CO/15.md"
+    },
+    {
+      "id": "john-gill/1CO/16#v16-v24",
+      "comentario": "john-gill",
+      "libro": "1CO",
+      "unidad": 16,
+      "secciones": [
+        "v16",
+        "v17",
+        "v18",
+        "v19",
+        "v20",
+        "v21",
+        "v22",
+        "v23",
+        "v24"
+      ],
+      "palabras": 2655,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/1CO/16.md"
+    },
+    {
+      "id": "john-gill/2CO/1#v19-v24",
+      "comentario": "john-gill",
+      "libro": "2CO",
+      "unidad": 1,
+      "secciones": [
+        "v19",
+        "v20",
+        "v21",
+        "v22",
+        "v23",
+        "v24"
+      ],
+      "palabras": 3814,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/2CO/1.md"
+    },
+    {
+      "id": "john-gill/2CO/2#v16-v17",
+      "comentario": "john-gill",
+      "libro": "2CO",
+      "unidad": 2,
+      "secciones": [
+        "v16",
+        "v17"
+      ],
+      "palabras": 1306,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/2CO/2.md"
+    },
+    {
+      "id": "john-gill/2CO/3#v10-v18",
+      "comentario": "john-gill",
+      "libro": "2CO",
+      "unidad": 3,
+      "secciones": [
+        "v10",
+        "v11",
+        "v12",
+        "v13",
+        "v14",
+        "v15",
+        "v16",
+        "v17",
+        "v18"
+      ],
+      "palabras": 3519,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/2CO/3.md"
+    },
+    {
+      "id": "john-gill/2CO/4#v10-v18",
+      "comentario": "john-gill",
+      "libro": "2CO",
+      "unidad": 4,
+      "secciones": [
+        "v10",
+        "v12",
+        "v13",
+        "v14",
+        "v15",
+        "v16",
+        "v17",
+        "v18"
+      ],
+      "palabras": 3352,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/2CO/4.md"
+    },
+    {
+      "id": "john-gill/2CO/5#v14-v20",
+      "comentario": "john-gill",
+      "libro": "2CO",
+      "unidad": 5,
+      "secciones": [
+        "v14",
+        "v15",
+        "v16",
+        "v17",
+        "v18",
+        "v19",
+        "v20"
+      ],
+      "palabras": 4286,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/2CO/5.md"
+    },
+    {
+      "id": "john-gill/2CO/6#v15-v18",
+      "comentario": "john-gill",
+      "libro": "2CO",
+      "unidad": 6,
+      "secciones": [
+        "v15",
+        "v16",
+        "v17",
+        "v18"
+      ],
+      "palabras": 2790,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/2CO/6.md"
+    },
+    {
+      "id": "john-gill/2CO/7#v12-v16",
+      "comentario": "john-gill",
+      "libro": "2CO",
+      "unidad": 7,
+      "secciones": [
+        "v12",
+        "v13",
+        "v14",
+        "v15",
+        "v16"
+      ],
+      "palabras": 1038,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/2CO/7.md"
+    },
+    {
+      "id": "john-gill/2CO/8#v14-v24",
+      "comentario": "john-gill",
+      "libro": "2CO",
+      "unidad": 8,
+      "secciones": [
+        "v14",
+        "v15",
+        "v16",
+        "v17",
+        "v18",
+        "v19",
+        "v20",
+        "v21",
+        "v22",
+        "v23",
+        "v24"
+      ],
+      "palabras": 3742,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/2CO/8.md"
+    },
+    {
+      "id": "john-gill/2CO/9#v15",
+      "comentario": "john-gill",
+      "libro": "2CO",
+      "unidad": 9,
+      "secciones": [
+        "v15"
+      ],
+      "palabras": 367,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/2CO/9.md"
+    },
+    {
+      "id": "john-gill/2CO/10#v14-v18",
+      "comentario": "john-gill",
+      "libro": "2CO",
+      "unidad": 10,
+      "secciones": [
+        "v14",
+        "v15",
+        "v16",
+        "v17",
+        "v18"
+      ],
+      "palabras": 1095,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/2CO/10.md"
+    },
+    {
+      "id": "john-gill/2CO/11#v13-v23",
+      "comentario": "john-gill",
+      "libro": "2CO",
+      "unidad": 11,
+      "secciones": [
+        "v13",
+        "v14",
+        "v15",
+        "v16",
+        "v17",
+        "v18",
+        "v19",
+        "v20",
+        "v21",
+        "v22",
+        "v23"
+      ],
+      "palabras": 4323,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/2CO/11.md"
+    },
+    {
+      "id": "john-gill/2CO/12#v7-v14",
+      "comentario": "john-gill",
+      "libro": "2CO",
+      "unidad": 12,
+      "secciones": [
+        "v7",
+        "v8",
+        "v9",
+        "v10",
+        "v11",
+        "v12",
+        "v13",
+        "v14"
+      ],
+      "palabras": 4795,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/2CO/12.md"
+    },
+    {
+      "id": "john-gill/1TH/1#v10",
+      "comentario": "john-gill",
+      "libro": "1TH",
+      "unidad": 1,
+      "secciones": [
+        "v10"
+      ],
+      "palabras": 394,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/1TH/1.md"
+    },
+    {
+      "id": "john-gill/1TH/2#v12-v20",
+      "comentario": "john-gill",
+      "libro": "1TH",
+      "unidad": 2,
+      "secciones": [
+        "v12",
+        "v13",
+        "v14",
+        "v15",
+        "v16",
+        "v17",
+        "v18",
+        "v19",
+        "v20"
+      ],
+      "palabras": 4783,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/1TH/2.md"
+    },
+    {
+      "id": "john-gill/1TH/4#v11-v16",
+      "comentario": "john-gill",
+      "libro": "1TH",
+      "unidad": 4,
+      "secciones": [
+        "v11",
+        "v12",
+        "v13",
+        "v14",
+        "v15",
+        "v16"
+      ],
+      "palabras": 4666,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/1TH/4.md"
+    },
+    {
+      "id": "john-gill/1TH/5#v13-v26",
+      "comentario": "john-gill",
+      "libro": "1TH",
+      "unidad": 5,
+      "secciones": [
+        "v13",
+        "v14",
+        "v15",
+        "v16",
+        "v17",
+        "v18",
+        "v19",
+        "v20",
+        "v21",
+        "v22",
+        "v23",
+        "v24",
+        "v25",
+        "v26"
+      ],
+      "palabras": 4977,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/1TH/5.md"
+    },
+    {
+      "id": "john-gill/2TH/1#v11-v12",
+      "comentario": "john-gill",
+      "libro": "2TH",
+      "unidad": 1,
+      "secciones": [
+        "v11",
+        "v12"
+      ],
+      "palabras": 1536,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/2TH/1.md"
+    },
+    {
+      "id": "john-gill/2TH/2#v8-v15",
+      "comentario": "john-gill",
+      "libro": "2TH",
+      "unidad": 2,
+      "secciones": [
+        "v8",
+        "v9",
+        "v10",
+        "v11",
+        "v12",
+        "v13",
+        "v14",
+        "v15"
+      ],
+      "palabras": 4383,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/2TH/2.md"
+    },
+    {
+      "id": "john-gill/2TH/3#v10-v18",
+      "comentario": "john-gill",
+      "libro": "2TH",
+      "unidad": 3,
+      "secciones": [
+        "v10",
+        "v11",
+        "v12",
+        "v13",
+        "v14",
+        "v15",
+        "v16",
+        "v17",
+        "v18"
+      ],
+      "palabras": 2203,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/2TH/3.md"
+    },
+    {
+      "id": "john-gill/1TI/1#v9-v16",
+      "comentario": "john-gill",
+      "libro": "1TI",
+      "unidad": 1,
+      "secciones": [
+        "v9",
+        "v10",
+        "v11",
+        "v12",
+        "v13",
+        "v14",
+        "v15",
+        "v16"
+      ],
+      "palabras": 4946,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/1TI/1.md"
+    },
+    {
+      "id": "john-gill/1TI/2#v9-v15",
+      "comentario": "john-gill",
+      "libro": "1TI",
+      "unidad": 2,
+      "secciones": [
+        "v9",
+        "v10",
+        "v11",
+        "v12",
+        "v13",
+        "v14",
+        "v15"
+      ],
+      "palabras": 2941,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/1TI/2.md"
+    },
+    {
+      "id": "john-gill/1TI/3#v16",
+      "comentario": "john-gill",
+      "libro": "1TI",
+      "unidad": 3,
+      "secciones": [
+        "v16"
+      ],
+      "palabras": 962,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/1TI/3.md"
+    },
+    {
+      "id": "john-gill/1TI/4#v13-v16",
+      "comentario": "john-gill",
+      "libro": "1TI",
+      "unidad": 4,
+      "secciones": [
+        "v13",
+        "v14",
+        "v15",
+        "v16"
+      ],
+      "palabras": 2200,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/1TI/4.md"
+    },
+    {
+      "id": "john-gill/1TI/5#v17-v25",
+      "comentario": "john-gill",
+      "libro": "1TI",
+      "unidad": 5,
+      "secciones": [
+        "v17",
+        "v18",
+        "v19",
+        "v20",
+        "v21",
+        "v22",
+        "v23",
+        "v24",
+        "v25"
+      ],
+      "palabras": 4528,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/1TI/5.md"
+    },
+    {
+      "id": "john-gill/1TI/6#v12-v21",
+      "comentario": "john-gill",
+      "libro": "1TI",
+      "unidad": 6,
+      "secciones": [
+        "v12",
+        "v13",
+        "v14",
+        "v15",
+        "v16",
+        "v17",
+        "v18",
+        "v19",
+        "v20",
+        "v21"
+      ],
+      "palabras": 4114,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/1TI/6.md"
+    },
+    {
+      "id": "john-gill/2TI/1#v12-v18",
+      "comentario": "john-gill",
+      "libro": "2TI",
+      "unidad": 1,
+      "secciones": [
+        "v12",
+        "v13",
+        "v14",
+        "v15",
+        "v16",
+        "v17",
+        "v18"
+      ],
+      "palabras": 3865,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/2TI/1.md"
+    },
+    {
+      "id": "john-gill/2TI/2#v14-v26",
+      "comentario": "john-gill",
+      "libro": "2TI",
+      "unidad": 2,
+      "secciones": [
+        "v14",
+        "v15",
+        "v16",
+        "v17",
+        "v18",
+        "v19",
+        "v20",
+        "v21",
+        "v22",
+        "v23",
+        "v24",
+        "v25",
+        "v26"
+      ],
+      "palabras": 4946,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/2TI/2.md"
+    },
+    {
+      "id": "john-gill/2TI/3#v14-v17",
+      "comentario": "john-gill",
+      "libro": "2TI",
+      "unidad": 3,
+      "secciones": [
+        "v14",
+        "v15",
+        "v16",
+        "v17"
+      ],
+      "palabras": 2163,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/2TI/3.md"
+    },
+    {
+      "id": "john-gill/2TI/4#v13-v22",
+      "comentario": "john-gill",
+      "libro": "2TI",
+      "unidad": 4,
+      "secciones": [
+        "v13",
+        "v14",
+        "v15",
+        "v16",
+        "v17",
+        "v18",
+        "v19",
+        "v20",
+        "v21",
+        "v22"
+      ],
+      "palabras": 3125,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/2TI/4.md"
+    },
+    {
+      "id": "john-gill/TIT/1#v12-v16",
+      "comentario": "john-gill",
+      "libro": "TIT",
+      "unidad": 1,
+      "secciones": [
+        "v12",
+        "v13",
+        "v14",
+        "v15",
+        "v16"
+      ],
+      "palabras": 2874,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/TIT/1.md"
+    },
+    {
+      "id": "john-gill/TIT/2#v14-v15",
+      "comentario": "john-gill",
+      "libro": "TIT",
+      "unidad": 2,
+      "secciones": [
+        "v14",
+        "v15"
+      ],
+      "palabras": 1273,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/TIT/2.md"
+    },
+    {
+      "id": "john-gill/TIT/3#v11-v15",
+      "comentario": "john-gill",
+      "libro": "TIT",
+      "unidad": 3,
+      "secciones": [
+        "v11",
+        "v12",
+        "v13",
+        "v14",
+        "v15"
+      ],
+      "palabras": 1966,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/TIT/3.md"
+    },
+    {
+      "id": "john-gill/PHM/1#v17-v25",
+      "comentario": "john-gill",
+      "libro": "PHM",
+      "unidad": 1,
+      "secciones": [
+        "v17",
+        "v18",
+        "v19",
+        "v20",
+        "v21",
+        "v22",
+        "v23",
+        "v24",
+        "v25"
+      ],
+      "palabras": 2425,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/PHM/1.md"
+    },
+    {
+      "id": "john-gill/2PE/1#v9-v18",
+      "comentario": "john-gill",
+      "libro": "2PE",
+      "unidad": 1,
+      "secciones": [
+        "v9",
+        "v10",
+        "v11",
+        "v12",
+        "v13",
+        "v14",
+        "v15",
+        "v16",
+        "v17",
+        "v18"
+      ],
+      "palabras": 4628,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/2PE/1.md"
+    },
+    {
+      "id": "john-gill/2PE/2#v7-v17",
+      "comentario": "john-gill",
+      "libro": "2PE",
+      "unidad": 2,
+      "secciones": [
+        "v7",
+        "v8",
+        "v9",
+        "v10",
+        "v11",
+        "v12",
+        "v13",
+        "v14",
+        "v15",
+        "v16",
+        "v17"
+      ],
+      "palabras": 4787,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/2PE/2.md"
+    },
+    {
+      "id": "john-gill/2PE/3#v8-v13",
+      "comentario": "john-gill",
+      "libro": "2PE",
+      "unidad": 3,
+      "secciones": [
+        "v8",
+        "v9",
+        "v10",
+        "v11",
+        "v12",
+        "v13"
+      ],
+      "palabras": 4816,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/2PE/3.md"
+    },
+    {
+      "id": "john-gill/2JN/1#v1-v13",
+      "comentario": "john-gill",
+      "libro": "2JN",
+      "unidad": 1,
+      "secciones": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5",
+        "v6",
+        "v7",
+        "v8",
+        "v9",
+        "v10",
+        "v11",
+        "v12",
+        "v13"
+      ],
+      "palabras": 3962,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/2JN/1.md"
+    },
+    {
+      "id": "john-gill/3JN/intro#introduccion",
+      "comentario": "john-gill",
+      "libro": "3JN",
+      "unidad": "intro",
+      "secciones": [
+        "introduccion"
+      ],
+      "palabras": 401,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/3JN/intro.md"
+    },
+    {
+      "id": "john-gill/3JN/1#v1-v14",
+      "comentario": "john-gill",
+      "libro": "3JN",
+      "unidad": 1,
+      "secciones": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5",
+        "v6",
+        "v7",
+        "v8",
+        "v9",
+        "v10",
+        "v11",
+        "v12",
+        "v13",
+        "v14"
+      ],
+      "palabras": 4150,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/3JN/1.md"
+    },
+    {
+      "id": "john-gill/JUD/intro#introduccion",
+      "comentario": "john-gill",
+      "libro": "JUD",
+      "unidad": "intro",
+      "secciones": [
+        "introduccion"
+      ],
+      "palabras": 750,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/JUD/intro.md"
+    },
+    {
+      "id": "john-gill/JUD/1#v1-v6",
+      "comentario": "john-gill",
+      "libro": "JUD",
+      "unidad": 1,
+      "secciones": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5",
+        "v6"
+      ],
+      "palabras": 4763,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/JUD/1.md"
+    },
+    {
+      "id": "john-gill/REV/intro#introduccion",
+      "comentario": "john-gill",
+      "libro": "REV",
+      "unidad": "intro",
+      "secciones": [
+        "introduccion"
+      ],
+      "palabras": 1186,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/REV/intro.md"
+    },
+    {
+      "id": "john-gill/REV/1#v1-v7",
+      "comentario": "john-gill",
+      "libro": "REV",
+      "unidad": 1,
+      "secciones": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5",
+        "v6",
+        "v7"
+      ],
+      "palabras": 3964,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/REV/1.md"
+    },
+    {
+      "id": "john-gill/REV/2#v1-v9",
+      "comentario": "john-gill",
+      "libro": "REV",
+      "unidad": 2,
+      "secciones": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5",
+        "v6",
+        "v7",
+        "v8",
+        "v9"
+      ],
+      "palabras": 4898,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/REV/2.md"
+    },
+    {
+      "id": "john-gill/REV/3#v1-v7",
+      "comentario": "john-gill",
+      "libro": "REV",
+      "unidad": 3,
+      "secciones": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5",
+        "v6",
+        "v7"
+      ],
+      "palabras": 4924,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/REV/3.md"
+    },
+    {
+      "id": "john-gill/REV/4#v1-v5",
+      "comentario": "john-gill",
+      "libro": "REV",
+      "unidad": 4,
+      "secciones": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5"
+      ],
+      "palabras": 3696,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/REV/4.md"
+    },
+    {
+      "id": "john-gill/REV/5#v1-v10",
+      "comentario": "john-gill",
+      "libro": "REV",
+      "unidad": 5,
+      "secciones": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5",
+        "v6",
+        "v7",
+        "v8",
+        "v9",
+        "v10"
+      ],
+      "palabras": 4975,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/REV/5.md"
+    },
+    {
+      "id": "john-gill/REV/6#v1-v7",
+      "comentario": "john-gill",
+      "libro": "REV",
+      "unidad": 6,
+      "secciones": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5",
+        "v6",
+        "v7"
+      ],
+      "palabras": 3551,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/REV/6.md"
+    },
+    {
+      "id": "john-gill/REV/7#v1-v8",
+      "comentario": "john-gill",
+      "libro": "REV",
+      "unidad": 7,
+      "secciones": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5",
+        "v6",
+        "v7",
+        "v8"
+      ],
+      "palabras": 3570,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/REV/7.md"
+    },
+    {
+      "id": "john-gill/REV/8#v1-v7",
+      "comentario": "john-gill",
+      "libro": "REV",
+      "unidad": 8,
+      "secciones": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5",
+        "v6",
+        "v7"
+      ],
+      "palabras": 4528,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/REV/8.md"
+    },
+    {
+      "id": "john-gill/REV/9#v1-v10",
+      "comentario": "john-gill",
+      "libro": "REV",
+      "unidad": 9,
+      "secciones": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5",
+        "v6",
+        "v7",
+        "v8",
+        "v9",
+        "v10"
+      ],
+      "palabras": 4844,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/REV/9.md"
+    },
+    {
+      "id": "john-gill/REV/10#v1-v8",
+      "comentario": "john-gill",
+      "libro": "REV",
+      "unidad": 10,
+      "secciones": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5",
+        "v6",
+        "v7",
+        "v8"
+      ],
+      "palabras": 4815,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/REV/10.md"
+    },
+    {
+      "id": "john-gill/REV/11#v1-v5",
+      "comentario": "john-gill",
+      "libro": "REV",
+      "unidad": 11,
+      "secciones": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5"
+      ],
+      "palabras": 4346,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/REV/11.md"
+    },
+    {
+      "id": "john-gill/REV/12#v1-v5",
+      "comentario": "john-gill",
+      "libro": "REV",
+      "unidad": 12,
+      "secciones": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5"
+      ],
+      "palabras": 4476,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/REV/12.md"
+    },
+    {
+      "id": "john-gill/REV/13#v1-v7",
+      "comentario": "john-gill",
+      "libro": "REV",
+      "unidad": 13,
+      "secciones": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5",
+        "v6",
+        "v7"
+      ],
+      "palabras": 4481,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/REV/13.md"
+    },
+    {
+      "id": "john-gill/REV/14#v1-v9",
+      "comentario": "john-gill",
+      "libro": "REV",
+      "unidad": 14,
+      "secciones": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5",
+        "v6",
+        "v7",
+        "v8",
+        "v9"
+      ],
+      "palabras": 4612,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/REV/14.md"
+    },
+    {
+      "id": "john-gill/REV/15#v1-v8",
+      "comentario": "john-gill",
+      "libro": "REV",
+      "unidad": 15,
+      "secciones": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5",
+        "v6",
+        "v7",
+        "v8"
+      ],
+      "palabras": 4912,
+      "completa_el_archivo": true,
+      "archivo": "traducciones/john-gill/REV/15.md"
+    },
+    {
+      "id": "john-gill/REV/16#v1-v11",
+      "comentario": "john-gill",
+      "libro": "REV",
+      "unidad": 16,
+      "secciones": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5",
+        "v6",
+        "v7",
+        "v8",
+        "v9",
+        "v10",
+        "v11"
+      ],
+      "palabras": 4747,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/REV/16.md"
+    },
+    {
+      "id": "john-gill/REV/17#v1-v9",
+      "comentario": "john-gill",
+      "libro": "REV",
+      "unidad": 17,
+      "secciones": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5",
+        "v6",
+        "v7",
+        "v8",
+        "v9"
+      ],
+      "palabras": 4635,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/REV/17.md"
+    },
+    {
+      "id": "john-gill/REV/18#v1-v11",
+      "comentario": "john-gill",
+      "libro": "REV",
+      "unidad": 18,
+      "secciones": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5",
+        "v6",
+        "v7",
+        "v8",
+        "v9",
+        "v10",
+        "v11"
+      ],
+      "palabras": 4345,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/REV/18.md"
+    },
+    {
+      "id": "john-gill/REV/19#v1-v11",
+      "comentario": "john-gill",
+      "libro": "REV",
+      "unidad": 19,
+      "secciones": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5",
+        "v6",
+        "v7",
+        "v8",
+        "v9",
+        "v10",
+        "v11"
+      ],
+      "palabras": 4696,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/REV/19.md"
+    },
+    {
+      "id": "john-gill/REV/20#v1-v3",
+      "comentario": "john-gill",
+      "libro": "REV",
+      "unidad": 20,
+      "secciones": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "palabras": 3244,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/REV/20.md"
+    },
+    {
+      "id": "john-gill/REV/21#v1-v7",
+      "comentario": "john-gill",
+      "libro": "REV",
+      "unidad": 21,
+      "secciones": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5",
+        "v6",
+        "v7"
+      ],
+      "palabras": 4445,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/REV/21.md"
+    },
+    {
+      "id": "john-gill/REV/22#v1-v11",
+      "comentario": "john-gill",
+      "libro": "REV",
+      "unidad": 22,
+      "secciones": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5",
+        "v6",
+        "v7",
+        "v8",
+        "v9",
+        "v10",
+        "v11"
+      ],
+      "palabras": 4903,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/REV/22.md"
+    }
+  ],
+  "hechos": []
+}
