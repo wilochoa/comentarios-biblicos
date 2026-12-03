@@ -2912,3 +2912,21 @@
 | self-sufficiency | autosuficiencia | john-gill 1Ti 6 |
 | strifes of words / logomachies | contiendas de palabras / logomaquias | john-gill 1Ti 6 |
 | flamines (sacerdotes romanos) | flámines | john-gill 1Ti 3 |
+| Lois | Loida (forma RVA) | john-gill 2Ti 1 |
+| Eunice | Eunice | john-gill 2Ti 1 |
+| Oceanus | Océano | john-gill 2Ti 1 |
+| adjuvant cause | causa adyuvante | john-gill 2Ti 1 |
+| hendyadis | endíadis | john-gill 2Ti 4 |
+| Crescens | Crescente | john-gill 2Ti 4 |
+| Dalmatia | Dalmacia | john-gill 2Ti 4 |
+| Illyricum | Ilírico | john-gill 2Ti 4 |
+| Pannonia | Panonia | john-gill 2Ti 4 |
+| Sardica | Sárdica | john-gill 2Ti 4 |
+| Glycerius | Glicerio | john-gill 2Ti 4 |
+| Malchus | Malco | john-gill 2Ti 4 |
+| Dalmius | Dalmio | john-gill 2Ti 4 |
+| Jambri | Jambri | john-gill 2Ti 3 |
+| Medaba | Medaba | john-gill 2Ti 3 |
+| Amaraeus | Amareo | john-gill 2Ti 3 |
+| Mambres | Mambres | john-gill 2Ti 3 |
+| jugglers | prestidigitadores | john-gill 2Ti 3 |
