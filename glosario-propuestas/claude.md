@@ -2954,3 +2954,7 @@
 | castaway | reprobado / desechado | john-gill 1Co 9 |
 | formal professors | profesantes formales | john-gill 1Co 10 |
 | destroying angels | ángeles destructores | john-gill 1Co 10 |
+| tiphereth / malchuth (espejos cabalísticos) | *tiphereth* / *malchuth* | john-gill 1Co 13 |
+| ante-supper | cena previa | john-gill 1Co 11 |
+| Rabban Jochanan ben Zaccai | Rabán Johanán ben Zakai | john-gill 1Co 11 |
+| Kimchith | Kimchit | john-gill 1Co 11 |
