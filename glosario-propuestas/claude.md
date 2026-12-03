@@ -2966,3 +2966,6 @@
 | whore of Babylon | ramera de Babilonia | john-gill 2Ts 2 |
 | eldership | cuerpo de ancianos | john-gill 1 Timoteo 4 |
 | R. Tanchum Bar Chanilai | R. Tanjum bar Chanilai | john-gill 1 Timoteo 4 |
+| Onesiphorus | Onesíforo | john-gill 2 Timoteo 1 |
+| Phygella (ciudad, Plinio) | Figela | john-gill 2 Timoteo 1 |
+| Corone | Corone | john-gill 2 Timoteo 1 |
