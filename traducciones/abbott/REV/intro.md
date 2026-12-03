@@ -1,0 +1,22 @@
+---
+comentario: abbott
+libro: REV
+unidad: intro
+estado: borrador
+fuente: https://bible.helloao.org/api/c/abbott/books.json
+fuente_sha256: f46d997b2327446a5aa98d66ce6d216769739b33baa83de3728bfc4a8a2a8aad
+traducido_por: Claude Opus 5.5 (IA)
+traducido_el: 2026-12-03
+revisado_por:
+revisado_el:
+---
+
+## introduccion
+
+Como ocurre con casi todo lo relacionado con el origen y la historia de los escritos sagrados, la autoría del Apocalipsis, y el tiempo y el lugar en que se escribió, han sido objeto de discusiones repetidas y prolongadas. Sin embargo, desde tiempos muy antiguos, la opinión generalmente aceptada ha sido que este libro lo escribió el evangelista Juan en la isla de Patmos, adonde lo habían desterrado, en la última parte de su vida, cuando ya había llegado a una edad muy avanzada. Con esta suposición concuerdan varias alusiones que contiene el mismo libro, en particular 1:1, 4, 9.
+
+El libro narra una serie de visiones que casi todos han supuesto que prefiguran acontecimientos que habrían de ocurrir en la historia, entonces futura, de la iglesia y del mundo. Quizá no haya en el Nuevo Testamento ningún libro más claro e inteligible, ni sobre el cual los comentaristas estén más de acuerdo, en cuanto a su sentido directo e inmediato; pero los intentos de determinar qué acontecimientos históricos han de considerarse representados por sus diversos símbolos han dado como resultado una enorme variedad de opiniones contradictorias. Los comentaristas de cada época sucesiva han comparado las visiones simbólicas con la parte de la serie de acontecimientos históricos que había ocurrido antes de su propio tiempo, y por lo general han dejado que la imaginación ayudara al juicio al rastrear las semejanzas. Probablemente también se han equivocado al tratar de hallar en el libro demasiado sentido profético, pues a veces han dado una interpretación profética a detalles de la descripción de los diversos símbolos que, en realidad, solo tenían el propósito, como muchas de las circunstancias de las parábolas de nuestro Salvador, de servir de incidentes que dieran plenitud y expresión a la narración o a la descripción, y no de transmitir por sí mismos ningún sentido espiritual o profético especial. La consecuencia es que se han propuesto muchísimos sistemas para relacionar estas profecías con los acontecimientos posteriores de la historia. En estos trabajos se ha invertido una enorme cantidad de investigación erudita y de ingenio, y, según parece, buena parte en vano, pues en conjunto no han producido resultados muy satisfactorios; y, de hecho, podemos suponer con seguridad que, cuando se cumplan las predicciones divinas dadas con el propósito expreso de autenticar la revelación, la correspondencia entre el suceso y la predicción no será de las que requieren un ingenio minucioso y laborioso para mostrarla.
+
+En estas circunstancias, parecería lo más juicioso, al leer esta parte del volumen sagrado, conformarnos con procurar entender el significado inmediato del lenguaje y la naturaleza general de los acontecimientos que prefiguran las distintas imágenes simbólicas, sin afanarnos demasiado por identificar los acontecimientos históricos a que se refiere cada una; y, sobre todo, no intentar predicciones propias basadas en algún cálculo que hagamos con elementos deducidos de estos símbolos. Debemos contentarnos con dejar que Jehová despliegue los sucesos del porvenir a su manera.
+
+Mientras tanto, aunque el sentido profético de este libro sigue envuelto en gran oscuridad, ha ejercido, y seguirá ejerciendo, una gran influencia espiritual sobre la humanidad. Hay en sus descripciones simbólicas cierta expresión moral, quizá difícil de analizar, pero evidente y muy marcada en sus efectos. La solemne grandeza de sus imágenes y de su lenguaje; sus oscuros esbozos del futuro, misteriosos pero sublimes; sus repetidas garantías de protección todopoderosa para quienes aceptan la redención comprada por el Hijo de Dios, y sus temibles anuncios de juicio contra quienes la rechazan; sus atrayentes promesas, por un lado, y sus advertencias y amenazas, serenas pero terribles, por el otro: todo contribuye a dar a este libro una influencia sobre el alma humana quizá no inferior a la de ninguna otra parte de la palabra de Dios. Viene muy oportunamente al final del volumen sagrado, para sellar, con sus sanciones oscuras y misteriosas, pero a la vez expresivas, las grandes verdades que la revelación anuncia a la humanidad.
