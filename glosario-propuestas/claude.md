@@ -3034,3 +3034,8 @@
 | river Caicus | río Caico | john-gill Apocalipsis 1 |
 | Cyclades | Cícladas | john-gill Apocalipsis 1 |
 | Samuel bar Nachmani | Samuel bar Nahmani | john-gill Apocalipsis 1 |
+| letters patent | cartas patentes | john-gill Apocalipsis 11 |
+| sword, fire, and faggot | espada, fuego y hoguera | john-gill Apocalipsis 11 |
+| N. S. (new style) | nuevo estilo | john-gill Apocalipsis 11 |
+| woe trumpets | trompetas de ay | john-gill Apocalipsis 9 |
+| great guns | armas de fuego / cañones | john-gill Apocalipsis 9 |
