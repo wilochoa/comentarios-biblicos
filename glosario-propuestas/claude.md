@@ -2958,3 +2958,9 @@
 | ante-supper | cena previa | john-gill 1Co 11 |
 | Rabban Jochanan ben Zaccai | Rabán Johanán ben Zakai | john-gill 1Co 11 |
 | Kimchith | Kimchit | john-gill 1Co 11 |
+| effectual calling | llamamiento eficaz | john-gill 2Ts 1, 2Ts 2 |
+| good pleasure (of his goodness) | beneplácito (de su bondad) | john-gill 2Ts 1 |
+| works of supererogation | obras de supererogación | john-gill 2Ts 2 |
+| historical faith | fe histórica | john-gill 2Ts 2 |
+| efficacy of error | eficacia del error | john-gill 2Ts 2 |
+| whore of Babylon | ramera de Babilonia | john-gill 2Ts 2 |
