@@ -2964,3 +2964,5 @@
 | historical faith | fe histórica | john-gill 2Ts 2 |
 | efficacy of error | eficacia del error | john-gill 2Ts 2 |
 | whore of Babylon | ramera de Babilonia | john-gill 2Ts 2 |
+| eldership | cuerpo de ancianos | john-gill 1 Timoteo 4 |
+| R. Tanchum Bar Chanilai | R. Tanjum bar Chanilai | john-gill 1 Timoteo 4 |
