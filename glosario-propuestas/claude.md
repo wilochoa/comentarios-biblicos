@@ -2938,3 +2938,15 @@
 | Stephens's copies | ejemplares de Stephens | john-gill Tit 2 |
 | Ananias and Sapphira | Ananías y Safira | john-gill Tit 2 |
 | propositive article | artículo prepositivo | john-gill Tit 2 |
+| breaden god | dios de pan | john-gill Dan 11 |
+| pyxis | píxide | john-gill Dan 11 |
+| annates | anatas | john-gill Dan 11 |
+| Peter's pence | dinero de San Pedro | john-gill Dan 11 |
+| basha | bajá | john-gill Dan 11 |
+| Mamalucs | mamelucos | john-gill Dan 11 |
+| Godfrey of Bullain | Godofredo de Bouillón | john-gill Dan 11 |
+| Ottoman / Urchenes / Amurath / Bajazet / Mahomet II | Osmán / Orján / Murad / Bayaceto / Mahoma II | john-gill Dan 11 |
+| Rhodocus | Rodoco | john-gill Dan 11 |
+| Modin | Modín | john-gill Dan 11 |
+| Aemilius Sura | Emilio Sura | john-gill Dan 11 |
+| spiritual whoredom | prostitución espiritual | john-gill Hab 2 |
