@@ -2969,3 +2969,7 @@
 | Onesiphorus | Onesíforo | john-gill 2 Timoteo 1 |
 | Phygella (ciudad, Plinio) | Figela | john-gill 2 Timoteo 1 |
 | Corone | Corone | john-gill 2 Timoteo 1 |
+| Dionysius of Alexandria | Dionisio de Alejandría | john-gill Apocalipsis intro |
+| John the divine | Juan el Teólogo | john-gill Apocalipsis intro |
+| Smyrna | Esmirna | john-gill Apocalipsis 2 |
+| first love | primer amor | john-gill Apocalipsis 2 |
