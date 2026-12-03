@@ -2900,3 +2900,9 @@
 | punishment of sense | pena de sentido | john-gill 2Ts 1 |
 | punishment of loss | pena de daño | john-gill 2Ts 1 |
 | deists | deístas | john-gill 2Ts 1 |
+| disorderly walkers | los que andan desordenadamente | john-gill 2Ts 3 |
+| fraternity (la iglesia como cuerpo) | hermandad | john-gill 2Ts 3 |
+| Hymenaeus | Himeneo | john-gill 1Ti 1 |
+| Philetus | Fileto | john-gill 1Ti 1 |
+| Sephirot | *sefirot* | john-gill 1Ti 1 |
+| Valentinians | valentinianos | john-gill 1Ti 1 |
