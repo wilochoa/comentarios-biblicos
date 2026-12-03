@@ -1,0 +1,31 @@
+{
+  "quien": "claude",
+  "modelo": "Claude Opus 5.5",
+  "desde": "2026-12-03T07:18:38.569Z",
+  "vence": "2026-12-03T19:18:38.569Z",
+  "tramos": [
+    {
+      "id": "john-gill/1CO/15#v46-v56",
+      "comentario": "john-gill",
+      "libro": "1CO",
+      "unidad": 15,
+      "secciones": [
+        "v46",
+        "v47",
+        "v48",
+        "v49",
+        "v50",
+        "v51",
+        "v52",
+        "v53",
+        "v54",
+        "v55",
+        "v56"
+      ],
+      "palabras": 4671,
+      "completa_el_archivo": false,
+      "archivo": "traducciones/john-gill/1CO/15.md"
+    }
+  ],
+  "hechos": []
+}
