@@ -1,0 +1,20 @@
+---
+comentario: abbott
+libro: 1PE
+unidad: intro
+estado: borrador
+fuente: https://bible.helloao.org/api/c/abbott/books.json
+fuente_sha256: d65f6c78c81d4f2cb5bcd2de6d699f0ff337fedb4964b9e110eae439901a5509
+traducido_por: Claude Opus 5.5 (IA)
+traducido_el: 2026-12-03
+revisado_por:
+revisado_el:
+---
+
+## introduccion
+
+Pedro fue el primero en la lista de los apóstoles. Las circunstancias en que fue llamado a seguir al Salvador se relatan en Mt 4:18-20. Ocupó una posición muy destacada entre los discípulos durante la vida y el ministerio de nuestro Salvador, y fue honrado en alto grado con muestras de la confianza y la estima de su Maestro; y aunque, por una combinación de circunstancias muy particulares, se vio arrastrado a negarlo la noche en que lo prendieron los soldados romanos, la falta solo se castigó con una mirada de reproche; e inmediatamente después de la ascensión de Jesús, encontramos a Pedro de nuevo en el primer lugar entre sus hermanos, en el consejo y en la acción, igual que antes. Ver Hch 1:15; 2:14, y en general los capítulos tercero, cuarto y quinto.
+
+Pedro fue el instrumento por medio del cual la predicación del evangelio se extendió por primera vez a los gentiles, aunque, hasta donde podemos juzgar por la narración que contienen los Hechos, parece que Pablo tuvo una parte más activa en llevar a efecto esta extensión del ofrecimiento de la salvación. De hecho, una vez que Pablo emprende su carrera, Pedro desaparece de la historia sagrada. La iglesia romana sostiene que Cristo constituyó a Pedro cabeza oficial de la iglesia universal (Mt 16:18-19); y como suponen que Pedro llegó a ser después obispo de Roma, según una tradición antigua, reclaman para sus sucesores en ese obispado (llamados en tiempos modernos los papas) la misma jurisdicción general. Pero el pasaje citado (Mt 16:18-19) parece no ser más que un título de propiedad muy imperfecto para acreditar la concesión de semejante poder. Sin embargo, aun si ese poder se le concedió, no parece haber prueba alguna, ni siquiera la de una alusión incidental, en los escritos históricos o epistolares del Nuevo Testamento, de que Pedro haya tenido alguna vez a su cargo la iglesia de Roma, ni, si la tuvo, de que Jesús quisiera que el supuesto poder que le confirió fuera hereditario en sus sucesores en ese cargo. Por lo tanto, si la existencia y el poder de la iglesia católica romana descansaran sobre la coherencia lógica y la fuerza del argumento tomado de las Escrituras, tendrían un fundamento muy endeble. En realidad descansan sobre un fundamento muy distinto y, como hasta ahora ha resultado y probablemente seguirá resultando, muy suficiente: a saber, ese principio fuerte y universal de la naturaleza humana que hace que los hombres, en todas las épocas y en todos los tiempos, se junten, por así decirlo, por una especie de cohesión, en vastas masas y conglomerados. Es el principio que mantiene unidas a las naciones, las sectas, las tribus y los partidos. Es más fuerte que la lógica de un argumento, o que la veneración por la palabra de Dios, o aun que las cadenas de hierro de la superstición; y mientras los eclesiásticos encuentren que pueden ejercer una influencia más amplia y un poder mayor sobre la humanidad como partes de un vasto sistema que en la independencia y el aislamiento, las grandes organizaciones eclesiásticas no carecerán de terreno donde apoyarse. Es cierto que en tales casos conviene tener alguna apariencia de autoridad bíblica; y los elementos del argumento respecto de san Pedro, por endebles que sean, bastan de sobra para construir todo lo que se necesita para ese fin.
+
+Estas epístolas de Pedro consisten en instrucciones generales dirigidas a los convertidos al cristianismo sobre diversos temas. Quizá no tengan un rasgo más notable que la ausencia de toda apariencia de pretensión, por parte del escritor, de alguna jurisdicción eclesiástica especial sobre aquellos a quienes se dirige. Si Pedro hubiera tenido entonces realmente sobre la iglesia un dominio como el que reclaman sus supuestos sucesores, sus cartas, como las de ellos, habrían promulgado sus edictos.
