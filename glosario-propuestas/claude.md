@@ -3022,3 +3022,15 @@
 | Yamanensians | yamanenses | john-gill 2 Corintios 11 |
 | Hirensians | hirenses | john-gill 2 Corintios 11 |
 | Cyzicum | Cícico | john-gill 2 Corintios 11 |
+| notaricon | *notaricón* (sigla) | john-gill Apocalipsis 3 |
+| Tekoah | Tecoa | john-gill Apocalipsis 1 |
+| Thyatira | Tiatira | john-gill Apocalipsis 1 |
+| Pergamos | Pérgamo | john-gill Apocalipsis 1 |
+| Sardis | Sardis | john-gill Apocalipsis 1 |
+| Patmos | Patmos | john-gill Apocalipsis 1 |
+| Ionia | Jonia | john-gill Apocalipsis 1 |
+| Mount Tmolus | monte Tmolo | john-gill Apocalipsis 1 |
+| river Lycus | río Lico | john-gill Apocalipsis 1 |
+| river Caicus | río Caico | john-gill Apocalipsis 1 |
+| Cyclades | Cícladas | john-gill Apocalipsis 1 |
+| Samuel bar Nachmani | Samuel bar Nahmani | john-gill Apocalipsis 1 |
