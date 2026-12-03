@@ -3050,3 +3050,7 @@
 | she pope | papisa | john-gill Apocalipsis 2 |
 | Stephanus Byzantius | Esteban de Bizancio | john-gill Apocalipsis 2 |
 | Maximilla | Maximila / Quintila | john-gill Apocalipsis 2 |
+| parsoe | *parsoe* (plural de parsa) | john-gill Apocalipsis 14 |
+| Jurkemo | Jurkemo | john-gill Apocalipsis 14 |
+| Gethsemane | Getsemaní | john-gill Apocalipsis 14 |
+| Paulus Venetus | Paulo Véneto | john-gill Apocalipsis 20 |
