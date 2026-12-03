@@ -2930,3 +2930,11 @@
 | Amaraeus | Amareo | john-gill 2Ti 3 |
 | Mambres | Mambres | john-gill 2Ti 3 |
 | jugglers | prestidigitadores | john-gill 2Ti 3 |
+| Archippus | Arquipo | john-gill Flm |
+| Marcion | Marción | john-gill Flm intro |
+| Tertullian | Tertuliano | john-gill Flm intro |
+| Apphia | Apia | john-gill Flm 1 |
+| fellow soldier | compañero de milicia | john-gill Flm 1 |
+| Stephens's copies | ejemplares de Stephens | john-gill Tit 2 |
+| Ananias and Sapphira | Ananías y Safira | john-gill Tit 2 |
+| propositive article | artículo prepositivo | john-gill Tit 2 |
