@@ -683,5 +683,11 @@
       "archivo": "traducciones/john-gill/REV/22.md"
     }
   ],
-  "hechos": []
+  "hechos": [
+    "john-gill/DAN/11#v45",
+    "john-gill/1CO/7#v21-v33",
+    "john-gill/1CO/10#v21-v33",
+    "john-gill/1CO/11#v23-v28",
+    "john-gill/1CO/14#v27-v40"
+  ]
 }
