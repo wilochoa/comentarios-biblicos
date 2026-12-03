@@ -3039,3 +3039,4 @@
 | N. S. (new style) | nuevo estilo | john-gill Apocalipsis 11 |
 | woe trumpets | trompetas de ay | john-gill Apocalipsis 9 |
 | great guns | armas de fuego / cañones | john-gill Apocalipsis 9 |
+| religious knights | caballeros de las órdenes religiosas | john-gill Apocalipsis 16 |
