@@ -269,5 +269,11 @@
       "archivo": "traducciones/john-gill/REV/21.md"
     }
   ],
-  "hechos": []
+  "hechos": [
+    "john-gill/1CO/7#v34-v40",
+    "john-gill/1CO/11#v29-v34",
+    "john-gill/1CO/15#v28-v35",
+    "john-gill/JUD/1#v14-v25",
+    "john-gill/REV/1#v14-v20"
+  ]
 }

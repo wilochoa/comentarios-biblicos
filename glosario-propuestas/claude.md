@@ -3042,3 +3042,7 @@
 | religious knights | caballeros de las órdenes religiosas | john-gill Apocalipsis 16 |
 | brand of hell | tizón del infierno | john-gill Apocalipsis 20 |
 | the holy devil | el santo diablo | john-gill Apocalipsis 20 |
+| book prophecy / church prophecy | profecía del libro / profecía de las iglesias | john-gill Apocalipsis 1 |
+| Clinics | clínicos (bautizados en el lecho) | john-gill 1 Corintios 15 |
+| Sabellian | sabeliano | john-gill 1 Corintios 15 |
+| Eutychian | eutiquiano | john-gill 1 Corintios 15 |
