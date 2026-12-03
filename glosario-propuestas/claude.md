@@ -2883,3 +2883,5 @@
 | Mahomet | Mahoma | john-gill 1Co 10 |
 | rooter up / remover of mountains | desarraigador / removedor de montes | john-gill 1Co 13 |
 | ministering angels | ángeles ministradores | john-gill 1Co 13 |
+| alms dish | plato de las limosnas | john-gill 1Co 16 |
+| subscription (nota final de una epístola) | suscripción | john-gill 1Co 16 |
