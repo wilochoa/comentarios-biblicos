@@ -3003,3 +3003,14 @@
 | Boniface the Third | Bonifacio III | john-gill Apocalipsis 9 |
 | Valens | Valente | john-gill Apocalipsis 9 |
 | western/eastern locusts | langostas occidentales/orientales | john-gill Apocalipsis 9 |
+| Jerom of Prague | Jerónimo de Praga | john-gill Apocalipsis 14 |
+| Franciscus Petrarcha | Francesco Petrarca | john-gill Apocalipsis 14 |
+| vials (Apocalipsis) | copas (como la RVA) | john-gill Apocalipsis 15 |
+| asbestos (stone) | piedra amianto | john-gill Apocalipsis 15 |
+| Romish | romanista | john-gill Apocalipsis 17 |
+| Popish | papista | john-gill Apocalipsis 17 |
+| frontlet (of the pope's mitre) | frontalera | john-gill Apocalipsis 17 |
+| Chemnitius | Chemnitz | john-gill Apocalipsis 16 |
+| Nechoniah | Nejonías | john-gill Apocalipsis 16 |
+| Guelphs and Gibelines | güelfos y gibelinos | john-gill Apocalipsis 16 |
+| French disease | mal francés | john-gill Apocalipsis 16 |
