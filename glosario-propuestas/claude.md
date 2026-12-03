@@ -2973,3 +2973,17 @@
 | John the divine | Juan el Teólogo | john-gill Apocalipsis intro |
 | Smyrna | Esmirna | john-gill Apocalipsis 2 |
 | first love | primer amor | john-gill Apocalipsis 2 |
+| see of Rome | sede de Roma | john-gill Apocalipsis 7 |
+| Popish tribe | caterva papista | john-gill Apocalipsis 7 |
+| Diocletian | Diocleciano | john-gill Apocalipsis 7 |
+| Maximinus | Maximino | john-gill Apocalipsis 7 |
+| Galerius | Galerio | john-gill Apocalipsis 7 |
+| Maxentius | Majencio | john-gill Apocalipsis 7 |
+| Licinius | Licinio | john-gill Apocalipsis 7 |
+| Huns | hunos | john-gill Apocalipsis 7 |
+| sardine stone (KJV Ap 4:3) | *piedra sardina* (cursiva; la RVA dice «sardio») | john-gill Apocalipsis 4 |
+| cornelian | cornalina | john-gill Apocalipsis 4 |
+| stations of the Levites | estaciones de los levitas | john-gill Apocalipsis 4 |
+| hieroglyphic | jeroglífico | john-gill Apocalipsis 6 |
+| living creature (Ap 4–6) | ser viviente | john-gill Apocalipsis 6 |
+| ministration (of the Gospel) | ministración | john-gill Apocalipsis 6 |
