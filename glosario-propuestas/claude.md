@@ -3014,3 +3014,7 @@
 | Nechoniah | Nejonías | john-gill Apocalipsis 16 |
 | Guelphs and Gibelines | güelfos y gibelinos | john-gill Apocalipsis 16 |
 | French disease | mal francés | john-gill Apocalipsis 16 |
+| afflictive dispensations of Providence | dispensaciones aflictivas de la Providencia | john-gill Apocalipsis 21 |
+| deadness (spiritual) | amortecimiento | john-gill Apocalipsis 21 |
+| general conflagration | conflagración general | john-gill Apocalipsis 21 |
+| the poet Mantuan | el poeta Mantuano | john-gill Apocalipsis 18 |
