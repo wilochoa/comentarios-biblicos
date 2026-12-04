@@ -3068,3 +3068,32 @@
 | Prisca | Prisca | abbott 2 Timoteo 4 |
 | Erastus | Erasto | abbott 2 Timoteo 4 |
 | Trophimus | Trófimo | abbott 2 Timoteo 4 |
+| sheep-market (Jn 5:2, lema de Calvino) | mercado de las ovejas | calvino/JHN/5 |
+| Budaeus | Budeo | calvino/JHN/2, JHN/6 |
+| Sextier | *sextier* | calvino/JHN/2 |
+| congii | congios | calvino/JHN/2 |
+| metretes | metreta (*metretes*) | calvino/JHN/2 |
+| Master-builder (Dios) | Arquitecto | calvino/JHN/1 |
+| Hypostases, Subsistences, Persons | hipóstasis, subsistencias, personas | calvino/JHN/1 |
+| hireling | asalariado | calvino/JHN/10 |
+| carolus / deniers of Tours | carolus / dineros de Tours | calvino/JHN/6 |
+| dumb dogs | perros mudos | calvino/ROM/1 |
+| mitre and crook | mitra y báculo | calvino/ROM/1 |
+| Bucer | Bucero | calvino/ROM/1 |
+| romance (de los adversarios) | fábula | calvino/ROM/4 |
+| satisfactions (doctrina papista) | satisfacciones | calvino/ROM/4 |
+| paten | patena | calvino/ROM/16 |
+| freeman (liberto) | liberto | calvino/ROM/16 |
+| pander | rufián | calvino/ROM/16 |
+| Steuchus | Steuco | calvino/GEN/1 |
+| Ecclesiasticus | Eclesiástico (Eclo) | calvino/GEN/1 |
+| artificial day / natural day | día artificial / día natural | calvino/GEN/1 |
+| First Cause / second causes | Causa Primera / causas segundas | calvino/GEN/1 |
+| intermeddlers (los del Interim) | componedores | calvino/GEN/28 |
+| ladder (Gn 28:12) | escala | calvino/GEN/28 |
+| Robert Stephens | Roberto Estienne | calvino/MAT/1 |
+| Zarah (Mt 1:3) | Zara (RVA; en nombres.md «Zera» para 1 Cr 2) | calvino/MAT/1 |
+| Elisabeth | Elisabet | calvino/MAT/1 |
+| Catechumens | catecúmenos | calvino/MAT/3 |
+| ethnarchy | etnarquía | calvino/MAT/3 |
+| tetrarch / tetrarchies | tetrarca / tetrarquías | calvino/MAT/3 |
