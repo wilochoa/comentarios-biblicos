@@ -1754,5 +1754,11 @@
       "archivo": "traducciones/calvino/MAT/13.md"
     }
   ],
-  "hechos": []
+  "hechos": [
+    "calvino/JHN/1#v1",
+    "calvino/JHN/2#v1",
+    "calvino/JHN/3#v1",
+    "calvino/JHN/4#v1-v10",
+    "calvino/JHN/5#v1-v10"
+  ]
 }
