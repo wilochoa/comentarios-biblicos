@@ -1794,6 +1794,11 @@
     "calvino/ROM/16#v1-v21",
     "calvino/GEN/1#v1-v15",
     "calvino/GEN/2#v1-v8",
-    "calvino/GEN/3#v1-v5"
+    "calvino/GEN/3#v1-v5",
+    "calvino/GEN/4#v1-v6",
+    "calvino/GEN/5#v1-v32",
+    "calvino/GEN/6#v1-v8",
+    "calvino/GEN/7#v1-v17",
+    "calvino/GEN/8#v1-v22"
   ]
 }
