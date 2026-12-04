@@ -3097,3 +3097,26 @@
 | Catechumens | catecúmenos | calvino/MAT/3 |
 | ethnarchy | etnarquía | calvino/MAT/3 |
 | tetrarch / tetrarchies | tetrarca / tetrarquías | calvino/MAT/3 |
+| moral conjecture | conjetura moral | calvino/ROM/4, ROM/8 |
+| congruity and condignity (escolástica) | congruidad y condignidad | calvino/ROM/8 |
+| middle term / assumption (silogismo) | término medio; asunción | calvino/ROM/8 |
+| Purists (*Catharorum*) | puristas (*Catharorum*) | calvino/ROM/7 |
+| janglers | charlatanes | calvino/GEN/1 |
+| Orcheni | orquenos | calvino/GEN/2 |
+| Eucherius | Euquerio | calvino/GEN/2 |
+| Nearchus | Nearco | calvino/GEN/2 |
+| Pomponius Mela | Pomponio Mela | calvino/GEN/2 |
+| Quintus Curtius | Quinto Curcio | calvino/GEN/2 |
+| Caiaphas | Caifás | calvino/GEN/9 |
+| Calah | Cala | calvino/GEN/9 |
+| horned bishops | obispos con cuernos (mitrados) | calvino/GEN/9 |
+| the reprobate | los réprobos | calvino/GEN/25 |
+| external vocation / calling | llamamiento externo | calvino/GEN/25 |
+| gratuitous election | elección gratuita | calvino/GEN/25 |
+| Novatians / Novatus | novacianos / Novato | calvino/GEN/35 |
+| Iphigenia | Ifigenia | calvino/GEN/35 |
+| Sorbonnists | sorbonistas | calvino/MAT/3 |
+| winnowing-fan | aventador | calvino/MAT/3 |
+| Herodians | herodianos | calvino/MAT/12 |
+| jockeys (*kapēleuontes*, 2 Co 2:17) | mercachifles tramposos | calvino/MAT/22 |
+| religion of the Court | religión de la corte | calvino/MAT/22 |
