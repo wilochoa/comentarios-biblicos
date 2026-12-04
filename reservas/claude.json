@@ -1479,5 +1479,11 @@
       "archivo": "traducciones/calvino/PSA/4.md"
     }
   ],
-  "hechos": []
+  "hechos": [
+    "calvino/JHN/1#v6",
+    "calvino/JHN/2#v12-v23",
+    "calvino/JHN/3#v7",
+    "calvino/JHN/4#v16",
+    "calvino/JHN/5#v17-v20"
+  ]
 }
