@@ -1415,5 +1415,11 @@
       "archivo": "traducciones/calvino/PSA/49.md"
     }
   ],
-  "hechos": []
+  "hechos": [
+    "calvino/JHN/1#v14-v15",
+    "calvino/JHN/3#v13-v19",
+    "calvino/JHN/4#v22-v27",
+    "calvino/JHN/5#v25-v33",
+    "calvino/JHN/6#v34-v41"
+  ]
 }
