@@ -3120,3 +3120,16 @@
 | Herodians | herodianos | calvino/MAT/12 |
 | jockeys (*kapēleuontes*, 2 Co 2:17) | mercachifles tramposos | calvino/MAT/22 |
 | religion of the Court | religión de la corte | calvino/MAT/22 |
+| Nicodemites | nicodemitas | calvino/JHN/19 |
+| material cause | causa material | calvino/ROM/3 |
+| epanorthosis | *epanorthosis* | calvino/MAT/5 |
+| suffrages (por los muertos) | sufragios | calvino/MAT/5 |
+| farthing (Mt 5:26) | cuadrante (como la RVA) | calvino/MAT/5 |
+| usury; usurer | usura; usurero | calvino/PSA/15 |
+| detraction | detracción | calvino/PSA/15 |
+| highwayman | salteador | calvino/PSA/15 |
+| Catharists; Donatists | cátaros; donatistas | calvino/PSA/15 |
+| Cicero, *The Responses of the Aruspices* | Cicerón, *Sobre la respuesta de los arúspices* | calvino/PSA/15 |
+| radical moisture | humedad radical | calvino/PSA/22 |
+| escutcheons | blasones | calvino/PSA/22 |
+| synecdoche | sinécdoque | calvino/PSA/33 |
