@@ -3098,7 +3098,7 @@
 | ethnarchy | etnarquía | calvino/MAT/3 |
 | tetrarch / tetrarchies | tetrarca / tetrarquías | calvino/MAT/3 |
 | moral conjecture | conjetura moral | calvino/ROM/4, ROM/8 |
-| congruity and condignity (escolástica) | congruidad y condignidad | calvino/ROM/8 |
+| congruity and condignity; merit of congruity / of condignity (escolástica) | mérito de congruo / de condigno | calvino/ROM/8, ROM/3 |
 | middle term / assumption (silogismo) | término medio; asunción | calvino/ROM/8 |
 | Purists (*Catharorum*) | puristas (*Catharorum*) | calvino/ROM/7 |
 | janglers | charlatanes | calvino/GEN/1 |
