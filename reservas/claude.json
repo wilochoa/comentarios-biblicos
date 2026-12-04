@@ -1374,5 +1374,11 @@
       "archivo": "traducciones/calvino/PSA/107.md"
     }
   ],
-  "hechos": []
+  "hechos": [
+    "calvino/JHN/1#v19-v24",
+    "calvino/JHN/3#v22-v35",
+    "calvino/JHN/4#v35-v39",
+    "calvino/JHN/5#v37-v41",
+    "calvino/JHN/6#v46-v52"
+  ]
 }
