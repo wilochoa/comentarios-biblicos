@@ -3133,3 +3133,10 @@
 | radical moisture | humedad radical | calvino/PSA/22 |
 | escutcheons | blasones | calvino/PSA/22 |
 | synecdoche | sinécdoque | calvino/PSA/33 |
+| political virtues | virtudes políticas | calvino/MAT/19 |
+| concomitancy | concomitancia | calvino/MAT/26 |
+| (under both) kinds (eucaristía) | (bajo ambas) especies | calvino/MAT/26 |
+| transubstantiation | transustanciación | calvino/MAT/26 |
+| Keilah (1 S 23) | Keila (así la RVA en 1 S 23; en Jos 15:44, Ceila) | calvino/PSA/55 |
+| Bernard (de Claraval) | Bernardo | calvino/PSA/55 |
+| pursuivants | heraldos | calvino/PSA/89 |
