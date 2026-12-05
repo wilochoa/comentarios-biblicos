@@ -1346,5 +1346,11 @@
       "archivo": "traducciones/calvino/ACT/16.md"
     }
   ],
-  "hechos": []
+  "hechos": [
+    "calvino/JHN/1#v29-v40",
+    "calvino/JHN/4#v46",
+    "calvino/JHN/6#v59-v65",
+    "calvino/JHN/12#v47",
+    "calvino/ROM/8#v38"
+  ]
 }
