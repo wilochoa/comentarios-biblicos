@@ -3140,3 +3140,20 @@
 | Keilah (1 S 23) | Keila (así la RVA en 1 S 23; en Jos 15:44, Ceila) | calvino/PSA/55 |
 | Bernard (de Claraval) | Bernardo | calvino/PSA/55 |
 | pursuivants | heraldos | calvino/PSA/89 |
+| penitence (distinto de repentance → arrepentimiento) | penitencia | calvino/PSA/51 |
+| bloods (Sal 51:14, hebreo) | *sangres* | calvino/PSA/51 |
+| pleasure (hebreo ratsón, Sal 103:21) | *beneplácito* | calvino/PSA/103 |
+| Mesechites | los de Mesec | calvino/PSA/120 |
+| Kedarenes (Sal 120) | los de Cedar (ya propuesto «cedarenos» en Isaías 21; unificar) | calvino/PSA/120 |
+| church robbers | sacrílegos | calvino/PSA/128 |
+| foster-father | padre nutricio | calvino/PSA/128 |
+| termagant | rencillosa | calvino/PSA/128 |
+| Celestines | celestinos | calvino/EPH/1 |
+| efficient / formal / final cause | causa eficiente / formal / final | calvino/EPH/1 |
+| epexergasia | *epexergasia* | calvino/EPH/2 |
+| pleasantry (eutrapelia, Ef 5:4) | jocosidad | calvino/EPH/5 |
+| prosonomasia | *prosonomasia* | calvino/PHP/3 |
+| Capito | Capitón | calvino/PHP/3 |
+| Gracchus | Graco | calvino/PHP/3 |
+| temporary faith | fe temporal | calvino/ACT/8 |
+| Lucianists | lucianistas | calvino/ACT/8 |
