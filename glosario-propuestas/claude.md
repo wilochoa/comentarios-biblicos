@@ -3157,3 +3157,6 @@
 | Gracchus | Graco | calvino/PHP/3 |
 | temporary faith | fe temporal | calvino/ACT/8 |
 | Lucianists | lucianistas | calvino/ACT/8 |
+| Januarius (destinatario de Agustín) | Jenaro | calvino/ACT/16 |
+| Brutus | Bruto | calvino/ACT/16 |
+| Bithynia | Bitinia | calvino/ACT/16 |
